@@ -46,7 +46,7 @@
   "paper": "PPTA DR3",
   "repository": "danielreardon/PPTA-DR3",
   "ask": "Where the -0.7 lower error of the most recent 6 yr slice comes from, since the deposited window and the paper's own figure do not give it; whether the published chains used 27 or 28 components, since floor(6605 / 240) is 27; how the factorized-likelihood amplitude of -14.69 was computed; and the raw pair samples behind n_eff. Smaller: two name lists with six extra parameters, and ppta_dr3_utils.py does not compile in Python 3.",
-  "status": "ready"
+  "status": "posted"
  },
  {
   "kind": "Issue",
