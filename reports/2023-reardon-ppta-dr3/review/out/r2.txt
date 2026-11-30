@@ -1,0 +1,99 @@
+
+ l_nocorr_fixgam_DE440.npy (2967, 265) nonfinite 0 dup rows 0 consecutive-identical 0 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42025574e+06 1.42072084e+06 2.03000000e-01 1.00000000e+00] last [1.4202595e+06 1.4207246e+06 1.7000000e-01 1.0000000e+00]
+   all gw_pl_nocorr_fixgam_log10_A (-14.6806, 0.0469, 0.0539) tau 1.8 acf1 0.13
+
+ l_nocorr_fixgam_v_pl_hd_fixgam_DE440.npy (5139, 266) nonfinite 0 dup rows 0 consecutive-identical 4 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.41977636e+06 1.42070656e+06 2.06000000e-01 1.00000000e+00] last [1.4197987e+06 1.4207289e+06 1.7800000e-01 1.0000000e+00]
+   all gw_pl_nocorr_fixgam_log10_A (-14.9052, 0.2784, 2.1332) tau 1.2 acf1 0.05
+     nm>.5 (-16.059, 1.3811, 1.3588) nm<.5 (-14.681, 0.0566, 0.0577) tau(nm>.5 subset) 0.9
+   all gw_pl_hd_fixgam_log10_A (-14.7064, 0.0893, 1.6544) tau 1.3 acf1 0.06
+     nm>.5 (-14.6752, 0.0598, 0.0592) nm<.5 (-16.0644, 1.4006, 1.3266) tau(nm>.5 subset) 1.8
+   HDfrac 0.6277 BF 1.686 inv 0.593 tau 1.4 acf1 0.12 ESS 3694 95% (tau) 1.58-1.80 switch 2125
+   quarters BF [1.55, 1.76, 1.68, 1.77]
+
+ l_nocorr_freegam_DE421.npy (1974, 266) nonfinite 0 dup rows 16 consecutive-identical 25 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42027011e+06 1.42073771e+06 1.57000000e-01 1.00000000e+00] last [1.42023981e+06 1.42070742e+06 1.85000000e-01 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (4.0572, 0.3654, 0.376) tau 7.0 acf1 0.48
+   all gw_pl_nocorr_freegam_log10_A (-14.5833, 0.1593, 0.1775) tau 18.1 acf1 0.75
+
+ l_nocorr_freegam_DE421_BE.npy (1408, 277) nonfinite 0 dup rows 0 consecutive-identical 0 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42034348e+06 1.42068772e+06 7.10000000e-02 1.00000000e+00] last [1.42039129e+06 1.42073247e+06 7.40000000e-02 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (3.9548, 1.0284, 0.4797) tau 15.7 acf1 0.92
+   all gw_pl_nocorr_freegam_log10_A (-14.5453, 0.1846, 0.557) tau 15.2 acf1 0.92
+
+ l_nocorr_freegam_DE421_BE_BE2.npy (2361, 277) nonfinite 0 dup rows 0 consecutive-identical 42 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42036549e+06 1.42071078e+06 3.60000000e-02 1.00000000e+00] last [1.42037692e+06 1.42071884e+06 7.10000000e-02 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (3.9198, 0.6875, 0.439) tau 13.6 acf1 0.85
+   all gw_pl_nocorr_freegam_log10_A (-14.5483, 0.1817, 0.3216) tau 11.5 acf1 0.80
+
+ l_nocorr_freegam_DE438.npy (19922, 266) nonfinite 0 dup rows 938 consecutive-identical 1032 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42024177e+06 1.42070937e+06 1.83000000e-01 1.00000000e+00] last [1.42027285e+06 1.42074045e+06 1.89000000e-01 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (3.928, 0.3386, 0.3723) tau 30.6 acf1 0.49
+   all gw_pl_nocorr_freegam_log10_A (-14.5153, 0.1406, 0.1503) tau 32.0 acf1 0.50
+
+ l_nocorr_freegam_DE438_BE.npy (1323, 277) nonfinite 0 dup rows 0 consecutive-identical 0 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42038421e+06 1.42072951e+06 7.30000000e-02 1.00000000e+00] last [1.42036328e+06 1.42070601e+06 6.30000000e-02 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (4.0373, 0.6372, 0.465) tau 9.1 acf1 0.88
+   all gw_pl_nocorr_freegam_log10_A (-14.574, 0.1871, 0.3022) tau 9.7 acf1 0.88
+
+ l_nocorr_freegam_DE438_BE_BE2.npy (2405, 277) nonfinite 0 dup rows 0 consecutive-identical 38 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42037528e+06 1.42071779e+06 7.60000000e-02 1.00000000e+00] last [1.42037983e+06 1.42072326e+06 6.50000000e-02 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (4.0388, 0.7887, 0.4865) tau 13.2 acf1 0.90
+   all gw_pl_nocorr_freegam_log10_A (-14.5599, 0.1964, 0.4152) tau 13.6 acf1 0.90
+
+ l_nocorr_freegam_DE440.npy (2978, 266) nonfinite 0 dup rows 0 consecutive-identical 2 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42026057e+06 1.42072818e+06 1.82000000e-01 1.00000000e+00] last [1.42023726e+06 1.42070487e+06 1.84000000e-01 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (3.8691, 0.3589, 0.3639) tau 4.7 acf1 0.62
+   all gw_pl_nocorr_freegam_log10_A (-14.4959, 0.1378, 0.1589) tau 5.6 acf1 0.60
+
+ l_nocorr_freegam_DE440_BE_BE2.npy (2433, 277) nonfinite 0 dup rows 0 consecutive-identical 32 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42035089e+06 1.42069297e+06 8.40000000e-02 1.00000000e+00] last [1.42038999e+06 1.42073187e+06 6.30000000e-02 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (4.0228, 0.8086, 0.4072) tau 8.3 acf1 0.90
+   all gw_pl_nocorr_freegam_log10_A (-14.5616, 0.1625, 0.3853) tau 8.2 acf1 0.91
+
+ l_nocorr_freegam_v_pl_hd_freegam_DE440.npy (5616, 268) nonfinite 0 dup rows 0 consecutive-identical 58 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.41978514e+06 1.42072035e+06 2.28000000e-01 1.00000000e+00] last [1.41979132e+06 1.42072653e+06 1.57000000e-01 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (3.7589, 1.5219, 2.115) tau 1.8 acf1 0.06
+     nm>.5 (3.3779, 2.4961, 2.3756) nm<.5 (3.8691, 0.3928, 0.4101) tau(nm>.5 subset) 1.5
+   all gw_pl_nocorr_freegam_log10_A (-14.4829, 1.8344, 1.6772) tau 1.3 acf1 0.04
+     nm>.5 (-14.3441, 2.2672, 2.4477) nm<.5 (-14.4958, 0.1492, 0.1731) tau(nm>.5 subset) 1.3
+   all gw_pl_hd_freegam_gamma (3.8861, 0.7429, 0.923) tau 1.6 acf1 0.09
+     nm>.5 (3.9064, 0.4829, 0.4629) nm<.5 (3.6307, 2.2339, 2.4718) tau(nm>.5 subset) 10.8
+   all gw_pl_hd_freegam_log10_A (-14.5138, 0.4044, 0.478) tau 1.1 acf1 0.01
+     nm>.5 (-14.5135, 0.1765, 0.1956) nm<.5 (-14.5201, 2.4627, 2.3348) tau(nm>.5 subset) 9.2
+   HDfrac 0.6487 BF 1.846 inv 0.542 tau 8.6 acf1 0.72 ESS 656 95% (tau) 1.58-2.18 switch 716
+   quarters BF [1.83, 1.81, 1.96, 1.79]
+
+ l_nocorr_freegam_v_pl_hd_freegam_DE440_BE_BE2.npy (4318, 279) nonfinite 0 dup rows 20 consecutive-identical 96 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.42002955e+06 1.42071035e+06 5.90000000e-02 1.00000000e+00] last [1.42003091e+06 1.42071156e+06 5.80000000e-02 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (3.9209, 1.1467, 1.207) tau 1.7 acf1 0.19
+     nm>.5 (3.532, 2.3402, 2.4268) nm<.5 (3.9719, 0.647, 0.4886) tau(nm>.5 subset) 1.0
+   all gw_pl_nocorr_freegam_log10_A (-14.5386, 0.7984, 0.919) tau 1.4 acf1 0.08
+     nm>.5 (-14.5261, 2.478, 2.3506) nm<.5 (-14.5389, 0.1947, 0.3054) tau(nm>.5 subset) 1.3
+   all gw_pl_hd_freegam_gamma (3.9437, 1.4572, 2.1084) tau 1.9 acf1 0.15
+     nm>.5 (4.108, 0.7389, 0.6355) nm<.5 (3.4729, 2.3857, 2.4389) tau(nm>.5 subset) 4.4
+   all gw_pl_hd_freegam_log10_A (-14.5851, 1.7981, 1.524) tau 1.5 acf1 0.10
+     nm>.5 (-14.5991, 0.2594, 0.3481) nm<.5 (-14.4773, 2.3952, 2.4166) tau(nm>.5 subset) 4.4
+   HDfrac 0.4002 BF 0.667 inv 1.499 tau 6.4 acf1 0.72 ESS 670 95% (tau) 0.57-0.78 switch 586
+   quarters BF [0.57, 0.76, 0.75, 0.61]
+
+ l_nocorr_freegam_v_pl_nocorr_freegam_DE440_BE.npy (2440, 277) nonfinite 0 dup rows 0 consecutive-identical 4 names dup 0
+   tail cols (lnpost,lnlike,acc,pt) first row [1.41991572e+06 1.42072471e+06 1.46000000e-01 1.00000000e+00] last [1.41992905e+06 1.42073839e+06 1.68000000e-01 1.00000000e+00]
+   all gw_pl_nocorr_freegam_gamma (3.8309, 0.3362, 0.3695) tau 7.1 acf1 0.55
+     nm>.5 (3.8297, 0.3346, 0.3711) nm<.5 (3.9644, 0.3304, 0.1791) tau(nm>.5 subset) 7.1
+   all gw_pl_nocorr_freegam_log10_A (-14.4892, 0.1311, 0.1434) tau 8.6 acf1 0.75
+     nm>.5 (-14.4892, 0.1313, 0.1432) nm<.5 (-14.5193, 0.115, 0.1243) tau(nm>.5 subset) 8.6
+   HDfrac 0.9910 BF 109.909 inv 0.009 tau 1.1 acf1 0.08 ESS 2311 95% (tau) 76.70-192.71 switch 40
+   quarters BF [202.33, 100.67, 75.25, 121.0]
+
+free: A (3.1922, 1.1925, 0.9781) alpha (-0.4346, 0.1819, 0.1794)
+fixed A (2.0863, 0.238, 0.2437)
+crn gamma n 2978 tau 4.7 {5: (0.0196, -0.3481), 10: (0.0175, 0.039), 20: (0.018, -0.2379), 40: (0.0181, -0.0523)} (SE of median, lag-1 corr of block medians)
+crn logA n 2978 tau 5.6 {5: (0.007, -0.1286), 10: (0.0064, 0.1126), 20: (0.0077, -0.1478), 40: (0.0074, 0.0268)} (SE of median, lag-1 corr of block medians)
+hd gamma n 3643 tau 10.8 {5: (0.0291, -0.0627), 10: (0.0307, 0.2894), 20: (0.0268, 0.0506), 40: (0.0322, -0.0974)} (SE of median, lag-1 corr of block medians)
+ephem logA n 2433 tau 8.2 {5: (0.0223, 0.0704), 10: (0.0149, 0.4744), 20: (0.0126, 0.5607), 40: (0.0193, -0.1543)} (SE of median, lag-1 corr of block medians)
+ephem gamma n 2433 tau 8.3 {5: (0.0506, -0.1473), 10: (0.0358, 0.3027), 20: (0.0306, 0.5224), 40: (0.0422, -0.1613)} (SE of median, lag-1 corr of block medians)
+pyc src mtime 2026-11-30 10:55:42 size 11174 | now 2026-11-30 10:55:42.920080 11174
+first files [('2026-11-30 10:53:34.597300', 'commonNoise.py'), ('2026-11-30 10:53:34.670971', 'common_stationarity_2sliceyr_kde.py'), ('2026-11-30 10:53:35.372932', 'chain_commonNoise_pl_nocorr_fixgam_DE440.npy'), ('2026-11-30 10:53:36.259404', 'chain_commonNoise_pl_nocorr_fixgam_v_pl_hd_fixgam_DE440.npy')]
+first npy 2026-11-30 10:53:35.372932

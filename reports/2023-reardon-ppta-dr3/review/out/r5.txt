@@ -1,0 +1,42 @@
+n model1 2418 model0 22
+d_jupiter_mass sd nm>.5 0.000 nm<.5 0.000 lohi [-0.  0.]
+d_neptune_mass sd nm>.5 0.000 nm<.5 0.000 lohi [-0.  0.]
+d_saturn_mass sd nm>.5 0.000 nm<.5 0.000 lohi [-0.  0.]
+d_uranus_mass sd nm>.5 0.000 nm<.5 0.000 lohi [-0.  0.]
+frame_drift_rate sd nm>.5 0.000 nm<.5 0.000 lohi [-0.  0.]
+jup_orb_elements_0 sd nm>.5 0.028 nm<.5 0.017 lohi [-0.061  0.061]
+jup_orb_elements_1 sd nm>.5 0.029 nm<.5 0.014 lohi [-0.064  0.062]
+jup_orb_elements_2 sd nm>.5 0.029 nm<.5 0.011 lohi [-0.059  0.063]
+jup_orb_elements_3 sd nm>.5 0.028 nm<.5 0.014 lohi [-0.057  0.062]
+jup_orb_elements_4 sd nm>.5 0.028 nm<.5 0.011 lohi [-0.062  0.059]
+jup_orb_elements_5 sd nm>.5 0.029 nm<.5 0.027 lohi [-0.069  0.056]
+BE_BE2 plain jup sd [np.float64(0.015), np.float64(0.008), np.float64(0.007), np.float64(0.008), np.float64(0.008), np.float64(0.024)]
+
+window | grid | half-bin-corrected CDF | range/dup/nonfinite | CDF around p16
+6 55231-57423 1.347 +0.750 -1.290 | 1.326 +0.727 -1.269 | -18.0 -14.309 uniq 33150 of 285442 nonfin 0 
+7 55597-57788 1.529 +0.705 -0.857 | 1.575 +0.674 -0.909 | -18.0 -14.296 uniq 26117 of 365638 nonfin 0 
+8 55962-58153 1.187 +1.047 -1.168 | 1.203 +1.062 -1.184 | -18.0 -14.221 uniq 30835 of 272778 nonfin 0 
+9 56327-58519 2.379 +1.097 -2.306 | 2.371 +1.183 -2.296 | -18.0 -14.089 uniq 25782 of 299247 nonfin 0 
+10 56692-58884 2.700 +0.777 -0.732 | 2.734 +0.849 -0.737 | -18.0 -14.166 uniq 20010 of 415101 nonfin 0 MATCH
+11 57058-59249 2.535 +0.729 -0.687 | 2.490 +0.778 -0.668 | -18.0 -14.177 uniq 27388 of 574640 nonfin 0 
+12 57423-59614 2.700 +0.777 -1.654 | 2.644 +0.883 -1.625 | -18.0 -14.167 uniq 32926 of 348384 nonfin 0 
+400 draws of authors procedure, last window (med,+84,-15,-16): {(np.float64(2.7), np.float64(0.78), np.float64(1.89), np.float64(1.65)): 209, (np.float64(2.7), np.float64(0.78), np.float64(1.94), np.float64(1.72)): 138, (np.float64(2.7), np.float64(0.78), np.float64(1.83), np.float64(1.65)): 16, (np.float64(2.7), np.float64(0.78), np.float64(1.89), np.float64(1.72)): 16, (np.float64(2.7), np.float64(0.78), np.float64(1.94), np.float64(1.65)): 15, (np.float64(2.7), np.float64(0.78), np.float64(1.98), np.float64(1.72)): 3, (np.float64(2.7), np.float64(0.78), np.float64(1.98), np.float64(1.78)): 1, (np.float64(2.7), np.float64(0.78), np.float64(1.9), np.float64(1.65)): 1, (np.float64(2.7), np.float64(0.78), np.float64(1.83), np.float64(1.59)): 1}
+scan lower cut, frozen grid recipe / direct, looking for 2.7 +0.8 -0.7
+ cut -17.50 2.700 +0.777 -1.353 | direct 2.705 +0.715 -1.293
+ cut -17.25 2.700 +0.777 -1.171 | direct 2.719 +0.706 -1.151
+ cut -17.00 2.700 +0.777 -1.072 | direct 2.733 +0.700 -1.047
+ cut -16.75 2.700 +0.777 -0.965 | direct 2.745 +0.693 -0.977
+ cut -16.50 2.700 +0.777 -0.965 | direct 2.757 +0.685 -0.904
+ cut -16.25 2.700 +0.777 -0.852 | direct 2.773 +0.677 -0.843
+ cut -16.00 2.700 +0.777 -0.852 | direct 2.784 +0.670 -0.793
+ cut -15.75 2.700 +1.004 -0.732 | direct 2.797 +0.668 -0.757
+ cut -15.50 2.700 +1.004 -0.732 | direct 2.806 +0.662 -0.715
+ cut -15.25 2.876 +0.827 -0.779 | direct 2.818 +0.660 -0.681
+ cut -15.00 2.876 +0.827 -0.779 | direct 2.836 +0.656 -0.640
+grid HDI 1.968419447286607 3.945285454888564 contiguous True mode 2.876229454360988
+UL 6 3 grid 1.265 log -14.8980 CDF at i-1,i: 0.94883 0.95729 half-bin-corrected 1.236
+UL 9 2 grid 1.265 log -14.8980 CDF at i-1,i: 0.93705 0.95173 half-bin-corrected 1.296
+UL 9 0 grid 1.187 log -14.9255 CDF at i-1,i: 0.94568 0.95889 half-bin-corrected 1.174
+control: true n_eff 343.8 smoothed 386.4 deconvolved(K=5) 345.7
+control: true n_eff 333.2 smoothed 378.3 deconvolved(K=5) 336.1
+control: true n_eff 328.9 smoothed 378.0 deconvolved(K=5) 330.0

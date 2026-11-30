@@ -1,0 +1,43 @@
+== 3-sigma prior files: red noise
+  J1643-1224 prior lower -15.200 (clipped at -18: -15.200) upper -11.467 (clipped -11.467) ; gamma p0.15 0.003 p99.85 2.321
+  J1939+2134 prior lower -17.142 (clipped at -18: -17.142) upper -12.740 (clipped -12.740) ; gamma p0.15 4.216 p99.85 6.997
+  J1125-6014 prior lower -17.840 (clipped at -18: -17.840) upper -12.142 (clipped -12.142) ; gamma p0.15 0.296 p99.85 6.978
+  J1857+0943 prior lower -18.327 (clipped at -18: -18.000) upper -12.082 (clipped -12.082) ; gamma p0.15 1.373 p99.85 6.993
+  J0613-0200 prior lower -18.421 (clipped at -18: -18.000) upper -12.755 (clipped -12.755) ; gamma p0.15 2.918 p99.85 6.997
+  J0711-6830 prior lower -20.857 (clipped at -18: -18.000) upper -11.832 (clipped -11.832) ; gamma p0.15 0.010 p99.85 5.678
+  pulsars with unclipped lower bound >= -17: ['J1643-1224'] of 30
+
+== positions.json vs par files
+  largest offset (arcsec): [(np.float64(0.041918112416438585), 'J1744-1134'), (np.float64(0.041918112416438585), 'J1730-2304'), (np.float64(0.041918112416438585), 'J0613-0200')]
+
+== TOAs
+  tim files: 32 total TOAs (all): 113951 ; 30 pulsars: 112556
+  30-pulsar MJD range 53040.944 - 59645.679 span 6604.74 d = 18.083 yr ; span/240 = 27.5197 -> floor 27
+  with printed 6605 d: 6605/240 = 27.5208 -> floor 27 ; N=28 needs a span >= 6720 d
+  J1741+1351: 111 TOAs, 15 distinct integer MJDs, span 58661-59595
+  J1824-2452A: 1284 TOAs, 267 distinct integer MJDs, span 53164-59379
+  slice 9yr #1 MJD 53040-56327: pulsars with >1 TOA 24 ; with span >= 240 d 23
+  slice 9yr #10 MJD 56327-59614: pulsars with >1 TOA 30 ; with span >= 240 d 30
+  slice 6yr #13 MJD 57423-59614: pulsars with >1 TOA 30 ; with span >= 240 d 30
+  8th harmonic: f = 14.019 nHz, period 2.260 yr
+
+== figure log10_A_time_uniformul2.pdf: long horizontal lines
+  hline y=332.744703 x=54.577911..422.857911
+  hline y=390.695923 x=54.577911..422.857911
+  hline y=448.647143 x=54.577911..422.857911
+  hline y=506.598362 x=54.577911..422.857911
+  hline y=564.549582 x=54.577911..422.857911
+  hline y=510.916296 x=54.577911..422.857911
+  hline y=524.56324 x=54.577911..422.857911
+  hline y=320.574947 x=54.577911..422.857911
+  hline y=588.309582 x=54.577911..422.857911
+  hline y=51.623338 x=54.577911..422.857911
+  hline y=109.574557 x=54.577911..422.857911
+  hline y=167.525777 x=54.577911..422.857911
+  hline y=225.476996 x=54.577911..422.857911
+  hline y=283.428216 x=54.577911..422.857911
+  hline y=229.794931 x=54.577911..422.857911
+  hline y=243.441874 x=54.577911..422.857911
+  hline y=39.453582 x=54.577911..422.857911
+  hline y=307.188216 x=54.577911..422.857911
+  stream length 128690 - saved for the tick positions

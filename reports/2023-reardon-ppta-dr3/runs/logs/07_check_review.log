@@ -1,0 +1,65 @@
+1. Burn-in reading
+  crn_free_gamma: reproduced -> near miss [3.8604 0.3418 0.3615]
+  crn_free_log10A: reproduced -> near miss [-14.4922   0.1367   0.1546]
+  hd_free_log10A: reproduced -> near miss [-14.5139   0.17     0.1955]
+  hd_fixed_log10A: reproduced -> near miss [-14.6749   0.057    0.0591]
+  ephem_gamma: reproduced -> not reproduced [4.0618 0.7651 0.4054]
+  ephem_log10A: reproduced -> not reproduced [-14.5767   0.1634   0.3657]
+  {'reproduced': 9, 'near miss': 7, 'not reproduced': 8}
+
+2. Vertical two-point lines in the time-slice figure
+  stream 128690 lines 53 vertical 35
+   x 76.241  y 320.575 to 588.310
+   x 119.568  y 320.575 to 588.310
+   x 162.896  y 320.575 to 588.310
+   x 206.223  y 320.575 to 588.310
+   x 249.550  y 320.575 to 588.310
+   x 292.877  y 320.575 to 588.310
+   x 336.204  y 320.575 to 588.310
+   x 379.531  y 320.575 to 588.310
+   x 422.858  y 320.575 to 588.310
+   x 229.915  y 347.062 to 533.188
+   x 251.593  y 361.379 to 534.779
+   x 273.271  y 345.471 to 536.369
+   x 294.943  y 350.244 to 545.914
+   x 316.567  y 452.056 to 544.323
+   x 338.245  y 493.417 to 542.733
+   x 359.923  y 361.379 to 544.323
+   x 54.578  y 320.575 to 588.310
+   x 422.858  y 320.575 to 588.310
+   x 76.241  y 39.454 to 307.188
+   x 119.568  y 39.454 to 307.188
+   x 162.896  y 39.454 to 307.188
+   x 206.223  y 39.454 to 307.188
+   x 249.550  y 39.454 to 307.188
+   x 292.877  y 39.454 to 307.188
+   x 336.204  y 39.454 to 307.188
+   x 379.531  y 39.454 to 307.188
+   x 422.858  y 39.454 to 307.188
+   x 197.457  y 65.941 to 242.521
+   x 219.100  y 78.667 to 245.703
+   x 262.432  y 61.168 to 255.248
+   x 284.110  y 104.120 to 255.248
+   x 305.752  y 81.809 to 253.657
+   x 327.406  y 221.841 to 258.430
+   x 54.578  y 39.454 to 307.188
+   x 422.858  y 39.454 to 307.188
+   horizontal lines y: [39.454, 51.623, 109.575, 167.526, 225.477, 229.795, 243.442, 283.428, 307.188, 320.575, 332.745, 390.696, 448.647, 506.598, 510.916, 524.563, 564.55, 588.31]
+
+   Deposited windows without the limit flag: p2.5 and p97.5 on the authors grid
+   6 yr, index 6: -17.7255 to -14.5412, length 3.1843
+   6 yr, index 7: -17.5059 to -14.5137, length 2.9922
+   6 yr, index 8: -17.8078 to -14.4863, length 3.3216
+   6 yr, index 9: -17.7255 to -14.3216, length 3.4039
+   6 yr, index 10: -15.9686 to -14.3490, length 1.6196
+   6 yr, index 11: -15.2275 to -14.3765, length 0.8510
+   6 yr, index 12: -17.5059 to -14.3490, length 3.1569
+   9 yr, index 3: -17.7529 to -14.7059, length 3.0471
+   9 yr, index 4: -17.5608 to -14.6510, length 2.9098
+   9 yr, index 6: -17.8353 to -14.4863, length 3.3490
+   9 yr, index 7: -17.1216 to -14.4863, length 2.6353
+   9 yr, index 8: -17.5059 to -14.5137, length 2.9922
+   9 yr, index 9: -15.0627 to -14.4314, length 0.6314
+
+3. Long step paths in the factorized-likelihood figure
+  stream 92961 long paths 22 lengths [104, 106, 108, 112, 114, 118, 120, 122, 124, 130, 134, 136, 138, 140, 146]

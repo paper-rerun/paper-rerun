@@ -1,0 +1,67 @@
+== self-check of the deconvolution (truth vs recovered)
+  mu=0.1 sd=0.28: sample s68=0.2763 std=0.2783 | KDE s68=0.3888 | deconvolved s68=0.2875 std=0.2806
+  mu=-0.2 sd=0.40: sample s68=0.3824 std=0.3707 | KDE s68=0.4628 | deconvolved s68=0.4085 std=0.3740
+  mu=0.5 sd=0.45: sample s68=0.3847 std=0.3658 | KDE s68=0.4382 | deconvolved s68=0.3135 std=0.3632
+  mu=0.0 sd=0.80: sample s68=0.5795 std=0.5144 | KDE s68=0.6124 | deconvolved s68=0.5566 std=0.5208
+
+positions.json: 30 entries, norms min/max 1.00000000 1.00000000
+pair counts in 8 bins: [24, 81, 98, 88, 68, 50, 18, 8]
+scramble npz: ['matchs', 'orfs', 'thetas', 'phis']
+   matchs dtype=float64 shape=(10001,)
+   orfs dtype=float64 shape=(10001, 435)
+   thetas dtype=float64 shape=(10001, 30)
+   phis dtype=float64 shape=(10001, 30)
+skies: 10001 non-finite HD values: 0 duplicate skies: 0
+
+== statistic, scrambles and p-values (PRIMARY: authors' method)
+varied gaussian 0.274        log10LR 1.1363 (orig-grid 1.1364) | p stored 0.01370 recomputed 0.01370 (+-0.00116) all-skies 0.01370 (k+1)/(N+1) 0.01380 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.873 mine -0.873 | area 0.9983-0.9997 bad=0
+fixed gaussian 0.274         log10LR 1.0776 (orig-grid 1.0777) | p stored 0.01490 recomputed 0.01490 (+-0.00121) all-skies 0.01490 (k+1)/(N+1) 0.01500 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.891 mine -0.891 | area 0.9972-0.9999 bad=0
+varied gaussian silverman    log10LR 1.0099 (orig-grid 1.0100) | p stored 0.01810 recomputed 0.01810 (+-0.00133) all-skies 0.01810 (k+1)/(N+1) 0.01820 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.891 mine -0.891 | area 0.9984-0.9996 bad=0
+fixed gaussian silverman     log10LR 1.1877 (orig-grid 1.1877) | p stored 0.01210 recomputed 0.01210 (+-0.00109) all-skies 0.01210 (k+1)/(N+1) 0.01220 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.890 mine -0.890 | area 0.9976-1.0000 bad=0
+varied epa 0.274             log10LR 0.7924 (orig-grid 0.7926) | p stored 0.02800 recomputed 0.02800 (+-0.00165) all-skies 0.02800 (k+1)/(N+1) 0.02810 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.926 mine -0.926 | area 0.9986-0.9997 bad=0
+fixed epa 0.274              log10LR 1.0812 (orig-grid 1.0812) | p stored 0.01480 recomputed 0.01480 (+-0.00121) all-skies 0.01480 (k+1)/(N+1) 0.01490 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.904 mine -0.904 | area 0.9976-0.9999 bad=0
+varied epa silverman         log10LR 0.8827 (orig-grid 0.8825) | p stored 0.02400 recomputed 0.02400 (+-0.00153) all-skies 0.02400 (k+1)/(N+1) 0.02410 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.923 mine -0.923 | area 0.9986-0.9997 bad=0
+fixed epa silverman          log10LR 1.1750 (orig-grid 1.1750) | p stored 0.01200 recomputed 0.01200 (+-0.00109) all-skies 0.01200 (k+1)/(N+1) 0.01210 | stored n=9999 max|diff| ln nan corr nan | mean log10 stored -0.910 mine -0.910 | area 0.9980-1.0000 bad=0
+
+== per-pulsar log10 LR (29 pairs each), gaussian
+pulsar         varied    fixed   |diff| | var-silv fix-silv
+J1713+0747      0.332    0.200    0.132 |    0.193    0.207
+J1017-7156      0.259    0.151    0.108 |    0.177    0.177
+J1024-0719     -0.194   -0.131    0.063 |   -0.124   -0.118
+J0437-4715     -0.122   -0.176    0.054 |   -0.099   -0.132
+J1446-4701     -0.017    0.033    0.050 |    0.018    0.035
+J1545-4550     -0.320   -0.365    0.045 |   -0.359   -0.362
+J0711-6830      0.213    0.169    0.044 |    0.165    0.171
+J1643-1224      0.124    0.164    0.041 |    0.127    0.169
+J1832-0836      0.007    0.039    0.032 |    0.020    0.053
+J2145-0750     -0.488   -0.517    0.029 |   -0.493   -0.522
+J1730-2304      0.137    0.164    0.027 |    0.125    0.199
+J1600-3053     -0.523   -0.497    0.026 |   -0.504   -0.473
+J1902-5105      0.017   -0.008    0.025 |   -0.033   -0.016
+J0614-3329      0.025    0.003    0.022 |    0.027    0.011
+J1603-7202      0.112    0.134    0.022 |    0.140    0.116
+J2124-3358      0.601    0.622    0.021 |    0.603    0.639
+J1125-6014      0.450    0.467    0.017 |    0.451    0.500
+J2241-5236     -0.003    0.014    0.016 |    0.012    0.008
+J0125-2327     -0.003    0.005    0.009 |   -0.011   -0.002
+J1045-4509      0.077    0.069    0.008 |    0.044    0.067
+J0613-0200      0.365    0.373    0.008 |    0.397    0.409
+J1933-6211      0.019    0.012    0.007 |   -0.003    0.005
+J1939+2134      0.003    0.010    0.007 |    0.035    0.011
+J2129-5721      0.413    0.420    0.007 |    0.436    0.435
+J1857+0943     -0.053   -0.047    0.005 |   -0.014   -0.044
+J0900-3144      0.006    0.010    0.004 |    0.012    0.006
+J1744-1134      0.334    0.337    0.003 |    0.193    0.327
+J0030+0451      0.012    0.009    0.003 |    0.004    0.014
+J1022+1001      0.143    0.145    0.002 |    0.153    0.137
+J1909-3744      0.344    0.343    0.000 |    0.328    0.345
+
+== scramble independence: match statistic on HD vectors
+Traceback (most recent call last):
+  File "E:\Ciencia\noturno\2023-reardon-ppta-dr3-cego\scripts\pairwise.py", line 192, in <module>
+    mx, mn = max(mx, v.max()), min(mn, v.min())
+                     ^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\numpy\_core\_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation maximum which has no identity

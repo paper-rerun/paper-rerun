@@ -1,0 +1,27 @@
+files per npz ['arr_0', 'arr_1'] [(974,), (974,)]
+
+ corr_hd_fixA smoothed n_eff68 386.3 sd 414.2 range 68 0.317-0.708 range sd 0.332-0.600 bad 0
+  deconvolved K=4: n_eff68 357.1  sd 397.6 | min sd 0.303 min hw 0.269 max hw 0.732  pairs with ringing 5
+  deconvolved K=5: n_eff68 357.1  sd 396.8 | min sd 0.296 min hw 0.269 max hw 0.733  pairs with ringing 2
+  deconvolved K=6: n_eff68 357.8  sd 398.1 | min sd 0.308 min hw 0.270 max hw 0.732  pairs with ringing 12
+  deconvolved K=7: n_eff68 363.2  sd 404.1 | min sd 0.321 min hw 0.310 max hw 0.722  pairs with ringing 17
+  deconvolved K=8: n_eff68 370.6  sd 417.0 | min sd 0.333 min hw 0.351 max hw 0.739  pairs with ringing 410
+  deconvolved K=10: n_eff68 431.9  sd 434.8 | min sd 0.520 min hw 0.600 max hw 0.766  pairs with ringing 435
+  quadrature subtraction n_eff68 286.2
+  implied Silverman bandwidth: median 0.21336022986566835 10-90% [0.15687683 0.33270172]
+
+ corr_hd_reweight_more1713 smoothed n_eff68 387.1 sd 414.7 range 68 0.311-0.744 range sd 0.327-0.622 bad 0
+  deconvolved K=4: n_eff68 358.1  sd 398.9 | min sd 0.296 min hw 0.261 max hw 0.768  pairs with ringing 7
+  deconvolved K=5: n_eff68 358.0  sd 397.8 | min sd 0.289 min hw 0.262 max hw 0.772  pairs with ringing 2
+  deconvolved K=6: n_eff68 358.8  sd 399.2 | min sd 0.307 min hw 0.264 max hw 0.755  pairs with ringing 8
+  deconvolved K=7: n_eff68 364.6  sd 404.5 | min sd 0.323 min hw 0.314 max hw 0.759  pairs with ringing 13
+  deconvolved K=8: n_eff68 383.9  sd 414.4 | min sd 0.328 min hw 0.343 max hw 0.747  pairs with ringing 122
+  deconvolved K=10: n_eff68 422.0  sd 434.0 | min sd 0.471 min hw 0.480 max hw 0.763  pairs with ringing 435
+  quadrature subtraction n_eff68 272.9
+
+scrambled skies
+{'matchs': (10001,), 'orfs': (10001, 435), 'thetas': (10001, 30), 'phis': (10001, 30)}
+varied 0.274 log10 ratio 1.1363 stored above 137 9999 recomputed above (skies 1..) 137 all 137 10001 max|diff stored| 7.39e-13
+varied silverman log10 ratio 1.0099 stored above 181 9999 recomputed above (skies 1..) 181 all 181 10001 max|diff stored| 9.09e-13
+fixed 0.274 log10 ratio 1.0776 stored above 149 9999 recomputed above (skies 1..) 149 all 149 10001 max|diff stored| 8.53e-13
+fixed silverman log10 ratio 1.1877 stored above 121 9999 recomputed above (skies 1..) 121 all 121 10001 max|diff stored| 8.53e-13

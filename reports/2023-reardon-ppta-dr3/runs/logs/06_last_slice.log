@@ -1,0 +1,10 @@
+grid step 0.0275 dex, or 6.5 % in A
+-58884_DE44 kernel width 0.0573
+  grid: 2.700 +0.777 -0.732 with p16, -0.732 with p15
+  linear: 2.648 +0.823 -0.714 with p16, -0.746 with p15
+-59249_DE44 kernel width 0.0573
+  grid: 2.535 +0.729 -0.687 with p16, -0.687 with p15
+  linear: 2.413 +0.754 -0.647 with p16, -0.672 with p15
+-59614_DE44 kernel width 0.0578
+  grid: 2.700 +0.777 -1.654 with p16, -1.888 with p15
+  linear: 2.561 +0.856 -1.575 with p16, -1.793 with p15

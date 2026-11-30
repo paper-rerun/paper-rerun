@@ -1,0 +1,12 @@
+31 curves, integrals [0.999 0.999 1.    1.    0.999 0.999 1.    1.    1.    1.001 1.    0.999
+ 1.    1.    1.    1.    1.    1.    1.    1.    1.    1.    1.    1.
+ 1.    1.001 1.    1.    1.    1.    1.   ]
+bin -14.886 [-14.9273,-14.8455] total 0.0010 product of 30 0.0010
+bin -14.805 [-14.8455,-14.7636] total 0.1111 product of 30 0.1102
+bin -14.723 [-14.7636,-14.6818] total 3.1854 product of 30 3.1622
+bin -14.641 [-14.6818,-14.6000] total 7.9304 product of 30 7.9708
+bin -14.559 [-14.6000,-14.5182] total 0.9905 product of 30 0.9743
+bin -14.477 [-14.5182,-14.4364] total 0.0039 product of 30 0.0038
+published Total: mass below -14.69 0.244, below -14.6818 0.270, below -14.6000 0.919
+Total log10 Savage-Dickey, prior 1/9: 6.837
+product log10 Savage-Dickey, prior 1/9: 6.841

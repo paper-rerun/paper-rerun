@@ -1,0 +1,25 @@
+commonNoise.py -> ok
+common_stationarity_2sliceyr_kde.py -> ok
+factorLikeFreespec.py -> ok
+factorLikeGWB.py -> ok
+factorLikeJUMP.py -> ok
+analyse_correlations_ipta.py -> ok
+correlations_utils_ipta.py -> ok
+process_correlations_ipta.py -> ok
+ppta_dr3_models.py -> ok
+ppta_dr3_utils.py -> TabError: inconsistent use of tabs and spaces in indentation (ppta_dr3_utils.py, line 152)
+singlePsrNoise.py -> ok
+singlePsrNoiseComparison_1713band.py -> ok
+singlePsrNoiseComparison_bump.py -> ok
+singlePsrNoise_fixwhite.py -> ok
+singlePsrNoise_fixwhite_rn_freespec.py -> ok
+singlePsrNoise_rn_freespec.py -> ok
+singlePsrNoise_withgwb.py -> ok
+singlePsrNoise_withgwb_fixwhite.py -> ok
+singlePsrNoise_withgwb_fixwhite_1713allband.py -> ok
+singlePsrNoise_withgwb_fixwhite_1713midhighband.py -> ok
+singlePsrNoise_withgwb_fixwhite_1713noband.py -> ok
+singlePsrNoise_withgwb_fixwhite_18priormin.py -> ok
+singlePsrNoise_withgwb_fixwhite_informedprior.py -> ok
+singlePsrNoise_withgwb_linear_fixwhite.py -> ok
+singlePsrNoise_withgwb_withquad_fixwhite.py -> ok

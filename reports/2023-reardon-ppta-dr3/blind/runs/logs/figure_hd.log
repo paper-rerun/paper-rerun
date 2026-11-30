@@ -1,0 +1,11 @@
+pulsars on the x axis: 30 ['J1909-3744', 'J0437-4715', 'J2145-0750'] ... ['J1744-1134', 'J1603-7202', 'J1713+0747']
+marker series: [('M0', 30), ('M1', 30)]
+rms residual 0.0177  max 0.0513 (log10 LR)  first=varied, second=fixed   gaussian silverman slope 135.9 pt/dex
+rms residual 0.0252  max 0.1093 (log10 LR)  first=varied, second=fixed   gaussian 0.274     slope 133.8 pt/dex
+rms residual 0.0318  max 0.1634 (log10 LR)  first=varied, second=fixed   epa      silverman slope 136.1 pt/dex
+rms residual 0.0330  max 0.1517 (log10 LR)  first=fixed, second=varied   gaussian silverman slope 135.1 pt/dex
+rms residual 0.0331  max 0.2084 (log10 LR)  first=varied, second=fixed   epa      0.274     slope 136.5 pt/dex
+rms residual 0.0340  max 0.1239 (log10 LR)  first=fixed, second=varied   gaussian 0.274     slope 133.3 pt/dex
+rms residual 0.0449  max 0.2234 (log10 LR)  first=fixed, second=varied   epa      silverman slope 135.0 pt/dex
+rms residual 0.0456  max 0.1980 (log10 LR)  first=fixed, second=varied   epa      0.274     slope 135.5 pt/dex
+figure itself: largest |difference| between the two series (log10 LR): [('J1744-1134', 0.099), ('J0437-4715', 0.042), ('J1643-1224', 0.041), ('J2145-0750', 0.038), ('J1730-2304', 0.03)]

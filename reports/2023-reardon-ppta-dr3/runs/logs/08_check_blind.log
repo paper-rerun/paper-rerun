@@ -1,0 +1,22 @@
+1. N_comp
+  paper: $N_{\rm comp} = \lfloor T_{\rm span}/(240\, {\rm days}) \rfloor = 28$, where $T_{\rm span}=6605\,{\rm days}$ is the total observing span of PPTA-DR3. We note that the use of a
+  6605 / 240 = 27.520833333333332 -> floor 27
+
+2. Does ppta_dr3_utils.py compile?
+  no: TabError inconsistent use of tabs and spaces in indentation line 152
+
+3. Rows of the first 9 yr window above -14.69
+  rows 7 of 102800 at [80229, 80230, 80231, 80232, 81686, 81687, 81688] distinct values 2
+
+4. Windows the script flags as measurements, by midpoint
+  6 yr, midpoint 2010.09: limit
+  6 yr, midpoint 2011.09: limit
+  6 yr, midpoint 2012.09: limit
+  6 yr, midpoint 2013.09: measurement
+  9 yr, midpoint 2010.59: limit
+  9 yr, midpoint 2011.59: measurement
+  9 yr, midpoint 2012.59: measurement
+  9 yr, midpoint 2013.59: limit
+
+5. Factorized likelihood from the vector figure
+  curves with over 4 points: 32 largest (points, line width): [(145, 0.8), (139, 2.0), (139, 0.8), (137, 1.8), (137, 0.8), (137, 0.8)]

@@ -43,6 +43,13 @@
  },
  {
   "kind": "Issue",
+  "paper": "PPTA DR3",
+  "repository": "danielreardon/PPTA-DR3",
+  "ask": "Where the -0.7 lower error of the most recent 6 yr slice comes from, since the deposited window and the paper's own figure do not give it; whether the published chains used 27 or 28 components, since floor(6605 / 240) is 27; how the factorized-likelihood amplitude of -14.69 was computed; and the raw pair samples behind n_eff. Smaller: two name lists with six extra parameters, and ppta_dr3_utils.py does not compile in Python 3.",
+  "status": "ready"
+ },
+ {
+  "kind": "Issue",
   "paper": "DES Y3 3x2pt",
   "repository": "no GitHub home: the chains are a data release on desdr-server.ncsa.illinois.edu",
   "ask": "Say in the table captions which interval the ± is, because the published bounds are the 68% highest-density interval and the one sentence that defines them, in Section V, describes a procedure that gives the asymmetry inverted; and make read_chains_y3a2.py read the header line instead of fixed column indices, which are right for only 3 of the 29 chains it sits next to.",

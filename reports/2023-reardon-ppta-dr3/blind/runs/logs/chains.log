@@ -1,0 +1,107 @@
+== files: shape vs names, non-finite, duplicates, constant columns
+commonNoise_freespec_nocorr_DE440                            float64 (11557, 324) names=320 cols-4=320 OK nonfinite_rows=0 dup_rows=5 consecutive_dup=5 const_cols=0
+commonNoise_freespec_nocorr_DE440_dr2psrs                    float64 (13406, 301) names=297 cols-4=297 OK nonfinite_rows=0 dup_rows=12 consecutive_dup=12 const_cols=0
+commonNoise_pl_nocorr_fixgam_DE440                           float64 (2967, 265) names=261 cols-4=261 OK nonfinite_rows=0 dup_rows=0 consecutive_dup=0 const_cols=0
+commonNoise_pl_nocorr_fixgam_v_pl_hd_fixgam_DE440            float64 (5139, 266) names=262 cols-4=262 OK nonfinite_rows=0 dup_rows=6 consecutive_dup=4 const_cols=0
+commonNoise_pl_nocorr_freegam_DE421                          float64 (1974, 266) names=262 cols-4=262 OK nonfinite_rows=0 dup_rows=24 consecutive_dup=24 const_cols=0
+commonNoise_pl_nocorr_freegam_DE421_BE                       float64 (1408, 277) names=279 cols-4=273 MISMATCH nonfinite_rows=0 dup_rows=34 consecutive_dup=34 const_cols=0
+commonNoise_pl_nocorr_freegam_DE421_BE_BE2                   float64 (2361, 277) names=273 cols-4=273 OK nonfinite_rows=0 dup_rows=42 consecutive_dup=42 const_cols=0
+commonNoise_pl_nocorr_freegam_DE438                          float64 (19922, 266) names=262 cols-4=262 OK nonfinite_rows=0 dup_rows=2046 consecutive_dup=1025 const_cols=0
+commonNoise_pl_nocorr_freegam_DE438_BE                       float64 (1323, 277) names=279 cols-4=273 MISMATCH nonfinite_rows=0 dup_rows=48 consecutive_dup=48 const_cols=0
+commonNoise_pl_nocorr_freegam_DE438_BE_BE2                   float64 (2405, 277) names=273 cols-4=273 OK nonfinite_rows=0 dup_rows=38 consecutive_dup=38 const_cols=0
+commonNoise_pl_nocorr_freegam_DE440                          float64 (2978, 266) names=262 cols-4=262 OK nonfinite_rows=0 dup_rows=2 consecutive_dup=2 const_cols=0
+commonNoise_pl_nocorr_freegam_DE440_BE_BE2                   float64 (2433, 277) names=273 cols-4=273 OK nonfinite_rows=0 dup_rows=32 consecutive_dup=32 const_cols=0
+commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440          float64 (5616, 268) names=264 cols-4=264 OK nonfinite_rows=0 dup_rows=58 consecutive_dup=58 const_cols=0
+commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440_BE_BE2   float64 (4318, 279) names=275 cols-4=275 OK nonfinite_rows=0 dup_rows=97 consecutive_dup=96 const_cols=0
+commonNoise_pl_nocorr_freegam_v_pl_nocorr_freegam_DE440_BE   float64 (2440, 277) names=273 cols-4=273 OK nonfinite_rows=0 dup_rows=4 consecutive_dup=4 const_cols=0
+commonNoise_pl_orf_spline_DE440                              float64 (7206, 272) names=268 cols-4=268 OK nonfinite_rows=0 dup_rows=21 consecutive_dup=21 const_cols=0
+freespec_chain.npy float64 (12446, 324) nonfinite 0
+freespec_factorised_rhos.npy float64 (256,) nonfinite 0
+
+== free-index CRN (items 1, 2)
+CRN DE440 gamma                                n= 2978 ESS=   632  med 3.8691 +0.3589 -0.3639 (half 0.3614) | MCSE med 0.0180 + 0.0206 - 0.0169 half 0.0143 | mean 3.8664 sd 0.3743 | mode 3.880 HDI +0.379 -0.341
+CRN DE440 log10_A                              n= 2978 ESS=   496  med -14.4959 +0.1378 -0.1589 (half 0.1484) | MCSE med 0.0077 + 0.0071 - 0.0086 half 0.0055 | mean -14.5085 sd 0.1576 | mode -14.489 HDI +0.163 -0.131
+CRN DE421 gamma                                n= 1974 ESS=   279  med 4.0572 +0.3654 -0.3760 (half 0.3707) | MCSE med 0.0292 + 0.0446 - 0.0869 half 0.0525 | mean 4.0277 sd 0.5914 | mode 4.142 HDI +0.263 -0.470
+CRN DE421 log10_A                              n= 1974 ESS=    99  med -14.5833 +0.1593 -0.1775 (half 0.1684) | MCSE med 0.0341 + 0.0228 - 0.0995 half 0.0515 | mean -14.6577 sd 0.4204 | mode -14.551 HDI +0.140 -0.189
+CRN DE438 gamma                                n=19922 ESS=   518  med 3.9280 +0.3386 -0.3723 (half 0.3554) | MCSE med 0.0174 + 0.0135 - 0.0173 half 0.0123 | mean 3.9210 sd 0.4172 | mode 3.951 HDI +0.356 -0.353
+CRN DE438 log10_A                              n=19922 ESS=   568  med -14.5153 +0.1406 -0.1503 (half 0.1454) | MCSE med 0.0067 + 0.0055 - 0.0060 half 0.0038 | mean -14.5333 sd 0.2234 | mode -14.536 HDI +0.171 -0.119
+A (1e-15) DE440                                n= 2978 ESS=   539  med 3.1922 +1.1925 -0.9781 (half 1.0853) | MCSE med 0.0593 + 0.0699 - 0.0564 half 0.0408 | mean 3.2921 sd 1.1031 | mode 3.130 HDI +0.920 -1.153
+alpha DE440                                    n= 2978 ESS=   632  med -0.4346 +0.1819 -0.1794 (half 0.1807) | MCSE med 0.0090 + 0.0085 - 0.0103 half 0.0072 | mean -0.4332 sd 0.1872 | mode -0.440 HDI +0.170 -0.189
+  alpha from rounded gamma 3.87+-0.36: -0.4350 +- 0.1800
+  alpha from rounded gamma 3.9+-0.4: -0.4500 +- 0.2000
+  A from rounded -14.50 +0.14 -0.16: 3.1623 +1.2029 -0.9745 e-15
+  A from rounded -14.69 +0.05 -0.05: 2.0417 +0.2491 -0.2220 e-15
+  A from rounded -14.51 +0.18 -0.20: 3.0903 +1.5871 -1.1405 e-15
+  A from rounded -14.68 +0.06 -0.06: 2.0893 +0.3095 -0.2696 e-15
+
+== 13/3 CRN (item 3)
+fixgam DE440 log10_A                           n= 2967 ESS=  1578  med -14.6806 +0.0469 -0.0539 (half 0.0504) | MCSE med 0.0015 + 0.0011 - 0.0018 half 0.0009 | mean -14.6836 sd 0.0509 | mode -14.671 HDI +0.035 -0.065
+fixgam DE440 A (1e-15)                         n= 2967 ESS=  1586  med 2.0863 +0.2380 -0.2437 (half 0.2408) | MCSE med 0.0073 + 0.0058 - 0.0083 half 0.0047 | mean 2.0862 sd 0.2417 | mode 2.122 HDI +0.180 -0.298
+
+== hypermodels (items 1s, 3s, 4, 5, 6)
+commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440 nmodel range -0.4999040551519631 1.499965667629257
+BF HD/CRN free                                 n=5616 N1=3643 N0=1973 B=1.8464 MCSE=0.1470 switches=716 (independent draws would give ~2560) ESS=639 iid-se=0.0516
+HD on-model free gamma                         n= 3643 ESS=   318  med 3.9064 +0.4829 -0.4629 (half 0.4729) | MCSE med 0.0292 + 0.0288 - 0.0296 half 0.0197 | mean 3.9070 sd 0.4724 | mode 3.891 HDI +0.559 -0.374
+HD ALL ROWS (wrong reading) free gamma         n= 5616 ESS=  3258  med 3.8861 +0.7429 -0.9230 (half 0.8329) | MCSE med 0.0293 + 0.0438 - 0.0754 half 0.0490 | mean 3.7897 sd 1.2534 | mode 3.914 HDI +0.836 -0.768
+CRN on-model free gamma                        n= 1973 ESS=   362  med 3.8691 +0.3928 -0.4101 (half 0.4015) | MCSE med 0.0246 + 0.0226 - 0.0238 half 0.0161 | mean 3.8667 sd 0.4226 | mode 3.905 HDI +0.361 -0.447
+HD on-model free log10_A                       n= 3643 ESS=   397  med -14.5135 +0.1765 -0.1956 (half 0.1861) | MCSE med 0.0119 + 0.0123 - 0.0123 half 0.0091 | mean -14.5263 sd 0.2048 | mode -14.512 HDI +0.168 -0.201
+HD ALL ROWS (wrong reading) free log10_A       n= 5616 ESS=  4867  med -14.5138 +0.4044 -0.4780 (half 0.4412) | MCSE med 0.0126 + 0.0760 - 0.0706 half 0.0638 | mean -14.5136 sd 1.2102 | mode -14.510 HDI +0.424 -0.469
+CRN on-model free log10_A                      n= 1973 ESS=   452  med -14.4958 +0.1492 -0.1731 (half 0.1611) | MCSE med 0.0090 + 0.0075 - 0.0100 half 0.0060 | mean -14.5094 sd 0.1832 | mode -14.479 HDI +0.159 -0.155
+commonNoise_pl_nocorr_fixgam_v_pl_hd_fixgam_DE440 nmodel range -0.4994812127913739 1.4995707850361852
+BF HD/CRN fix                                  n=5139 N1=3226 N0=1913 B=1.6864 MCSE=0.0596 switches=2125 (independent draws would give ~2402) ESS=3967 iid-se=0.0487
+HD on-model fix log10_A                        n= 3226 ESS=  1708  med -14.6752 +0.0598 -0.0592 (half 0.0595) | MCSE med 0.0018 + 0.0019 - 0.0020 half 0.0011 | mean -14.6760 sd 0.0617 | mode -14.674 HDI +0.056 -0.063
+HD ALL ROWS (wrong reading) fix log10_A        n= 5139 ESS=  3784  med -14.7064 +0.0893 -1.6544 (half 0.8719) | MCSE med 0.0026 + 0.0027 - 0.0655 half 0.0334 | mean -15.1899 sd 0.9716 | mode -14.676 HDI +0.224 -0.493
+CRN on-model fix log10_A                       n= 1913 ESS=  1616  med -14.6810 +0.0566 -0.0577 (half 0.0572) | MCSE med 0.0020 + 0.0017 - 0.0022 half 0.0012 | mean -14.6825 sd 0.0563 | mode -14.682 HDI +0.059 -0.055
+commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440_BE_BE2 nmodel range -0.4992955342578467 1.4997066963873016
+BF HD/CRN freeBE                               n=4318 N1=1728 N0=2590 B=0.6672 MCSE=0.0550 switches=586 (independent draws would give ~2073) ESS=724 iid-se=0.0207C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\numpy\_core\_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\numpy\_core\_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\numpy\_core\_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+HD on-model freeBE gamma                       n= 1728 ESS=   242  med 4.1080 +0.7389 -0.6355 (half 0.6872) | MCSE med 0.0614 + 0.0816 - 0.0521 half 0.0464 | mean 4.1901 sd 0.7346 | mode 3.939 HDI +0.928 -0.411
+HD ALL ROWS (wrong reading) freeBE gamma       n= 4318 ESS=  2167  med 3.9437 +1.4572 -2.1084 (half 1.7828) | MCSE med 0.0467 + 0.0851 - 0.1024 half 0.0670 | mean 3.7588 sd 1.6778 | mode 3.930 HDI +2.154 -1.243
+CRN on-model freeBE gamma                      n= 2590 ESS=   337  med 3.9719 +0.6470 -0.4886 (half 0.5678) | MCSE med 0.0387 + 0.0514 - 0.0423 half 0.0334 | mean 4.0670 sd 0.6562 | mode 3.872 HDI +0.721 -0.405
+HD on-model freeBE log10_A                     n= 1728 ESS=   240  med -14.5991 +0.2594 -0.3481 (half 0.3037) | MCSE med 0.0293 + 0.0243 - 0.0469 half 0.0269 | mean -14.6602 sd 0.3564 | mode -14.490 HDI +0.206 -0.384
+HD ALL ROWS (wrong reading) freeBE log10_A     n= 4318 ESS=  2929  med -14.5851 +1.7981 -1.5240 (half 1.6611) | MCSE med 0.0254 + 0.0893 - 0.0890 half 0.0740 | mean -14.5422 sd 1.5860 | mode -14.544 HDI +1.929 -1.338
+CRN on-model freeBE log10_A                    n= 2590 ESS=   340  med -14.5389 +0.1947 -0.3054 (half 0.2501) | MCSE med 0.0174 + 0.0162 - 0.0255 half 0.0166 | mean -14.6090 sd 0.3204 | mode -14.462 HDI +0.174 -0.287
+
+== BayesEphem (item 7)
+BE_BE2 DE440 gamma                             n= 2433 ESS=   190  med 4.0228 +0.8086 -0.4072 (half 0.6079) | MCSE med 0.0414 + 0.0869 - 0.0343 half 0.0494 | mean 4.2042 sd 0.6938 | mode 3.904 HDI +0.565 -0.470
+BE_BE2 DE440 log10_A                           n= 2433 ESS=   187  med -14.5616 +0.1625 -0.3853 (half 0.2739) | MCSE med 0.0191 + 0.0161 - 0.0521 half 0.0277 | mean -14.6741 sd 0.3603 | mode -14.510 HDI +0.224 -0.208
+BF (model 2, no BE)/(model 1, BE)              n=2440 N1=2418 N0=22 B=109.9091 MCSE=25.2331 switches=40 (independent draws would give ~44) ESS=2094 iid-se=23.5391
+v_BE chain, nmodel>0.5 (no BE) gamma           n= 2418 ESS=   306  med 3.8297 +0.3346 -0.3711 (half 0.3529) | MCSE med 0.0198 + 0.0160 - 0.0352 half 0.0206 | mean 3.8033 sd 0.4795 | mode 3.810 HDI +0.408 -0.285
+v_BE chain, nmodel<0.5 (BE) gamma              n=   22 ESS=    17  med 3.9644 +0.3304 -0.1791 (half 0.2548) | MCSE med 0.1247 + 0.0092 - 0.0092 half 0.0092 | mean 4.0092 sd 0.2409 | mode 3.881 HDI +0.425 -0.080
+v_BE chain, all rows gamma                     n= 2440 ESS=   308  med 3.8309 +0.3362 -0.3695 (half 0.3529) | MCSE med 0.0210 + 0.0162 - 0.0332 half 0.0196 | mean 3.8051 sd 0.4782 | mode 3.810 HDI +0.408 -0.283
+v_BE chain, nmodel>0.5 (no BE) log10_A         n= 2418 ESS=   203  med -14.4892 +0.1313 -0.1432 (half 0.1373) | MCSE med 0.0082 + 0.0066 - 0.0447 half 0.0225 | mean -14.5379 sd 0.3689 | mode -14.471 HDI +0.116 -0.160
+v_BE chain, nmodel<0.5 (BE) log10_A            n=   22 ESS=    19  med -14.5193 +0.1150 -0.1243 (half 0.1197) | MCSE med 0.0531 + 0.0178 - 0.0178 half 0.0178 | mean -14.5227 sd 0.1178 | mode -14.544 HDI +0.183 -0.031
+v_BE chain, all rows log10_A                   n= 2440 ESS=   205  med -14.4892 +0.1311 -0.1434 (half 0.1372) | MCSE med 0.0082 + 0.0067 - 0.0457 half 0.0230 | mean -14.5377 sd 0.3674 | mode -14.471 HDI +0.114 -0.161
+-- other SSE with BE (BE_BE2, plus _BE files read by first matching names)
+DE421_BE_BE2 gamma (col 264)                   n= 2361 ESS=   186  med 3.9198 +0.6875 -0.4390 (half 0.5632) | MCSE med 0.0447 + 0.0653 - 0.0282 half 0.0415 | mean 4.0227 sd 0.5889 | mode 3.782 HDI +0.568 -0.428
+DE421_BE_BE2 log10_A (col 265)                 n= 2361 ESS=   190  med -14.5483 +0.1817 -0.3216 (half 0.2517) | MCSE med 0.0207 + 0.0127 - 0.0335 half 0.0200 | mean -14.6093 sd 0.2941 | mode -14.437 HDI +0.181 -0.241
+DE421_BE gamma (col 264)                       n= 1408 ESS=   101  med 3.9548 +1.0284 -0.4797 (half 0.7540) | MCSE med 0.1047 + 0.1458 - 0.0918 half 0.0892 | mean 4.2045 sd 0.8648 | mode 3.740 HDI +0.762 -0.539
+DE421_BE log10_A (col 265)                     n= 1408 ESS=   102  med -14.5453 +0.1846 -0.5570 (half 0.3708) | MCSE med 0.0489 + 0.0419 - 0.0856 half 0.0492 | mean -14.7042 sd 0.4459 | mode -14.432 HDI +0.215 -0.331
+DE438_BE_BE2 gamma (col 264)                   n= 2405 ESS=   192  med 4.0388 +0.7887 -0.4865 (half 0.6376) | MCSE med 0.0515 + 0.0875 - 0.0381 half 0.0482 | mean 4.1931 sd 0.7526 | mode 3.862 HDI +0.675 -0.465
+DE438_BE_BE2 log10_A (col 265)                 n= 2405 ESS=   190  med -14.5599 +0.1964 -0.4152 (half 0.3058) | MCSE med 0.0236 + 0.0171 - 0.0509 half 0.0294 | mean -14.6706 sd 0.3857 | mode -14.467 HDI +0.171 -0.302
+DE438_BE gamma (col 264)                       n= 1323 ESS=   123  med 4.0373 +0.6372 -0.4650 (half 0.5511) | MCSE med 0.0656 + 0.0968 - 0.0706 half 0.0649 | mean 4.1222 sd 0.6210 | mode 4.187 HDI +0.278 -0.748
+DE438_BE log10_A (col 265)                     n= 1323 ESS=   121  med -14.5740 +0.1871 -0.3022 (half 0.2446) | MCSE med 0.0335 + 0.0354 - 0.0601 half 0.0368 | mean -14.6378 sd 0.3069 | mode -14.452 HDI +0.144 -0.272
+-- Jupiter orbital elements: central 95%
+  DE421 jup_0  [-0.0286, 0.03033] med -0.003299   (MCSE p2.5 0.0015 p97.5 0.0018)
+  DE421 jup_1  [-0.011, 0.01769] med 0.003524   (MCSE p2.5 0.0008 p97.5 0.00095)
+  DE421 jup_2  [-0.01058, 0.01763] med 0.003356   (MCSE p2.5 0.0008 p97.5 0.00078)
+  DE421 jup_3  [0.008965, 0.03682] med 0.02405 EXCLUDES 0  (MCSE p2.5 0.00072 p97.5 0.00051)
+  DE421 jup_4  [-0.008487, 0.02581] med 0.007656   (MCSE p2.5 0.00071 p97.5 0.0014)
+  DE421 jup_5  [-0.03981, 0.04851] med 0.01221   (MCSE p2.5 0.0026 p97.5 0.0016)
+  DE438 jup_0  [-0.03252, 0.02748] med -0.008449   (MCSE p2.5 0.0015 p97.5 0.0019)
+  DE438 jup_1  [0.0008431, 0.03315] med 0.01776 EXCLUDES 0  (MCSE p2.5 0.0011 p97.5 0.00074)
+  DE438 jup_2  [-0.01477, 0.01472] med 0.0004609   (MCSE p2.5 0.00074 p97.5 0.00072)
+  DE438 jup_3  [-0.0006131, 0.03109] med 0.0165   (MCSE p2.5 0.0011 p97.5 0.00096)
+  DE438 jup_4  [-0.01401, 0.01854] med 0.001883   (MCSE p2.5 0.00072 p97.5 0.0011)
+  DE438 jup_5  [-0.03864, 0.04844] med 0.0143   (MCSE p2.5 0.0027 p97.5 0.0016)
+  DE440 jup_0  [-0.03047, 0.02438] med -0.006859   (MCSE p2.5 0.0011 p97.5 0.0013)
+  DE440 jup_1  [-0.0007831, 0.02888] med 0.01411   (MCSE p2.5 0.00064 p97.5 0.0014)
+  DE440 jup_2  [-0.009422, 0.01861] med 0.00403   (MCSE p2.5 0.00055 p97.5 0.00076)
+  DE440 jup_3  [0.001505, 0.03138] med 0.01639 EXCLUDES 0  (MCSE p2.5 0.00065 p97.5 0.00065)
+  DE440 jup_4  [-0.01384, 0.01856] med 0.001814   (MCSE p2.5 0.00067 p97.5 0.00085)
+  DE440 jup_5  [-0.03909, 0.04603] med 0.008441   (MCSE p2.5 0.0021 p97.5 0.0014)

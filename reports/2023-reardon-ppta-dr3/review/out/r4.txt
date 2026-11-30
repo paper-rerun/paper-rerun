@@ -1,0 +1,6 @@
+first/last pts [-20.         -20.         -19.91818181] [-10.37319374  -8.18224483  -8.18224483] [-14.43636363 -14.43636363 -14.43636363] [ -2.41295277 -10.37319374 -10.37319374]
+integral 0.9999999793044138 n bins filled 68
+histogram interpolated p16/50/84 [-14.7163 -14.6528 -14.6099] A [1.9218206  2.22438358 2.45517763] peak bin -14.64090909090909 neighbouring bins [(np.float64(-14.886), np.float64(0.001)), (np.float64(-14.805), np.float64(0.1111)), (np.float64(-14.723), np.float64(3.1854)), (np.float64(-14.641), np.float64(7.9304)), (np.float64(-14.559), np.float64(0.9905)), (np.float64(-14.477), np.float64(0.0039)), (np.float64(-14.395), np.float64(0.0))]
+mean -14.657059191561302 sd 0.04779289958218625 sd minus bin width^2/12 0.04154888699837234
+avg density below -16.5 1.6180175862466956e-08 bins 43 zeros 0 log10 SD BF, prior 1/9: 6.837
+restricted prior -18: log10 BF 6.901

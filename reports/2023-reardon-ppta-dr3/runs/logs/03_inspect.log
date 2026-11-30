@@ -1,0 +1,36 @@
+chain_commonNoise_pl_nocorr_fixgam_DE440.npy (2967, 265) float64 | 261 names, common: ['gw_pl_nocorr_fixgam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_fixgam_v_pl_hd_fixgam_DE440.npy (5139, 266) float64 | 262 names, common: ['gw_pl_nocorr_fixgam_log10_A', 'gw_pl_hd_fixgam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE421.npy (1974, 266) float64 | 262 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE421_BE.npy (1408, 277) float64 | 279 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE421_BE_BE2.npy (2361, 277) float64 | 273 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE438.npy (19922, 266) float64 | 262 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE438_BE.npy (1323, 277) float64 | 279 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE438_BE_BE2.npy (2405, 277) float64 | 273 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE440.npy (2978, 266) float64 | 262 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_DE440_BE_BE2.npy (2433, 277) float64 | 273 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440.npy (5616, 268) float64 | 264 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'gw_pl_hd_freegam_gamma', 'gw_pl_hd_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440_BE_BE2.npy (4318, 279) float64 | 275 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'gw_pl_hd_freegam_gamma', 'gw_pl_hd_freegam_log10_A', 'nmodel']
+chain_commonNoise_pl_nocorr_freegam_v_pl_nocorr_freegam_DE440_BE.npy (2440, 277) float64 | 273 names, common: ['gw_pl_nocorr_freegam_gamma', 'gw_pl_nocorr_freegam_log10_A', 'nmodel']
+slice_6yr/commonNoise_pl_nocorr_freegam_53040-55231_DE440_gw_log10_A.npy (174089,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_53405-55597_DE440_gw_log10_A.npy (213079,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_53770-55962_DE440_gw_log10_A.npy (204935,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_54136-56327_DE440_gw_log10_A.npy (192327,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_54501-56692_DE440_gw_log10_A.npy (205069,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_54866-57058_DE440_gw_log10_A.npy (184575,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_55231-57423_DE440_gw_log10_A.npy (285442,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_55597-57788_DE440_gw_log10_A.npy (365638,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_55962-58153_DE440_gw_log10_A.npy (272778,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_56327-58519_DE440_gw_log10_A.npy (299247,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_56692-58884_DE440_gw_log10_A.npy (415101,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_57058-59249_DE440_gw_log10_A.npy (574640,) float64
+slice_6yr/commonNoise_pl_nocorr_freegam_57423-59614_DE440_gw_log10_A.npy (348384,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_53040-56327_DE440_gw_log10_A.npy (102800,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_53405-56692_DE440_gw_log10_A.npy (220623,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_53770-57058_DE440_gw_log10_A.npy (162677,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_54136-57423_DE440_gw_log10_A.npy (249345,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_54501-57788_DE440_gw_log10_A.npy (356842,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_54866-58153_DE440_gw_log10_A.npy (220280,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_55231-58519_DE440_gw_log10_A.npy (132741,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_55597-58884_DE440_gw_log10_A.npy (162145,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_55962-59249_DE440_gw_log10_A.npy (349261,) float64
+slice_9yr/commonNoise_pl_nocorr_freegam_56327-59614_DE440_gw_log10_A.npy (610583,) float64

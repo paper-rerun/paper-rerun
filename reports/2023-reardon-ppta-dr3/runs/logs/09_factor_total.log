@@ -1,0 +1,7 @@
+x range of the long curves 50.758478 451.944293 | total 50.758478 298.764255
+y values at the frame: [-1.0] 335.534185
+bin width in points 3.6471 | total vertices on a bin edge: 139 of 139
+bins read 68 of 110
+raw heights of the top bins (pt): {np.float64(-14.641): 335.534, np.float64(-14.723): 323.708, np.float64(-14.559): 308.562, np.float64(-14.805): 280.193, np.float64(-14.477): 236.649, np.float64(-14.886): 219.15, np.float64(-14.968): 171.794}
+integral 0.9999999793044125 | mass below -14.6818 0.2697987433559399
+median -14.6528 +0.0429 -0.0635 | log10 B 6.837

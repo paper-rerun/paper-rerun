@@ -1,5 +1,18 @@
 [
  {
+  "paper": "PPTA DR3",
+  "report": "2023-reardon-ppta-dr3",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2023-reardon-ppta-dr3/REPORT.md",
+  "venue": "ApJL",
+  "year": 2023,
+  "field": "gravitational waves",
+  "area": "Physics",
+  "verdict": "Partially reproduced",
+  "main_issue": "Numbers differ, cause unknown",
+  "finding": "Recount of the PPTA DR3 gravitational-wave background search from the MCMC chains, pair densities and scrambled skies in the authors' GitHub repository, not a re-run of the inference. 15 of 24 claims, frozen before the download, reproduce, 3 are near misses and 6 do not reproduce. Those that reproduce include the four sky-scramble p-values (137, 149, 181 and 121 of 9,999 skies). Two checks recomputed those scrambled ratios from the deposited skies and matched the stored values to about 1e-12. Two printed numbers stand out. The text gives 2.7 +0.8 -0.7 for the most recent 6 yr slice, but the deposited window has a lower error of 1.65. The paper's own vector figure plots that file, with the same ends for its 95% range, and we don't know where 0.7 came from. N_comp is printed as floor(6605 / 240) = 28, but the formula gives 27, and so does the deposited code. We can't tell which number the published chains used. Neither point shows that the paper's conclusions are wrong. At least three of the nine misses come from our choice of target: n_eff needs raw samples that are not in the repository, and the two fixed-index claims come from the factorized likelihood. Estimates that remove the kernel smoothing put n_eff at 355 to 359, against 355 printed. Read from its vector figure, the factorized likelihood gives a Bayes factor of 10^6.84 (10^6.8 printed), but an amplitude of -14.653, not -14.69. Its bins are wide, so we raise that as a question, not an error. Dropping the first 25% of each full chain, a reading declared in advance, gives 9, 7 and 8, which our rule would call Not reproduced. Burn-in was probably already removed, but we can't confirm it. A blind recount agreed with us wherever both used the same method, and it found the N_comp problem. An adversarial review found 2 blockers and 12 corrections in our first draft. It has not read the final version.",
+  "rerun_date": "2026-11-30"
+ },
+ {
   "paper": "NANOGrav 15 yr New Physics",
   "report": "2023-afzal-nanograv15-newphysics",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2023-afzal-nanograv15-newphysics/REPORT.md",

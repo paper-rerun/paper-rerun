@@ -1,0 +1,81 @@
+1. 6 yr windows against the printed 2.7 +0.8 -0.7
+  -58884_DE44 share below 10^-16.5: 0.018
+  equal-tailed, A: 2.7503 +0.7188 -0.6641 (n 415101)
+  only log10 A > -16, A: 2.7695 +0.7134 -0.6265 (n 405113)
+  only log10 A > -15, A: 2.7850 +0.7071 -0.6020 (n 397437)
+  HDI in A: 2.023 to 3.404, around the median +0.654 -0.727
+  HDI in log10 A: 2.233 to 3.669, around the median +0.918 -0.517
+  uniform prior in A: 2.930 +0.744 -0.616
+  fifth 0, A: 2.7554 +0.7116 -0.7124 (n 83021)
+  fifth 1, A: 2.7752 +0.7480 -0.6721 (n 83020)
+  fifth 2, A: 2.7514 +0.6637 -0.7077 (n 83020)
+  fifth 3, A: 2.7334 +0.7066 -0.5882 (n 83020)
+  fifth 4, A: 2.7411 +0.7596 -0.6818 (n 83020)
+  -59249_DE44 share below 10^-16.5: 0.0124
+  equal-tailed, A: 2.4975 +0.6549 -0.5998 (n 574640)
+  only log10 A > -16, A: 2.5116 +0.6500 -0.5830 (n 565122)
+  only log10 A > -15, A: 2.5264 +0.6421 -0.5549 (n 555340)
+  HDI in A: 1.880 to 3.125, around the median +0.627 -0.617
+  HDI in log10 A: 2.017 to 3.308, around the median +0.810 -0.481
+  uniform prior in A: 2.673 +0.662 -0.575
+  fifth 0, A: 2.5032 +0.6429 -0.5954 (n 114928)
+  fifth 1, A: 2.4919 +0.6676 -0.6095 (n 114928)
+  fifth 2, A: 2.4887 +0.6308 -0.6142 (n 114928)
+  fifth 3, A: 2.5217 +0.6763 -0.6061 (n 114928)
+  fifth 4, A: 2.4812 +0.6492 -0.5752 (n 114928)
+  -59614_DE44 share below 10^-16.5: 0.0739
+  equal-tailed, A: 2.6789 +0.7315 -1.6327 (n 348384)
+  only log10 A > -16, A: 2.7843 +0.6699 -0.7928 (n 313635)
+  only log10 A > -15, A: 2.8357 +0.6556 -0.6404 (n 293427)
+  HDI in A: 2.001 to 3.750, around the median +1.071 -0.678
+  HDI in log10 A: 2.097 to 3.886, around the median +1.207 -0.582
+  uniform prior in A: 2.971 +0.668 -0.614
+  fifth 0, A: 2.6478 +0.7479 -1.8082 (n 69677)
+  fifth 1, A: 2.7454 +0.6410 -1.4327 (n 69677)
+  fifth 2, A: 2.6271 +0.7320 -2.0002 (n 69677)
+  fifth 3, A: 2.7280 +0.7394 -1.2069 (n 69677)
+  fifth 4, A: 2.6820 +0.7401 -1.6729 (n 69676)
+
+2. Hypermodel chain with free index
+  nmodel range -0.4999040551519631 1.499965667629257
+  nocorr gamma, nmodel > 0.5: 3.3779 +2.4961 -2.3756 (n 3643)
+  nocorr gamma, nmodel < 0.5: 3.8691 +0.3928 -0.4101 (n 1973)
+  nocorr gamma, all rows: 3.7589 +1.5219 -2.1150 (n 5616)
+  hd gamma, nmodel > 0.5: 3.9064 +0.4829 -0.4629 (n 3643)
+  hd gamma, nmodel < 0.5: 3.6307 +2.2339 -2.4718 (n 1973)
+  hd gamma, all rows: 3.8861 +0.7429 -0.9230 (n 5616)
+  switches between models: 716
+  block bootstrap of the Bayes factor, 10 blocks: 2.5/50/97.5% [1.631 1.848 2.102]
+  block bootstrap of the Bayes factor, 20 blocks: 2.5/50/97.5% [1.624 1.849 2.083]
+  block bootstrap of the Bayes factor, 40 blocks: 2.5/50/97.5% [1.621 1.847 2.111]
+  BayesEphem run, HD gamma: 4.1080 +0.7389 -0.6355 (n 1728)
+  BayesEphem run, Bayes factor 0.667
+
+3. n_eff from different widths
+  pulsars 30 position norms 0.9999999999999999 1.0
+  corr_hd_reweight_more1713 0.274: half-width 387.1, sd 414.7, half-width range 0.311 to 0.744, kernel taken out (rough) 272.9, smallest 0.148
+  corr_hd_reweight_more1713 silverman: half-width 387.2, sd 414.7, half-width range 0.324 to 0.702
+  corr_hd_fixA 0.274: half-width 386.3, sd 414.2, half-width range 0.317 to 0.708, kernel taken out (rough) 286.2, smallest 0.160
+  corr_hd_fixA silverman: half-width 385.3, sd 413.4, half-width range 0.334 to 0.711
+
+4. Name lists that do not fit their chain
+  commonNoise_pl_nocorr_freegam_DE421_BE (1408, 277) names 279 unique 279
+   in this list and not in BE_BE2: ['sat_orb_elements_0', 'sat_orb_elements_1', 'sat_orb_elements_2', 'sat_orb_elements_3', 'sat_orb_elements_4', 'sat_orb_elements_5']
+   in BE_BE2 and not in this list: []
+   same order once those are dropped: True
+  own list: gw_pl_nocorr_freegam_gamma at column 264: 3.9548 +1.0284 -0.4797 (n 1408)
+  own list: gw_pl_nocorr_freegam_log10_A at column 265: -14.5453 +0.1846 -0.5570 (n 1408)
+  own list: nmodel at column 278, past the 277 columns
+  BE_BE2 list: gw_pl_nocorr_freegam_gamma at column 264: 3.9548 +1.0284 -0.4797 (n 1408)
+  BE_BE2 list: gw_pl_nocorr_freegam_log10_A at column 265: -14.5453 +0.1846 -0.5570 (n 1408)
+  BE_BE2 list: nmodel at column 272: -0.0098 +0.3518 -0.3134 (n 1408)
+  commonNoise_pl_nocorr_freegam_DE438_BE (1323, 277) names 279 unique 279
+   in this list and not in BE_BE2: ['sat_orb_elements_0', 'sat_orb_elements_1', 'sat_orb_elements_2', 'sat_orb_elements_3', 'sat_orb_elements_4', 'sat_orb_elements_5']
+   in BE_BE2 and not in this list: []
+   same order once those are dropped: True
+  own list: gw_pl_nocorr_freegam_gamma at column 264: 4.0373 +0.6372 -0.4650 (n 1323)
+  own list: gw_pl_nocorr_freegam_log10_A at column 265: -14.5740 +0.1871 -0.3022 (n 1323)
+  own list: nmodel at column 278, past the 277 columns
+  BE_BE2 list: gw_pl_nocorr_freegam_gamma at column 264: 4.0373 +0.6372 -0.4650 (n 1323)
+  BE_BE2 list: gw_pl_nocorr_freegam_log10_A at column 265: -14.5740 +0.1871 -0.3022 (n 1323)
+  BE_BE2 list: nmodel at column 272: -0.0108 +0.3398 -0.3315 (n 1323)

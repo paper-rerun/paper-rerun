@@ -1,0 +1,100 @@
+== printed 2.7 +0.8 -0.7: every 6-yr window, authors' KDE grid and raw samples, log-uniform prior, 16/50/84
+  6yr # 1  grid 0.054 +0.709 -0.050                                          raw 0.055 +0.734 -0.051
+  6yr # 2  grid 0.057 +0.865 -0.054                                          raw 0.057 +0.843 -0.053
+  6yr # 3  grid 0.032 +0.325 -0.029                                          raw 0.032 +0.337 -0.029
+  6yr # 4  grid 0.022 +0.168 -0.020                                          raw 0.023 +0.168 -0.020
+  6yr # 5  grid 0.095 +0.498 -0.091                                          raw 0.093 +0.492 -0.089
+  6yr # 6  grid 0.057 +0.465 -0.054                                          raw 0.056 +0.455 -0.053
+  6yr # 7  grid 1.347 +0.750 -1.290                                          raw 1.350 +0.655 -1.292
+  6yr # 8  grid 1.529 +0.705 -0.857                                          raw 1.589 +0.610 -0.904
+  6yr # 9  grid 1.187 +1.047 -1.168                                          raw 1.240 +1.000 -1.220
+  6yr #10  grid 2.379 +1.097 -2.306                                          raw 2.414 +1.053 -2.337
+  6yr #11  grid 2.700 +0.777 -0.732   <-- rounds to 2.7 +0.8 -0.7            raw 2.750 +0.719 -0.664
+  6yr #12  grid 2.535 +0.729 -0.687                                          raw 2.497 +0.655 -0.600
+  6yr #13  grid 2.700 +0.777 -1.654                                          raw 2.679 +0.731 -1.633
+  9yr # 1  grid 0.024 +0.206 -0.021                                          raw 0.024 +0.207 -0.021
+  9yr # 2  grid 0.230 +0.443 -0.223                                          raw 0.233 +0.454 -0.227
+  9yr # 3  grid 0.029 +0.232 -0.026                                          raw 0.028 +0.240 -0.025
+  9yr # 4  grid 0.865 +0.570 -0.826                                          raw 0.908 +0.466 -0.868
+  9yr # 5  grid 1.187 +0.441 -0.755                                          raw 1.172 +0.472 -0.723
+  9yr # 6  grid 0.296 +1.233 -0.289                                          raw 0.295 +1.242 -0.289
+  9yr # 7  grid 1.628 +0.751 -1.613                                          raw 1.655 +0.764 -1.640
+  9yr # 8  grid 2.097 +0.438 -0.662                                          raw 2.075 +0.417 -0.522
+  9yr # 9  grid 1.848 +0.532 -0.926                                          raw 1.861 +0.464 -0.913
+  9yr #10  grid 2.379 +0.497 -0.532                                          raw 2.366 +0.445 -0.424
+
+== latest window (6yr #13): alternative definitions
+  raw quantiles 2.5/5/16/50/84/95/97.5: [3.000e-03 1.000e-02 1.046e+00 2.679e+00 3.410e+00 3.924e+00 4.209e+00]
+  HDI in log10 A                     [2.097, 3.886]: about median 2.679 +1.207 -0.582
+  HDI in A                           [2.001, 3.750]: about median 2.679 +1.071 -0.678
+  uniform-in-A prior                  2.971 +0.668 -0.614
+  uniform-in-A prior, KDE grid        3.064 +0.881 -0.830
+  low tail removed, log10 A > -17       2.733 +0.700 -1.047  kept 0.950
+  low tail removed, log10 A > -16.5     2.757 +0.685 -0.904  kept 0.926
+  low tail removed, log10 A > -16       2.784 +0.670 -0.793  kept 0.900
+  low tail removed, log10 A > -15.5     2.806 +0.662 -0.715  kept 0.876
+  low tail removed, log10 A > -15.25    2.818 +0.660 -0.681  kept 0.861
+  low tail removed, log10 A > -15       2.836 +0.656 -0.640  kept 0.842
+  extra burn-in 10%                  2.681 +0.728 -1.584
+  extra burn-in 25%                  2.688 +0.730 -1.606
+  extra burn-in 50%                  2.700 +0.746 -1.522
+  mean/std in A: 2.421 +- 1.165 ; log10: -14.854 +- 0.773
+  16th percentile in 10 contiguous parts: [0.58 1.16 1.47 1.08 0.4  0.91 1.35 1.62 1.12 0.83]
+  #11: 200 repeats of the script's 100k draws: p15 [1.968] p16 [1.968] p50 [2.7] p84 [3.477, 3.704] (distinct values)
+  #13: 200 repeats of the script's 100k draws: p15 [0.716, 0.763, 0.812, 0.865] p16 [0.922, 0.982, 1.036, 1.046] p50 [2.7] p84 [3.477] (distinct values)
+
+== first 9-yr slice: how many samples lie above log10 A = -14.69 (the 99.8% claim)
+  rows above: 7 of 102800, distinct values 2: [-14.6476 -14.6433]
+  their row indices: [80229, 80230, 80231, 80232, 81686, 81687, 81688]
+   grid y=-14.9255 A=1.187 CDF=0.95890
+   grid y=-14.8980 A=1.265 CDF=0.96966
+   grid y=-14.8706 A=1.347 CDF=0.97814
+   grid y=-14.8431 A=1.435 CDF=0.98471
+   grid y=-14.8157 A=1.529 CDF=0.98972
+   grid y=-14.7882 A=1.628 CDF=0.99335
+   grid y=-14.7608 A=1.735 CDF=0.99580
+   grid y=-14.7333 A=1.848 CDF=0.99733
+   grid y=-14.7059 A=1.968 CDF=0.99824
+   grid y=-14.6784 A=2.097 CDF=0.99881
+   grid y=-14.6510 A=2.234 CDF=0.99922
+   grid y=-14.6235 A=2.379 CDF=0.99952
+
+== lower end of the intermediate limits: is 1.2 on a grid boundary for 6yr #4 and 9yr #3?
+  6yr #4: [(1.114, 0.93915), (1.187, 0.94882), (1.265, 0.95728), (1.347, 0.96457)] p95 over 200 repeats of the draws: [1.187, 1.265]
+  9yr #3: [(1.187, 0.93706), (1.265, 0.95174), (1.347, 0.96393)] p95 over 200 repeats of the draws: [1.265, 1.347]
+
+== script's Savage-Dickey value (1/7 / median density below -16.5, log-uniform) against its hard-coded flags
+  6yr # 1 flag=upper limit  BF(log-uniform)=     0.50  p2.5=-17.91 p16=-17.44 (log10 A)
+  6yr # 2 flag=upper limit  BF(log-uniform)=     0.50  p2.5=-17.91 p16=-17.44 (log10 A)
+  6yr # 3 flag=upper limit  BF(log-uniform)=     0.42  p2.5=-17.93 p16=-17.53 (log10 A)
+  6yr # 4 flag=upper limit  BF(log-uniform)=     0.39  p2.5=-17.93 p16=-17.57 (log10 A)
+  6yr # 5 flag=upper limit  BF(log-uniform)=     0.57  p2.5=-17.91 p16=-17.37 (log10 A)
+  6yr # 6 flag=upper limit  BF(log-uniform)=     0.50  p2.5=-17.92 p16=-17.45 (log10 A)
+  6yr # 7 flag=detection    BF(log-uniform)=     1.58  p2.5=-17.72 p16=-16.24 (log10 A)
+  6yr # 8 flag=detection    BF(log-uniform)=     2.79  p2.5=-17.48 p16=-15.16 (log10 A)
+  6yr # 9 flag=detection    BF(log-uniform)=     1.17  p2.5=-17.79 p16=-16.70 (log10 A)
+  6yr #10 flag=detection    BF(log-uniform)=     1.69  p2.5=-17.71 p16=-16.11 (log10 A)
+  6yr #11 flag=detection    BF(log-uniform)=    12.33  p2.5=-15.95 p16=-14.68 (log10 A)
+  6yr #12 flag=detection    BF(log-uniform)=    17.61  p2.5=-15.21 p16=-14.72 (log10 A)
+  6yr #13 flag=detection    BF(log-uniform)=     2.89  p2.5=-17.48 p16=-14.98 (log10 A)
+  9yr # 1 flag=upper limit  BF(log-uniform)=     0.40  p2.5=-17.93 p16=-17.56 (log10 A)
+  9yr # 2 flag=upper limit  BF(log-uniform)=     0.75  p2.5=-17.89 p16=-17.20 (log10 A)
+  9yr # 3 flag=upper limit  BF(log-uniform)=     0.41  p2.5=-17.92 p16=-17.53 (log10 A)
+  9yr # 4 flag=detection    BF(log-uniform)=     1.46  p2.5=-17.74 p16=-16.40 (log10 A)
+  9yr # 5 flag=detection    BF(log-uniform)=     2.88  p2.5=-17.54 p16=-15.35 (log10 A)
+  9yr # 6 flag=upper limit  BF(log-uniform)=     0.73  p2.5=-17.87 p16=-17.20 (log10 A)
+  9yr # 7 flag=detection    BF(log-uniform)=     1.06  p2.5=-17.81 p16=-16.80 (log10 A)
+  9yr # 8 flag=detection    BF(log-uniform)=     5.06  p2.5=-17.12 p16=-14.81 (log10 A)
+  9yr # 9 flag=detection    BF(log-uniform)=     2.95  p2.5=-17.49 p16=-15.02 (log10 A)
+  9yr #10 flag=detection    BF(log-uniform)=    17.65  p2.5=-15.06 p16=-14.71 (log10 A)
+
+== hypermodels: do off-model parameters stay inside their priors?
+  commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440
+    hd     off-model rows 1973: log10_A range [-17.998, -11.003], outside [-18, -11]: 0 ; gamma range [0.008, 6.997], outside [0, 7]: 0
+    nocorr off-model rows 3643: log10_A range [-17.998, -11.002], outside [-18, -11]: 0 ; gamma range [0.001, 6.998], outside [0, 7]: 0
+  commonNoise_pl_nocorr_fixgam_v_pl_hd_fixgam_DE440
+    hd     off-model rows 1913: log10_A range [-17.995, -14.007], outside [-18, -14]: 0
+    nocorr off-model rows 3226: log10_A range [-17.998, -14.000], outside [-18, -14]: 0
+  commonNoise_pl_nocorr_freegam_v_pl_hd_freegam_DE440_BE_BE2
+    hd     off-model rows 2590: log10_A range [-18.000, -11.001], outside [-18, -11]: 0 ; gamma range [0.001, 7.000], outside [0, 7]: 0
+    nocorr off-model rows 1728: log10_A range [-17.993, -11.000], outside [-18, -11]: 0 ; gamma range [0.008, 6.999], outside [0, 7]: 0
