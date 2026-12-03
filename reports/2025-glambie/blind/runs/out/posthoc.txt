@@ -1,0 +1,82 @@
+## A. Increase 36 +- 10 %: candidate error formulas (printed 10)
+  ratio, independent, 95%: 16.76
+  ratio, independent, /1.96 (1 sigma): 8.55
+  difference err / r1, 95%: 13.98
+  difference err / r1, 1 sigma: 7.13
+  e2/r1 only: 9.78
+  e1/r1 only: 9.99
+  (e1+e2)/2 / r1: 9.88
+  ratio, errors fully correlated (e2/r2 - e1/r1): 3.84
+## B. Discussion 18.1 +- 0.9 mm (Table 1 says 18.05 +- 1.07)
+  calendar 2000-2023: 18.048 +- 1.068
+  sum of regional hydro Y-B: 17.792 +- 0.996
+  sum of regional hydro Y-A: 17.611 +- 0.967
+  calendar 2000-2022: 16.536 +- 1.015
+  calendar 2001-2022: 16.321 +- 0.967
+  calendar 2000-2023: 18.048 +- 1.068
+  calendar 2001-2023: 17.833 +- 1.022
+  1.07/1.96*1.645 (90% CI) = 0.896
+## C. Low latitudes: data groups and per-year values
+  combined: n=24 mean mwe=-0.4207 mean Gt=-0.8500 sum Gt=-20.40
+  demdiff_and_glaciological: n=24 mean mwe=-0.4207 mean Gt=-0.8500 sum Gt=-20.40
+  year, area, combined_mwe, combined_gt:  [(2000.0, 2354.9, 0.158, 0.371), (2001.0, 2327.1, -0.132, -0.307), (2002.0, 2299.2, -0.561, -1.286), (2003.0, 2271.4, -0.698, -1.582), (2004.0, 2243.5, -1.101, -2.462), (2005.0, 2215.6, -1.254, -2.77), (2006.0, 2187.8, -0.297, -0.647), (2007.0, 2159.9, 0.137, 0.294), (2008.0, 2132.1, 0.505, 1.074), (2009.0, 2104.2, -0.878, -1.841), (2010.0, 2076.3, -0.889, -1.841), (2011.0, 2048.5, -0.061, -0.124), (2012.0, 2020.6, -0.009, -0.018), (2013.0, 1992.8, -0.278, -0.552), (2014.0, 1964.9, -0.122, -0.24), (2015.0, 1937.1, -0.875, -1.69), (2016.0, 1909.2, -1.245, -2.369), (2017.0, 1881.3, -0.344, -0.646), (2018.0, 1853.5, -0.055, -0.101), (2019.0, 1825.6, -0.495, -0.901), (2020.0, 1797.8, -0.314, -0.563), (2021.0, 1769.9, 0.054, 0.095), (2022.0, 1742.1, 0.003, 0.006), (2023.0, 1714.2, -1.347, -2.302)]
+  2001-2023: mean mwe=-0.4459 mean Gt=-0.9031
+  2002-2023: mean mwe=-0.4601 mean Gt=-0.9302
+  2000-2019: mean mwe=-0.4247 mean Gt=-0.8818
+  printed mwe*area check: -0.38 * 2.369e3/1000 *... Gt/mwe ratio printed = 2.105 kkm2, file mean area = 2034.6 km2
+## D. '14 out of 19': specific (m w.e.) halves instead of Gt
+  Y-B mwe: increased=14 slowed=[('3_arctic_canada_north', -0.324, -0.264), ('4_arctic_canada_south', -0.606, -0.538), ('6_iceland', -1.112, -0.465), ('8_scandinavia', -0.68, -0.474), ('16_low_latitudes', -0.423, -0.419)]
+  Y-A mwe: increased=14 slowed=[('3_arctic_canada_north', -0.336, -0.229), ('4_arctic_canada_south', -0.61, -0.509), ('6_iceland', -1.066, -0.456), ('8_scandinavia', -0.68, -0.578), ('16_low_latitudes', -0.423, -0.419)]
+## E. Relative loss, decimals, by size class (Table 1 area <= 15,000 small)
+  1_alaska: area=90055 large rel=-8.85% (Table1 mm*362.5/mass=8.86%)
+  2_western_canada_us: area=14602 small rel=-22.80% (Table1 mm*362.5/mass=22.89%)
+  3_arctic_canada_north: area=105037 large rel=-3.04% (Table1 mm*362.5/mass=3.04%)
+  4_arctic_canada_south: area=40888 large rel=-7.25% (Table1 mm*362.5/mass=7.25%)
+  5_greenland_periphery: area=89717 large rel=-6.72% (Table1 mm*362.5/mass=6.71%)
+  6_iceland: area=11020 small rel=-5.94% (Table1 mm*362.5/mass=5.91%)
+  7_svalbard: area=34489 large rel=-5.05% (Table1 mm*362.5/mass=5.07%)
+  8_scandinavia: area=2965 small rel=-14.42% (Table1 mm*362.5/mass=14.50%)
+  9_russian_arctic: area=51633 large rel=-3.23% (Table1 mm*362.5/mass=3.22%)
+  10_north_asia: area=2493 small rel=-23.14% (Table1 mm*362.5/mass=23.81%)
+  11_central_europe: area=2150 small rel=-38.75% (Table1 mm*362.5/mass=38.63%)
+  12_caucasus_middle_east: area=1286 small rel=-35.51% (Table1 mm*362.5/mass=36.25%)
+  13_central_asia: area=49747 large rel=-8.49% (Table1 mm*362.5/mass=8.49%)
+  14_south_asia_west: area=33568 large rel=-5.05% (Table1 mm*362.5/mass=5.05%)
+  15_south_asia_east: area=14942 small rel=-21.45% (Table1 mm*362.5/mass=21.32%)
+  16_low_latitudes: area=2369 small rel=-22.67% (Table1 mm*362.5/mass=20.14%)
+  17_southern_andes: area=29429 large rel=-12.79% (Table1 mm*362.5/mass=12.76%)
+  18_new_zealand: area=986 small rel=-29.15% (Table1 mm*362.5/mass=27.46%)
+  19_antarctic_and_subantarctic: area=127845 large rel=-1.47% (Table1 mm*362.5/mass=1.47%)
+## F. Aggregated regions quoted in the text
+  GRL+ANT calendar 2000-2023: -53.26 +- 11.33 Gt/yr (printed -53 +- 11)
+  GRL+ANT calendar 2000-2019: -41.86 +- 11.82 Gt/yr (printed -53 +- 11)
+  GRL+ANT hydro Y-B 2000-2023: -51.97
+  global calendar 2000-2019: -245.6 Gt/yr
+  2002-2021 global Gt/yr: -262.0; vs Greenland 0.62 mm/yr = 225 Gt/yr -> ratio 1.166
+  share of observed SLR: 0.72/3.64=0.198, 0.62/3.64=0.170, 1.19/3.64=0.327
+  +2.27 m w.e. * 705,221 km2 = 1601 Gt; 1602/362.5 = 4.42 mm
+## G. Area in 2000: Table 1 vs file glacier_area of first hydro year and calendar 2000
+  1_alaska: Table1=90055 hydro_first=89951 cal2000=89847
+  2_western_canada_us: Table1=14602 hydro_first=14583 cal2000=14563
+  3_arctic_canada_north: Table1=105037 hydro_first=105019 cal2000=105001
+  4_arctic_canada_south: Table1=40888 hydro_first=40880 cal2000=40872
+  5_greenland_periphery: Table1=89717 hydro_first=89533 cal2000=89349
+  6_iceland: Table1=11020 hydro_first=11010 cal2000=11000
+  7_svalbard: Table1=34489 hydro_first=34467 cal2000=34445
+  8_scandinavia: Table1=2965 hydro_first=2963 cal2000=2961
+  9_russian_arctic: Table1=51633 hydro_first=51623 cal2000=51613
+  10_north_asia: Table1=2493 hydro_first=2490 cal2000=2488
+  11_central_europe: Table1=2150 hydro_first=2146 cal2000=2141
+  12_caucasus_middle_east: Table1=1286 hydro_first=1284 cal2000=1283
+  13_central_asia: Table1=49747 hydro_first=49725 cal2000=49702
+  14_south_asia_west: Table1=33568 hydro_first=33538 cal2000=33508
+  15_south_asia_east: Table1=14942 hydro_first=14924 cal2000=14907
+  16_low_latitudes: Table1=2369 hydro_first=2355 cal2000=2355
+  17_southern_andes: Table1=29429 hydro_first=29389 cal2000=29403
+  18_new_zealand: Table1=986 hydro_first=980 cal2000=982
+  19_antarctic_and_subantarctic: Table1=127845 hydro_first=127576 cal2000=127665
+  global: Table1=705221 cal2000=704083
+  Table1 area sum = 705221; mass sum = 121731
+  area err quadrature = 11632 (printed 11,631)
+## H. Table 1 global mwe vs regional: sum(mwe*area)/area
+  -0.404

@@ -31,11 +31,12 @@ AREAS = {
 	"machine learning": "Computing", "chemistry": "Materials and chemistry",
 	"molecular simulation": "Materials and chemistry",
 	"weather and climate": "Earth sciences", "gravitational waves": "Physics",
-	"neuroscience": "Neuroscience",
+	"neuroscience": "Neuroscience", "glaciers": "Earth sciences",
 }
 
 # The main thing each rerun found, in one category, read from the report
 MAIN_ISSUE = {
+	"2025-glambie": "Error level not stated in the data documentation",
 	"2023-reardon-ppta-dr3": "Numbers differ, cause unknown",
 	"2023-afzal-nanograv15-newphysics": "Corrupt block in a deposited chain, and four dropped minus signs",
 	"2024-gohil-osl-dynamics": "Group labels swapped in the figure script",

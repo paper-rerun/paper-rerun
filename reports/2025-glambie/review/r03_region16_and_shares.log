@@ -1,0 +1,29 @@
+24 rows 2000.0-2024.0 (as the draft)
+  mwe_per_year   ours -0.4207 ± 0.0661  printed -0.38 ± 0.06  -> X (centre 4.07, error 0.61 steps)
+  gt_per_year    ours -0.8500 ± 0.1549  printed -0.8 ± 0.1  -> N (centre 0.50, error 0.55 steps)
+  mm_cumulative  ours 0.0563 ± 0.0103  printed 0.05 ± 0.01  -> N (centre 0.63, error 0.03 steps)
+  relative loss vs 90 Gt: -22.7% (printed -20%)
+  x1.96 errors: mwe 0.1295, Gt 0.3035, mm 0.0201
+  halves Gt/yr: -0.927 (12 yr), -0.773 (12 yr)
+23 rows 2000.0-2023.0 (drop calendar 2023)
+  mwe_per_year   ours -0.3804 ± 0.0582  printed -0.38 ± 0.06  -> R (centre 0.04, error 0.18 steps)
+  gt_per_year    ours -0.7869 ± 0.1364  printed -0.8 ± 0.1  -> R (centre 0.13, error 0.36 steps)
+  mm_cumulative  ours 0.0499 ± 0.0087  printed 0.05 ± 0.01  -> R (centre 0.01, error 0.13 steps)
+  relative loss vs 90 Gt: -20.1% (printed -20%)
+  x1.96 errors: mwe 0.1140, Gt 0.2673, mm 0.0170
+  halves Gt/yr: -0.927 (12 yr), -0.634 (11 yr)
+23 rows 2001.0-2024.0 (drop 2000)
+  mwe_per_year   ours -0.4459 ± 0.0682  printed -0.38 ± 0.06  -> X (centre 6.59, error 0.82 steps)
+  gt_per_year    ours -0.9031 ± 0.1599  printed -0.8 ± 0.1  -> N (centre 1.03, error 0.60 steps)
+  mm_cumulative  ours 0.0573 ± 0.0101  printed 0.05 ± 0.01  -> N (centre 0.73, error 0.01 steps)
+  relative loss vs 90 Gt: -23.1% (printed -20%)
+  x1.96 errors: mwe 0.1338, Gt 0.3134, mm 0.0199
+  halves Gt/yr: -1.045 (11 yr), -0.773 (12 yr)
+
+global total -6542.47; without region 16 calendar 2023 (-2.30): -6540.17 (printed -6542)
+
+shares (printed Alaska 22, Canadian Arctic 20, Greenland 13, Southern Andes 10):
+  sum of regional cumulative (draft)   Alaska 22.63  Can. Arctic 19.96  Greenland 13.06  S. Andes 9.46
+  sum of regional mean rates           Alaska 22.48  Can. Arctic 19.82  Greenland 12.97  S. Andes 9.80
+  global calendar rate (-272.6)        Alaska 22.31  Can. Arctic 19.68  Greenland 12.87  S. Andes 9.73
+  Table 1 rates / 273                  Alaska 22.27  Can. Arctic 19.63  Greenland 12.86  S. Andes 9.71

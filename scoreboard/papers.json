@@ -1,5 +1,18 @@
 [
  {
+  "paper": "GlaMBIE",
+  "report": "2025-glambie",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-glambie/REPORT.md",
+  "venue": "Nature",
+  "year": 2025,
+  "field": "glaciers",
+  "area": "Earth sciences",
+  "verdict": "Not reproduced",
+  "main_issue": "Error level not stated in the data documentation",
+  "finding": "Recount of the global glacier mass-change assessment from the combined annual series the team deposited at WGMS, not a rerun of the combination. Under the rule we froze before reading the data it is Not reproduced, 5 of 71 claims, because the rule multiplied the stored errors by 1.96: the dataset documentation gives no confidence level and the Methods write the equations at 1 sigma. Read as stored, the errors are the printed ones and 67 of 71 reproduce, 3 are near misses and 1 is not reproduced: the -6,542 ± 387 Gt total, the -273 ± 16 Gt/yr rate, both halves, the 2023 record and 18 of 19 regional rows of Table 1, centres and errors. What is left is small. The low-latitudes row matches the deposited file only without its 2023 row, so Table 1 seems to cover 2000-2022 for that region. The Discussion gives 18.1 ± 0.9 mm where Table 1 gives 18.05 ± 1.07, and 0.9 is that error converted to 90%. The ±10% on the 36% increase is below the ±16.8 of independent propagation. The 14 of 19 regions losing more in the second half holds per square metre, not in Gt. A blind recount got the same values, and an adversarial review corrected three statements in our first draft, including our explanation for the low latitudes.",
+  "rerun_date": "2026-12-02"
+ },
+ {
   "paper": "PPTA DR3",
   "report": "2023-reardon-ppta-dr3",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2023-reardon-ppta-dr3/REPORT.md",

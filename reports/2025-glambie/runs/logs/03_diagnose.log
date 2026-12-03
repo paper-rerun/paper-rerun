@@ -1,0 +1,37 @@
+1. Low latitudes, region 16 (printed: -0.38 +- 0.06 m w.e./yr, -0.8 +- 0.1 Gt/yr, 0.05 +- 0.01 mm)
+  hydrological_years: 24 rows, mwe -0.4207 +- 0.0661, Gt -0.8500 +- 0.1549, mm 0.0563
+   mean area 2034.6 km2, Gt/area -> -0.4178 m w.e.
+   data group demdiff_and_glaciological: mwe -0.4207, Gt -0.8500, mm 0.0563
+  calendar_years: 24 rows, mwe -0.4207 +- 0.0661, Gt -0.8500 +- 0.1549, mm 0.0563
+   mean area 2034.6 km2, Gt/area -> -0.4178 m w.e.
+
+2. Every region: hydrological against calendar-year files (centre of m w.e./yr and Gt/yr)
+   1: hydrological -0.7240 -60.814 | calendar -0.7320 -61.411
+   2: hydrological -0.6781 -9.026 | calendar -0.6947 -9.244
+   3: hydrological -0.2941 -30.537 | calendar -0.2931 -30.427
+   4: hydrological -0.5723 -23.105 | calendar -0.5701 -23.010
+   5: hydrological -0.4417 -35.089 | calendar -0.4466 -35.437
+   6: hydrological -0.7883 -8.348 | calendar -0.7841 -8.295
+   7: hydrological -0.4145 -13.681 | calendar -0.4182 -13.795
+   8: hydrological -0.5771 -1.653 | calendar -0.5826 -1.668
+   9: hydrological -0.3157 -16.053 | calendar -0.3152 -16.018
+  10: hydrological -0.5620 -1.321 | calendar -0.5765 -1.355
+  11: hydrological -1.0571 -1.970 | calendar -1.0615 -1.972
+  12: hydrological -0.6233 -0.740 | calendar -0.6219 -0.737
+  13: hydrological -0.2164 -10.424 | calendar -0.2178 -10.484
+  14: hydrological -0.1708 -5.433 | calendar -0.1763 -5.611
+  15: hydrological -0.5219 -7.292 | calendar -0.5269 -7.355
+  16: hydrological -0.4207 -0.850 | calendar -0.4207 -0.850
+  17: hydrological -0.9270 -26.529 | calendar -0.9193 -26.283
+  18: hydrological -0.9614 -0.837 | calendar -0.9608 -0.833
+  19: hydrological -0.1380 -16.883 | calendar -0.1455 -17.819
+
+3. The 36 +- 10% increase
+  halves -230.72 +- 23.05 and -314.48 +- 22.55, increase 36.30%
+  independent relative errors: +- 16.76
+  difference of the rates over the first rate: +- 13.98
+  only the second-half error: +- 9.78, only the first: +- 13.62
+  errors at 1 sigma (stored / 1.96), independent: +- 8.55
+
+4. Cumulative sea level, Table 1 (18.05 +- 1.07) against the Discussion (18.1 +- 0.9)
+  18.048 +- 1.068 mm

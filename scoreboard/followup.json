@@ -43,6 +43,13 @@
  },
  {
   "kind": "Issue",
+  "paper": "GlaMBIE",
+  "repository": "WGMS dataset 10.5904/wgms-glambie-2024-07 and earthwave/glambie (issues disabled, so by e-mail to the corresponding author)",
+  "ask": "State the confidence level of the error columns in the dataset documentation; confirm that Table 1 covers 2000-2022 for the low latitudes, while the deposited file includes 2023; whether the 18.1 ± 0.9 mm of the Discussion is a 90% interval; and how the ±10% on the 36% increase was computed.",
+  "status": "ready"
+ },
+ {
+  "kind": "Issue",
   "paper": "PPTA DR3",
   "repository": "danielreardon/PPTA-DR3",
   "ask": "Where the -0.7 lower error of the most recent 6 yr slice comes from, since the deposited window and the paper's own figure do not give it; whether the published chains used 27 or 28 components, since floor(6605 / 240) is 27; how the factorized-likelihood amplitude of -14.69 was computed; and the raw pair samples behind n_eff. Smaller: two name lists with six extra parameters, and ppta_dr3_utils.py does not compile in Python 3.",

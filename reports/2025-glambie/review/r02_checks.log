@@ -1,0 +1,128 @@
+1. FILE ANOMALIES
+  problems found: 0
+
+  data groups present per region (hydrological files):
+    1: full ['demdiff_and_glaciological'] partial ['altimetry', 'gravimetry']
+    2: full ['demdiff_and_glaciological'] partial ['altimetry']
+    3: full ['demdiff_and_glaciological'] partial ['altimetry', 'gravimetry']
+    4: full ['demdiff_and_glaciological'] partial ['altimetry', 'gravimetry']
+    5: full ['demdiff_and_glaciological'] partial ['altimetry']
+    6: full ['demdiff_and_glaciological'] partial ['altimetry', 'gravimetry']
+    7: full ['demdiff_and_glaciological'] partial ['altimetry', 'gravimetry']
+    8: full ['demdiff_and_glaciological'] partial []
+    9: full ['demdiff_and_glaciological'] partial ['altimetry', 'gravimetry']
+   10: full ['demdiff_and_glaciological'] partial []
+   11: full ['demdiff_and_glaciological'] partial []
+   12: full ['demdiff_and_glaciological'] partial []
+   13: full ['demdiff_and_glaciological'] partial ['altimetry']
+   14: full ['demdiff_and_glaciological'] partial ['altimetry']
+   15: full ['demdiff_and_glaciological'] partial ['altimetry']
+   16: full ['demdiff_and_glaciological'] partial []
+   17: full ['demdiff_and_glaciological'] partial ['altimetry', 'gravimetry']
+   18: full ['demdiff_and_glaciological'] partial []
+   19: full ['demdiff_and_glaciological'] partial ['altimetry']
+
+  global calendar = sum of regional calendar files: max |diff| centre 1.14e-13 Gt, error-in-quadrature 1.42e-14 Gt
+  global area = sum of regional areas: max |diff| 3.492e-10 km2
+  region 16 hydrological and calendar files identical on shared columns: True
+
+2. SOUTHERN REGIONS (17, 18, 19): what the departure changes
+  17: hydro 23 yr  mwe -0.9270±0.2197  Gt -26.529±6.456  mm 1.6832±0.4096
+      calendar 24 yr mwe -0.9193±0.2306  Gt -26.283±6.774  mm 1.7401±0.4485
+      hydro padded to 24 with its mean year: Gt rate unchanged -26.529, rate error 6.315, mm 1.7564±0.4181
+      hydro, rate error divided by 24 instead of 23: 6.187; mwe 0.2105
+  18: hydro 23 yr  mwe -0.9614±0.0831  Gt -0.837±0.097  mm 0.0531±0.0062
+      calendar 24 yr mwe -0.9608±0.1202  Gt -0.833±0.140  mm 0.0551±0.0093
+      hydro padded to 24 with its mean year: Gt rate unchanged -0.837, rate error 0.095, mm 0.0554±0.0063
+      hydro, rate error divided by 24 instead of 23: 0.093; mwe 0.0796
+  19: hydro 23 yr  mwe -0.1380±0.0618  Gt -16.883±8.198  mm 1.0712±0.5201
+      calendar 24 yr mwe -0.1455±0.0656  Gt -17.819±8.698  mm 1.1798±0.5759
+      hydro padded to 24 with its mean year: Gt rate unchanged -16.883, rate error 8.022, mm 1.1178±0.5311
+      hydro, rate error divided by 24 instead of 23: 7.856; mwe 0.0592
+  as stored, calendar files for 17-19: R 59 N 6 X 6; southern cells not reproduced: [('t1_17_mwe_per_year', 'N', 1.07, 1.06), ('t1_17_gt_per_year', 'X', 2.17, 2.74), ('t1_17_mm_cumulative', 'X', 6.01, 3.85), ('t1_18_mwe_per_year', 'X', 0.08, 4.02), ('t1_18_mm_cumulative', 'N', 0.51, 0.07), ('t1_19_mwe_per_year', 'N', 0.55, 0.56), ('t1_19_gt_per_year', 'X', 9.19, 4.98), ('t1_19_mm_cumulative', 'X', 10.98, 5.59)]
+  x1.96,     calendar files for 17-19: R 4 N 9 X 58
+  as stored, hydro padded to 24 with the mean year: R 61 N 7 X 3; southern cells not reproduced: [('t1_17_mwe_per_year', 'N', 0.3, 0.51), ('t1_17_gt_per_year', 'N', 0.29, 1.85), ('t1_17_mm_cumulative', 'X', 7.64, 0.81), ('t1_18_mm_cumulative', 'N', 0.54, 0.37), ('t1_19_gt_per_year', 'N', 0.17, 1.78), ('t1_19_mm_cumulative', 'X', 4.78, 1.11)]
+  x1.96,     hydro padded to 24 with the mean year: R 4 N 9 X 58
+
+3. REGION 16
+  area in file: first 2354.9, last 1714.2, mean 2034.6; Table 1 area 2000 = 2369 ± 118
+  mean mwe -0.4207; mean Gt -0.8500; sum Gt -20.401
+  mean Gt / (Table 1 area 2000 x 0.997) = -0.3599 m w.e.
+  mean Gt / (mean area x 0.997) = -0.4191 m w.e.
+  printed -0.38 m w.e. x mean area x 0.997 = -0.771 Gt; x Table 1 area = -0.898 Gt
+  period 2000-2022: mwe -0.3804, Gt -0.7869
+  period 2001-2023: mwe -0.4459, Gt -0.9031
+  period 2000-2020: mwe -0.4194, Gt -0.8666
+  period 2000-2021: mwe -0.3979, Gt -0.8229
+  period 2003-2023: mwe -0.4553, Gt -0.9133
+  period 2002-2023: mwe -0.4601, Gt -0.9302
+  scale needed on mwe: 0.903; printed Gt implies mwe x 0.941 (range 0.882 to 1.000)
+  printed error ratio Gt/mwe 0.1/0.06 = 1.67 (range 1.46-2.73); file 2.34
+  mean-rate errors as stored: mwe 0.0661, Gt 0.1549
+  inputs, long-term rates (m w.e./yr, ice density 850, water 997):
+    low_latitudes_combined_DUS-combined_Dussaillant_et_al.csv              mwe  span  24.00 yr  rate -0.406
+    low_latitudes_combined_Huss_Huss_et_al.csv                             mwe  span  21.00 yr  rate -0.387
+    low_latitudes_demdiff_Dussaillant2019_Dussaillant_et_al.csv            m    span  18.00 yr  rate -0.422
+    low_latitudes_demdiff_ETH_Hugonnet_et_al.csv                           m    span  20.00 yr  rate -0.458
+    low_latitudes_demdiff_FAU-GLACIER_Braun_et_al.csv                      m    span  12.75 yr  rate -0.221
+    low_latitudes_demdiff_Seehaus_Seehaus_et_al.csv                        m    span  16.58 yr  rate -0.314
+    low_latitudes_glaciological_WGMS-beta_WGMS.csv                         mwe  span  24.00 yr  rate -0.019
+
+4. REGIONS LOSING MORE IN THE SECOND HALF, by definition
+  hydrological combined_gt  : 13 of 19; not increased [3, 4, 5, 6, 8, 16]
+      second minus first for the exceptions: {3: 6.493, 4: 2.935, 5: 0.273, 6: 7.189, 8: 0.649, 16: 0.153}
+  hydrological combined_mwe : 14 of 19; not increased [3, 4, 6, 8, 16]
+      second minus first for the exceptions: {3: 0.06, 4: 0.068, 6: 0.647, 8: 0.206, 16: 0.004}
+  calendar     combined_gt  : 13 of 19; not increased [3, 4, 5, 6, 8, 16]
+      second minus first for the exceptions: {3: 4.891, 4: 2.251, 5: 0.731, 6: 7.022, 8: 0.644, 16: 0.153}
+  calendar     combined_mwe : 14 of 19; not increased [3, 4, 6, 8, 16]
+      second minus first for the exceptions: {3: 0.045, 4: 0.051, 6: 0.632, 8: 0.204, 16: 0.004}
+  region 17 hydrological halves: (12, 11) years
+  region 18 hydrological halves: (12, 11) years
+  region 19 hydrological halves: (12, 11) years
+  region 16 halves (Gt/yr): first -0.927, second -0.773
+  region 16 halves (m w.e./yr): first -0.423, second -0.419
+
+5. RELATIVE LOSS SINCE 2000 vs Table 1 mass
+   1 area large: file  -8.85%  printed rate x24  -8.85%  calendar file  -8.93%
+   2 area small: file -22.80%  printed rate x24 -22.74%  calendar file -23.35%
+   3 area large: file  -3.04%  printed rate x24  -3.04%  calendar file  -3.03%
+   4 area large: file  -7.25%  printed rate x24  -7.25%  calendar file  -7.22%
+   5 area large: file  -6.72%  printed rate x24  -6.73%  calendar file  -6.79%
+   6 area small: file  -5.94%  printed rate x24  -5.91%  calendar file  -5.90%
+   7 area large: file  -5.05%  printed rate x24  -5.05%  calendar file  -5.09%
+   8 area small: file -14.42%  printed rate x24 -14.84%  calendar file -14.56%
+   9 area large: file  -3.23%  printed rate x24  -3.24%  calendar file  -3.22%
+  10 area small: file -23.14%  printed rate x24 -22.77%  calendar file -23.74%
+  11 area small: file -38.75%  printed rate x24 -39.34%  calendar file -38.80%
+  12 area small: file -35.51%  printed rate x24 -33.60%  calendar file -35.36%
+  13 area large: file  -8.49%  printed rate x24  -8.47%  calendar file  -8.54%
+  14 area large: file  -5.05%  printed rate x24  -5.02%  calendar file  -5.21%
+  15 area small: file -21.45%  printed rate x24 -21.47%  calendar file -21.63%
+  16 area small: file -22.67%  printed rate x24 -21.33%  calendar file -22.67%
+  17 area large: file -12.79%  printed rate x24 -13.33%  calendar file -13.22%
+  18 area small: file -29.15%  printed rate x24 -29.09%  calendar file -30.29%
+  19 area large: file  -1.47%  printed rate x24  -1.54%  calendar file  -1.62%
+
+6. THE 36 ± 10% AND THE 18.1 ± 0.9 mm
+  independent relative errors                   ±16.76  
+  difference / first rate                       ±13.98  
+  difference / second rate                      ±10.26  -> 10
+  difference / full rate                        ±11.83  
+  second-half error / first rate                ±9.78  -> 10
+  first-half error / first rate                 ±9.99  -> 10
+  full-period rate error x sqrt2 / first rate   ±9.88  -> 10
+  independent relative errors / 1.96            ±8.55  
+  difference / first rate / 1.96                ±7.13  
+  printed halves 231±23, 314±23, independent    ±16.80  
+  centre 36.30%; printed halves give 35.93%
+  cumulative mm 18.0482 ± 1.0676; one decimal: 18.0; via 18.05: half-up 18.1
+  18.1 ± 0.9 candidate, cumulative error at 1 sigma: ±0.545
+  18.1 ± 0.9 candidate, through 2022 only: ±1.015
+  18.1 ± 0.9 candidate, rate error x 24: ±1.068
+  18.1 ± 0.9 candidate, regions summed in quadrature (hydro, as stored): ±0.996
+  18.1 ± 0.9 candidate, regions linear sum of regional cumulative errors: ±2.938
+
+7. YEARS ABOVE 400 Gt LOSS
+   [(2019, -413.0, 70.0), (2020, -405.0, 76.2), (2022, -460.3, 100.8), (2023, -548.0, 120.2)]
+  2023 vs 2022 record: -87.7

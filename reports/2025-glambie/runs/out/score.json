@@ -1,0 +1,2848 @@
+{
+ "primary_1.96": {
+  "counts": {
+   "reproduced": 5,
+   "near miss": 8,
+   "not reproduced": 58
+  },
+  "rows": [
+   {
+    "id": "t1_01_mwe_per_year",
+    "region": "01 Alaska",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.72,
+     0.08
+    ],
+    "ours": [
+     -0.7240056925654276,
+     0.1493603647543897
+    ],
+    "miss_in_steps": [
+     0.4005692565427599,
+     6.936036475438971
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_01_gt_per_year",
+    "region": "01 Alaska",
+    "quantity": "gt_per_year",
+    "printed": [
+     -60.8,
+     6.6
+    ],
+    "ours": [
+     -60.813948479713495,
+     13.020122194829755
+    ],
+    "miss_in_steps": [
+     0.1394847971349833,
+     64.20122194829754
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_01_mm_cumulative",
+    "region": "01 Alaska",
+    "quantity": "mm_cumulative",
+    "printed": [
+     4.03,
+     0.44
+    ],
+    "ours": [
+     4.026302795898273,
+     0.862021883243901
+    ],
+    "miss_in_steps": [
+     0.3697204101727358,
+     42.20218832439011
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_02_mwe_per_year",
+    "region": "02 Western Canada and USA",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.68,
+     0.06
+    ],
+    "ours": [
+     -0.6781414495270499,
+     0.1161518445835497
+    ],
+    "miss_in_steps": [
+     0.1858550472950138,
+     5.61518445835497
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_02_gt_per_year",
+    "region": "02 Western Canada and USA",
+    "quantity": "gt_per_year",
+    "printed": [
+     -9.0,
+     0.9
+    ],
+    "ours": [
+     -9.026145053152774,
+     1.709151101178225
+    ],
+    "miss_in_steps": [
+     0.26145053152774267,
+     8.091511011782249
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_02_mm_cumulative",
+    "region": "02 Western Canada and USA",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.6,
+     0.06
+    ],
+    "ours": [
+     0.5975930517949423,
+     0.11315759014697213
+    ],
+    "miss_in_steps": [
+     0.2406948205057713,
+     5.315759014697213
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_03_mwe_per_year",
+    "region": "03 Arctic Canada north",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.29,
+     0.02
+    ],
+    "ours": [
+     -0.2940942667180426,
+     0.04806332803962173
+    ],
+    "miss_in_steps": [
+     0.40942667180426384,
+     2.806332803962173
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_03_gt_per_year",
+    "region": "03 Arctic Canada north",
+    "quantity": "gt_per_year",
+    "printed": [
+     -30.5,
+     2.6
+    ],
+    "ours": [
+     -30.537134689308274,
+     5.106738829218709
+    ],
+    "miss_in_steps": [
+     0.3713468930827446,
+     25.067388292187086
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_03_mm_cumulative",
+    "region": "03 Arctic Canada north",
+    "quantity": "mm_cumulative",
+    "printed": [
+     2.02,
+     0.17
+    ],
+    "ours": [
+     2.0217689173610998,
+     0.3381013293827559
+    ],
+    "miss_in_steps": [
+     0.17689173610997422,
+     16.810132938275586
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_04_mwe_per_year",
+    "region": "04 Arctic Canada south",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.57,
+     0.05
+    ],
+    "ours": [
+     -0.5722836708586682,
+     0.10237598638116113
+    ],
+    "miss_in_steps": [
+     0.22836708586682075,
+     5.237598638116113
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_04_gt_per_year",
+    "region": "04 Arctic Canada south",
+    "quantity": "gt_per_year",
+    "printed": [
+     -23.1,
+     2.1
+    ],
+    "ours": [
+     -23.104868087463302,
+     4.210457340346022
+    ],
+    "miss_in_steps": [
+     0.048680874633006965,
+     21.104573403460222
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_04_mm_cumulative",
+    "region": "04 Arctic Canada south",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.53,
+     0.14
+    ],
+    "ours": [
+     1.5297016113079152,
+     0.27876131356773665
+    ],
+    "miss_in_steps": [
+     0.029838869208487218,
+     13.876131356773662
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_05_mwe_per_year",
+    "region": "05 Greenland periphery",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.44,
+     0.08
+    ],
+    "ours": [
+     -0.4417350065848855,
+     0.1550412880100749
+    ],
+    "miss_in_steps": [
+     0.17350065848855123,
+     7.504128801007491
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_05_gt_per_year",
+    "region": "05 Greenland periphery",
+    "quantity": "gt_per_year",
+    "printed": [
+     -35.1,
+     7.1
+    ],
+    "ours": [
+     -35.08870776285678,
+     13.899317166135079
+    ],
+    "miss_in_steps": [
+     0.1129223714322336,
+     67.99317166135079
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_05_mm_cumulative",
+    "region": "05 Greenland periphery",
+    "quantity": "mm_cumulative",
+    "printed": [
+     2.32,
+     0.47
+    ],
+    "ours": [
+     2.3231144449891383,
+     0.9202306537579087
+    ],
+    "miss_in_steps": [
+     0.31144449891384873,
+     45.02306537579087
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_06_mwe_per_year",
+    "region": "06 Iceland",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.79,
+     0.11
+    ],
+    "ours": [
+     -0.788338022956022,
+     0.22247482437607033
+    ],
+    "miss_in_steps": [
+     0.166197704397808,
+     11.247482437607033
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_06_gt_per_year",
+    "region": "06 Iceland",
+    "quantity": "gt_per_year",
+    "printed": [
+     -8.3,
+     1.3
+    ],
+    "ours": [
+     -8.34768325148226,
+     2.4641116049667637
+    ],
+    "miss_in_steps": [
+     0.4768325148226005,
+     11.641116049667636
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_06_mm_cumulative",
+    "region": "06 Iceland",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.55,
+     0.08
+    ],
+    "ours": [
+     0.5526742014774462,
+     0.16314118212193746
+    ],
+    "miss_in_steps": [
+     0.26742014774461254,
+     8.314118212193746
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_07_mwe_per_year",
+    "region": "07 Svalbard and Jan Mayen",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.41,
+     0.04
+    ],
+    "ours": [
+     -0.41447769842436094,
+     0.08290525173419998
+    ],
+    "miss_in_steps": [
+     0.4477698424360965,
+     4.290525173419997
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_07_gt_per_year",
+    "region": "07 Svalbard and Jan Mayen",
+    "quantity": "gt_per_year",
+    "printed": [
+     -13.7,
+     1.4
+    ],
+    "ours": [
+     -13.680952637798953,
+     2.8322813632873753
+    ],
+    "miss_in_steps": [
+     0.19047362201046525,
+     14.322813632873753
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_07_mm_cumulative",
+    "region": "07 Svalbard and Jan Mayen",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.91,
+     0.1
+    ],
+    "ours": [
+     0.9057734160197928,
+     0.18751655922454347
+    ],
+    "miss_in_steps": [
+     0.42265839802072547,
+     8.751655922454345
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_08_mwe_per_year",
+    "region": "08 Scandinavia",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.58,
+     0.03
+    ],
+    "ours": [
+     -0.5770730337517647,
+     0.060471668382208986
+    ],
+    "miss_in_steps": [
+     0.29269662482352965,
+     3.0471668382208987
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_08_gt_per_year",
+    "region": "08 Scandinavia",
+    "quantity": "gt_per_year",
+    "printed": [
+     -1.7,
+     0.1
+    ],
+    "ours": [
+     -1.6527832568796539,
+     0.18631587718411335
+    ],
+    "miss_in_steps": [
+     0.4721674312034607,
+     0.8631587718411334
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_08_mm_cumulative",
+    "region": "08 Scandinavia",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.11,
+     0.01
+    ],
+    "ours": [
+     0.10942565011065294,
+     0.012335396006672333
+    ],
+    "miss_in_steps": [
+     0.05743498893470561,
+     0.23353960066723328
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_09_mwe_per_year",
+    "region": "09 Russian Arctic",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.32,
+     0.04
+    ],
+    "ours": [
+     -0.3157366207357994,
+     0.08099769806524332
+    ],
+    "miss_in_steps": [
+     0.42633792642006174,
+     4.099769806524332
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_09_gt_per_year",
+    "region": "09 Russian Arctic",
+    "quantity": "gt_per_year",
+    "printed": [
+     -16.1,
+     2.1
+    ],
+    "ours": [
+     -16.052841785565615,
+     4.19133191196893
+    ],
+    "miss_in_steps": [
+     0.4715821443438628,
+     20.913319119689294
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_09_mm_cumulative",
+    "region": "09 Russian Arctic",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.06,
+     0.14
+    ],
+    "ours": [
+     1.0628088354581373,
+     0.277495078309667
+    ],
+    "miss_in_steps": [
+     0.280883545813726,
+     13.749507830966701
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_10_mwe_per_year",
+    "region": "10 North Asia",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.56,
+     0.06
+    ],
+    "ours": [
+     -0.5619867231686627,
+     0.10911414649778833
+    ],
+    "miss_in_steps": [
+     0.1986723168662663,
+     4.911414649778833
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_10_gt_per_year",
+    "region": "10 North Asia",
+    "quantity": "gt_per_year",
+    "printed": [
+     -1.3,
+     0.1
+    ],
+    "ours": [
+     -1.320966855931758,
+     0.2639413416917111
+    ],
+    "miss_in_steps": [
+     0.20966855931757955,
+     1.6394134169171106
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_10_mm_cumulative",
+    "region": "10 North Asia",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.09,
+     0.01
+    ],
+    "ours": [
+     0.08745711597893017,
+     0.017474737105106386
+    ],
+    "miss_in_steps": [
+     0.25428840210698217,
+     0.7474737105106386
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_11_mwe_per_year",
+    "region": "11 Central Europe",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -1.06,
+     0.04
+    ],
+    "ours": [
+     -1.0570854364368472,
+     0.07787704016827197
+    ],
+    "miss_in_steps": [
+     0.29145635631528943,
+     3.787704016827197
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_11_gt_per_year",
+    "region": "11 Central Europe",
+    "quantity": "gt_per_year",
+    "printed": [
+     -2.0,
+     0.1
+    ],
+    "ours": [
+     -1.9697945710110536,
+     0.16971931368651585
+    ],
+    "miss_in_steps": [
+     0.30205428988946403,
+     0.6971931368651585
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_11_mm_cumulative",
+    "region": "11 Central Europe",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.13,
+     0.01
+    ],
+    "ours": [
+     0.13041398539107665,
+     0.011236589044072775
+    ],
+    "miss_in_steps": [
+     0.04139853910766489,
+     0.12365890440727746
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_12_mwe_per_year",
+    "region": "12 Caucasus and Middle East",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.62,
+     0.04
+    ],
+    "ours": [
+     -0.6232560576442462,
+     0.08342115851185722
+    ],
+    "miss_in_steps": [
+     0.3256057644246191,
+     4.342115851185722
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_12_gt_per_year",
+    "region": "12 Caucasus and Middle East",
+    "quantity": "gt_per_year",
+    "printed": [
+     -0.7,
+     0.1
+    ],
+    "ours": [
+     -0.7398243379316196,
+     0.110547866617677
+    ],
+    "miss_in_steps": [
+     0.3982433793161966,
+     0.10547866617676996
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_12_mm_cumulative",
+    "region": "12 Caucasus and Middle East",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.05,
+     0.0
+    ],
+    "ours": [
+     0.04898147340788654,
+     0.007319031169170339
+    ],
+    "miss_in_steps": [
+     0.10185265921134612,
+     0.7319031169170339
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_13_mwe_per_year",
+    "region": "13 Central Asia",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.22,
+     0.06
+    ],
+    "ours": [
+     -0.21642949106364104,
+     0.10852888280898598
+    ],
+    "miss_in_steps": [
+     0.35705089363589626,
+     4.852888280898599
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_13_gt_per_year",
+    "region": "13 Central Asia",
+    "quantity": "gt_per_year",
+    "printed": [
+     -10.4,
+     2.7
+    ],
+    "ours": [
+     -10.423648468190983,
+     5.347205349573213
+    ],
+    "miss_in_steps": [
+     0.2364846819098254,
+     26.472053495732126
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_13_mm_cumulative",
+    "region": "13 Central Asia",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.69,
+     0.18
+    ],
+    "ours": [
+     0.6901174158250581,
+     0.3540218714200196
+    ],
+    "miss_in_steps": [
+     0.011741582505819803,
+     17.402187142001964
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_14_mwe_per_year",
+    "region": "14 South Asia west",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.17,
+     0.05
+    ],
+    "ours": [
+     -0.17083788393245705,
+     0.09205846179921652
+    ],
+    "miss_in_steps": [
+     0.08378839324570397,
+     4.205846179921652
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_14_gt_per_year",
+    "region": "14 South Asia west",
+    "quantity": "gt_per_year",
+    "printed": [
+     -5.4,
+     1.6
+    ],
+    "ours": [
+     -5.432790150827185,
+     3.0923831224412925
+    ],
+    "miss_in_steps": [
+     0.3279015082718484,
+     14.923831224412924
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_14_mm_cumulative",
+    "region": "14 South Asia west",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.36,
+     0.1
+    ],
+    "ours": [
+     0.3596881755030412,
+     0.20473708948576833
+    ],
+    "miss_in_steps": [
+     0.0311824496958768,
+     10.473708948576832
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_15_mwe_per_year",
+    "region": "15 South Asia east",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.52,
+     0.08
+    ],
+    "ours": [
+     -0.5218560552949442,
+     0.1593938721979254
+    ],
+    "miss_in_steps": [
+     0.18560552949441478,
+     7.939387219792539
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_15_gt_per_year",
+    "region": "15 South Asia east",
+    "quantity": "gt_per_year",
+    "printed": [
+     -7.3,
+     1.2
+    ],
+    "ours": [
+     -7.292037585301493,
+     2.348157267373593
+    ],
+    "miss_in_steps": [
+     0.0796241469850667,
+     11.481572673735931
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_15_mm_cumulative",
+    "region": "15 South Asia east",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.48,
+     0.08
+    ],
+    "ours": [
+     0.48278317806134025,
+     0.15546420528818272
+    ],
+    "miss_in_steps": [
+     0.27831780613402635,
+     7.546420528818272
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_16_mwe_per_year",
+    "region": "16 Low latitudes",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.38,
+     0.06
+    ],
+    "ours": [
+     -0.4207200030056206,
+     0.12954003607763118
+    ],
+    "miss_in_steps": [
+     4.0720003005620615,
+     6.954003607763117
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_16_gt_per_year",
+    "region": "16 Low latitudes",
+    "quantity": "gt_per_year",
+    "printed": [
+     -0.8,
+     0.1
+    ],
+    "ours": [
+     -0.85004179012117,
+     0.30350670067412194
+    ],
+    "miss_in_steps": [
+     0.5004179012116994,
+     2.0350670067412193
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_16_mm_cumulative",
+    "region": "16 Low latitudes",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.05,
+     0.01
+    ],
+    "ours": [
+     0.05627862886319471,
+     0.020094236734286692
+    ],
+    "miss_in_steps": [
+     0.6278628863194704,
+     1.0094236734286692
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_17_mwe_per_year",
+    "region": "17 Southern Andes",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.93,
+     0.22
+    ],
+    "ours": [
+     -0.9269783120716248,
+     0.43056494257334715
+    ],
+    "miss_in_steps": [
+     0.3021687928375205,
+     21.056494257334716
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_17_gt_per_year",
+    "region": "17 Southern Andes",
+    "quantity": "gt_per_year",
+    "printed": [
+     -26.5,
+     6.5
+    ],
+    "ours": [
+     -26.528624746988275,
+     12.6538178827431
+    ],
+    "miss_in_steps": [
+     0.2862474698827455,
+     61.538178827431
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_17_mm_cumulative",
+    "region": "17 Southern Andes",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.68,
+     0.41
+    ],
+    "ours": [
+     1.6831955011882216,
+     0.8028629277326657
+    ],
+    "miss_in_steps": [
+     0.319550118822165,
+     39.28629277326657
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_18_mwe_per_year",
+    "region": "18 New Zealand",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.96,
+     0.08
+    ],
+    "ours": [
+     -0.9614493266051916,
+     0.16285740658655246
+    ],
+    "miss_in_steps": [
+     0.1449326605191592,
+     8.285740658655245
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_18_gt_per_year",
+    "region": "18 New Zealand",
+    "quantity": "gt_per_year",
+    "printed": [
+     -0.8,
+     0.1
+    ],
+    "ours": [
+     -0.8366017496545183,
+     0.19032813768681497
+    ],
+    "miss_in_steps": [
+     0.36601749654518234,
+     0.9032813768681497
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_18_mm_cumulative",
+    "region": "18 New Zealand",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.05,
+     0.01
+    ],
+    "ours": [
+     0.05308093859876944,
+     0.01207599218426688
+    ],
+    "miss_in_steps": [
+     0.3080938598769435,
+     0.207599218426688
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_19_mwe_per_year",
+    "region": "19 Antarctic and subantarctic islands",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.14,
+     0.06
+    ],
+    "ours": [
+     -0.1380362916416154,
+     0.12117345040527662
+    ],
+    "miss_in_steps": [
+     0.19637083583846082,
+     6.117345040527662
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_19_gt_per_year",
+    "region": "19 Antarctic and subantarctic islands",
+    "quantity": "gt_per_year",
+    "printed": [
+     -16.9,
+     8.2
+    ],
+    "ours": [
+     -16.883487338539453,
+     16.06803062919575
+    ],
+    "miss_in_steps": [
+     0.1651266146054553,
+     78.6803062919575
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_19_mm_cumulative",
+    "region": "19 Antarctic and subantarctic islands",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.07,
+     0.52
+    ],
+    "ours": [
+     1.0712281621693998,
+     1.0194888399213855
+    ],
+    "miss_in_steps": [
+     0.12281621693996936,
+     49.94888399213855
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_gl_mwe_per_year",
+    "region": "Global total",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.41,
+     0.02
+    ],
+    "ours": [
+     -0.40594989549158916,
+     0.04427683862998127
+    ],
+    "miss_in_steps": [
+     0.4050104508410812,
+     2.4276838629981268
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_gl_gt_per_year",
+    "region": "Global total",
+    "quantity": "gt_per_year",
+    "printed": [
+     -273.0,
+     16.0
+    ],
+    "ours": [
+     -272.60294283449514,
+     31.606326224614083
+    ],
+    "miss_in_steps": [
+     0.3970571655048616,
+     15.606326224614083
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_gl_mm_cumulative",
+    "region": "Global total",
+    "quantity": "mm_cumulative",
+    "printed": [
+     18.05,
+     1.07
+    ],
+    "ours": [
+     18.04819483593899,
+     2.0925567707330703
+    ],
+    "miss_in_steps": [
+     0.18051640610110553,
+     102.25567707330703
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "global_total_gt",
+    "region": "Global total",
+    "quantity": "cumulative_gt",
+    "printed": [
+     -6542,
+     387
+    ],
+    "ours": [
+     -6542.470628027883,
+     758.551829390738
+    ],
+    "miss_in_steps": [
+     0.4706280278833219,
+     371.551829390738
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "global_rate_gt",
+    "region": "Global total",
+    "quantity": "gt_per_year",
+    "printed": [
+     -273,
+     16
+    ],
+    "ours": [
+     -272.60294283449514,
+     31.606326224614083
+    ],
+    "miss_in_steps": [
+     0.3970571655048616,
+     15.606326224614083
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "global_rate_mm",
+    "region": "Global total",
+    "quantity": "mm_per_year",
+    "printed": [
+     0.75,
+     0.04
+    ],
+    "ours": [
+     0.7520081181641245,
+     0.08718986544721126
+    ],
+    "miss_in_steps": [
+     0.2008118164124495,
+     4.718986544721126
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "global_cumulative_mm_text",
+    "region": "Global total",
+    "quantity": "mm_cumulative",
+    "printed": [
+     18,
+     1
+    ],
+    "ours": [
+     18.04819483593899,
+     2.0925567707330703
+    ],
+    "miss_in_steps": [
+     0.048194835938989655,
+     1.0925567707330703
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "global_by_2023_mm",
+    "region": "Global total",
+    "quantity": "mm_cumulative",
+    "printed": [
+     18.1,
+     0.9
+    ],
+    "ours": [
+     18.04819483593899,
+     2.0925567707330703
+    ],
+    "miss_in_steps": [
+     0.5180516406101177,
+     11.925567707330703
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "first_half_rate",
+    "region": "Global total",
+    "quantity": "gt_per_year_2000_2011",
+    "printed": [
+     -231,
+     23
+    ],
+    "ours": [
+     -230.72470754801375,
+     45.18412029144924
+    ],
+    "miss_in_steps": [
+     0.2752924519862461,
+     22.18412029144924
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "second_half_rate",
+    "region": "Global total",
+    "quantity": "gt_per_year_2012_2023",
+    "printed": [
+     -314,
+     23
+    ],
+    "ours": [
+     -314.4811781209765,
+     44.20672689936179
+    ],
+    "miss_in_steps": [
+     0.4811781209764945,
+     21.20672689936179
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "increase_percent",
+    "region": "Global total",
+    "quantity": "increase_percent",
+    "printed": [
+     36,
+     10
+    ],
+    "ours": [
+     36.30147436877043,
+     32.857312510261735
+    ],
+    "miss_in_steps": [
+     0.3014743687704282,
+     0.0
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "record_2023_gt",
+    "region": "Global total",
+    "quantity": "gt_2023",
+    "printed": [
+     -548,
+     120
+    ],
+    "ours": [
+     -548.025110248126,
+     235.51554074062415
+    ],
+    "miss_in_steps": [
+     0.025110248125997714,
+     115.51554074062415
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "record_2023_mm",
+    "region": "Global total",
+    "quantity": "mm_2023",
+    "printed": [
+     1.51,
+     0.33
+    ],
+    "ours": [
+     1.5117934075810373,
+     0.6496980434224114
+    ],
+    "miss_in_steps": [
+     0.17934075810372985,
+     31.969804342241144
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "rate_2002_2021_mm",
+    "region": "Global total",
+    "quantity": "mm_per_year_2002_2021",
+    "printed": [
+     0.72,
+     0.04
+    ],
+    "ours": [
+     0.7228873303631379,
+     0.08703615622690755
+    ],
+    "miss_in_steps": [
+     0.288733036313793,
+     4.703615622690755
+    ],
+    "verdict": "not reproduced"
+   }
+  ],
+  "global_from_regions": {
+   "cumulative_gt": [
+    -6449.740468534064,
+    707.5776635110234
+   ],
+   "gt_per_year": [
+    -268.73918618891935,
+    29.48240264629264
+   ],
+   "note": "sum over the hydrological years of each region, 23 or 24 of them, so not the same span as the calendar-year file"
+  },
+  "correlated_global": {
+   "gt_per_year_error": 152.12875516966247,
+   "cumulative_gt_error": 3651.0901240718995
+  }
+ },
+ "secondary_as_stored": {
+  "counts": {
+   "reproduced": 67,
+   "near miss": 3,
+   "not reproduced": 1
+  },
+  "rows": [
+   {
+    "id": "t1_01_mwe_per_year",
+    "region": "01 Alaska",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.72,
+     0.08
+    ],
+    "ours": [
+     -0.7240056925654276,
+     0.07620426773183149
+    ],
+    "miss_in_steps": [
+     0.4005692565427599,
+     0.37957322681685113
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_01_gt_per_year",
+    "region": "01 Alaska",
+    "quantity": "gt_per_year",
+    "printed": [
+     -60.8,
+     6.6
+    ],
+    "ours": [
+     -60.813948479713495,
+     6.642919487158038
+    ],
+    "miss_in_steps": [
+     0.1394847971349833,
+     0.42919487158038727
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_01_mm_cumulative",
+    "region": "01 Alaska",
+    "quantity": "mm_cumulative",
+    "printed": [
+     4.03,
+     0.44
+    ],
+    "ours": [
+     4.026302795898273,
+     0.43980708328770457
+    ],
+    "miss_in_steps": [
+     0.3697204101727358,
+     0.019291671229543228
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_02_mwe_per_year",
+    "region": "02 Western Canada and USA",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.68,
+     0.06
+    ],
+    "ours": [
+     -0.6781414495270499,
+     0.05926114519568862
+    ],
+    "miss_in_steps": [
+     0.1858550472950138,
+     0.07388548043113785
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_02_gt_per_year",
+    "region": "02 Western Canada and USA",
+    "quantity": "gt_per_year",
+    "printed": [
+     -9.0,
+     0.9
+    ],
+    "ours": [
+     -9.026145053152774,
+     0.872015867948074
+    ],
+    "miss_in_steps": [
+     0.26145053152774267,
+     0.2798413205192607
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_02_mm_cumulative",
+    "region": "02 Western Canada and USA",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.6,
+     0.06
+    ],
+    "ours": [
+     0.5975930517949423,
+     0.057733464360700065
+    ],
+    "miss_in_steps": [
+     0.2406948205057713,
+     0.22665356392999325
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_03_mwe_per_year",
+    "region": "03 Arctic Canada north",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.29,
+     0.02
+    ],
+    "ours": [
+     -0.2940942667180426,
+     0.024522106142664146
+    ],
+    "miss_in_steps": [
+     0.40942667180426384,
+     0.45221061426641457
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_03_gt_per_year",
+    "region": "03 Arctic Canada north",
+    "quantity": "gt_per_year",
+    "printed": [
+     -30.5,
+     2.6
+    ],
+    "ours": [
+     -30.537134689308274,
+     2.6054789944993417
+    ],
+    "miss_in_steps": [
+     0.3713468930827446,
+     0.054789944993416384
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_03_mm_cumulative",
+    "region": "03 Arctic Canada north",
+    "quantity": "mm_cumulative",
+    "printed": [
+     2.02,
+     0.17
+    ],
+    "ours": [
+     2.0217689173610998,
+     0.17250067825650814
+    ],
+    "miss_in_steps": [
+     0.17689173610997422,
+     0.25006782565081265
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_04_mwe_per_year",
+    "region": "04 Arctic Canada south",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.57,
+     0.05
+    ],
+    "ours": [
+     -0.5722836708586682,
+     0.052232646112837317
+    ],
+    "miss_in_steps": [
+     0.22836708586682075,
+     0.22326461128373137
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_04_gt_per_year",
+    "region": "04 Arctic Canada south",
+    "quantity": "gt_per_year",
+    "printed": [
+     -23.1,
+     2.1
+    ],
+    "ours": [
+     -23.104868087463302,
+     2.1481925205847054
+    ],
+    "miss_in_steps": [
+     0.048680874633006965,
+     0.48192520584705356
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_04_mm_cumulative",
+    "region": "04 Arctic Canada south",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.53,
+     0.14
+    ],
+    "ours": [
+     1.5297016113079152,
+     0.1422251599835391
+    ],
+    "miss_in_steps": [
+     0.029838869208487218,
+     0.22251599835390878
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_05_mwe_per_year",
+    "region": "05 Greenland periphery",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.44,
+     0.08
+    ],
+    "ours": [
+     -0.4417350065848855,
+     0.07910269796432394
+    ],
+    "miss_in_steps": [
+     0.17350065848855123,
+     0.08973020356760619
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_05_gt_per_year",
+    "region": "05 Greenland periphery",
+    "quantity": "gt_per_year",
+    "printed": [
+     -35.1,
+     7.1
+    ],
+    "ours": [
+     -35.08870776285678,
+     7.091488350068919
+    ],
+    "miss_in_steps": [
+     0.1129223714322336,
+     0.08511649931080889
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_05_mm_cumulative",
+    "region": "05 Greenland periphery",
+    "quantity": "mm_cumulative",
+    "printed": [
+     2.32,
+     0.47
+    ],
+    "ours": [
+     2.3231144449891383,
+     0.4695054355907698
+    ],
+    "miss_in_steps": [
+     0.31144449891384873,
+     0.04945644092301804
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_06_mwe_per_year",
+    "region": "06 Iceland",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.79,
+     0.11
+    ],
+    "ours": [
+     -0.788338022956022,
+     0.11350756345717873
+    ],
+    "miss_in_steps": [
+     0.166197704397808,
+     0.35075634571787306
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_06_gt_per_year",
+    "region": "06 Iceland",
+    "quantity": "gt_per_year",
+    "printed": [
+     -8.3,
+     1.3
+    ],
+    "ours": [
+     -8.34768325148226,
+     1.2571997984524306
+    ],
+    "miss_in_steps": [
+     0.4768325148226005,
+     0.4280020154756947
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_06_mm_cumulative",
+    "region": "06 Iceland",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.55,
+     0.08
+    ],
+    "ours": [
+     0.5526742014774462,
+     0.0832352970009885
+    ],
+    "miss_in_steps": [
+     0.26742014774461254,
+     0.3235297000988499
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_07_mwe_per_year",
+    "region": "07 Svalbard and Jan Mayen",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.41,
+     0.04
+    ],
+    "ours": [
+     -0.41447769842436094,
+     0.04229859782357142
+    ],
+    "miss_in_steps": [
+     0.4477698424360965,
+     0.22985978235714188
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_07_gt_per_year",
+    "region": "07 Svalbard and Jan Mayen",
+    "quantity": "gt_per_year",
+    "printed": [
+     -13.7,
+     1.4
+    ],
+    "ours": [
+     -13.680952637798953,
+     1.445041511881314
+    ],
+    "miss_in_steps": [
+     0.19047362201046525,
+     0.4504151188131411
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_07_mm_cumulative",
+    "region": "07 Svalbard and Jan Mayen",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.91,
+     0.1
+    ],
+    "ours": [
+     0.9057734160197928,
+     0.0956717138900732
+    ],
+    "miss_in_steps": [
+     0.42265839802072547,
+     0.43282861099268044
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_08_mwe_per_year",
+    "region": "08 Scandinavia",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.58,
+     0.03
+    ],
+    "ours": [
+     -0.5770730337517647,
+     0.03085289203173928
+    ],
+    "miss_in_steps": [
+     0.29269662482352965,
+     0.08528920317392823
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_08_gt_per_year",
+    "region": "08 Scandinavia",
+    "quantity": "gt_per_year",
+    "printed": [
+     -1.7,
+     0.1
+    ],
+    "ours": [
+     -1.6527832568796539,
+     0.09505912101230274
+    ],
+    "miss_in_steps": [
+     0.4721674312034607,
+     0.04940878987697267
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_08_mm_cumulative",
+    "region": "08 Scandinavia",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.11,
+     0.01
+    ],
+    "ours": [
+     0.10942565011065294,
+     0.006293569391159354
+    ],
+    "miss_in_steps": [
+     0.05743498893470561,
+     0.3706430608840646
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_09_mwe_per_year",
+    "region": "09 Russian Arctic",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.32,
+     0.04
+    ],
+    "ours": [
+     -0.3157366207357994,
+     0.04132535615573639
+    ],
+    "miss_in_steps": [
+     0.42633792642006174,
+     0.13253561557363888
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_09_gt_per_year",
+    "region": "09 Russian Arctic",
+    "quantity": "gt_per_year",
+    "printed": [
+     -16.1,
+     2.1
+    ],
+    "ours": [
+     -16.052841785565615,
+     2.1384346489637394
+    ],
+    "miss_in_steps": [
+     0.4715821443438628,
+     0.3843464896373927
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_09_mm_cumulative",
+    "region": "09 Russian Arctic",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.06,
+     0.14
+    ],
+    "ours": [
+     1.0628088354581373,
+     0.14157912158656483
+    ],
+    "miss_in_steps": [
+     0.280883545813726,
+     0.15791215865648134
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_10_mwe_per_year",
+    "region": "10 North Asia",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.56,
+     0.06
+    ],
+    "ours": [
+     -0.5619867231686627,
+     0.055670482907034864
+    ],
+    "miss_in_steps": [
+     0.1986723168662663,
+     0.43295170929651333
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_10_gt_per_year",
+    "region": "10 North Asia",
+    "quantity": "gt_per_year",
+    "printed": [
+     -1.3,
+     0.1
+    ],
+    "ours": [
+     -1.320966855931758,
+     0.1346639498427097
+    ],
+    "miss_in_steps": [
+     0.20966855931757955,
+     0.34663949842709707
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_10_mm_cumulative",
+    "region": "10 North Asia",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.09,
+     0.01
+    ],
+    "ours": [
+     0.08745711597893017,
+     0.008915682196482849
+    ],
+    "miss_in_steps": [
+     0.25428840210698217,
+     0.10843178035171516
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_11_mwe_per_year",
+    "region": "11 Central Europe",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -1.06,
+     0.04
+    ],
+    "ours": [
+     -1.0570854364368472,
+     0.03973318375932244
+    ],
+    "miss_in_steps": [
+     0.29145635631528943,
+     0.026681624067756426
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_11_gt_per_year",
+    "region": "11 Central Europe",
+    "quantity": "gt_per_year",
+    "printed": [
+     -2.0,
+     0.1
+    ],
+    "ours": [
+     -1.9697945710110536,
+     0.086591486574753
+    ],
+    "miss_in_steps": [
+     0.30205428988946403,
+     0.13408513425247
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_11_mm_cumulative",
+    "region": "11 Central Europe",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.13,
+     0.01
+    ],
+    "ours": [
+     0.13041398539107665,
+     0.005732953593914681
+    ],
+    "miss_in_steps": [
+     0.04139853910766489,
+     0.4267046406085319
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_12_mwe_per_year",
+    "region": "12 Caucasus and Middle East",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.62,
+     0.04
+    ],
+    "ours": [
+     -0.6232560576442462,
+     0.04256181556727409
+    ],
+    "miss_in_steps": [
+     0.3256057644246191,
+     0.25618155672740905
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_12_gt_per_year",
+    "region": "12 Caucasus and Middle East",
+    "quantity": "gt_per_year",
+    "printed": [
+     -0.7,
+     0.1
+    ],
+    "ours": [
+     -0.7398243379316196,
+     0.05640197276412092
+    ],
+    "miss_in_steps": [
+     0.3982433793161966,
+     0.43598027235879083
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_12_mm_cumulative",
+    "region": "12 Caucasus and Middle East",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.05,
+     0.0
+    ],
+    "ours": [
+     0.04898147340788654,
+     0.003734199576107316
+    ],
+    "miss_in_steps": [
+     0.10185265921134612,
+     0.3734199576107316
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_13_mwe_per_year",
+    "region": "13 Central Asia",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.22,
+     0.06
+    ],
+    "ours": [
+     -0.21642949106364104,
+     0.055371878984176524
+    ],
+    "miss_in_steps": [
+     0.35705089363589626,
+     0.4628121015823473
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_13_gt_per_year",
+    "region": "13 Central Asia",
+    "quantity": "gt_per_year",
+    "printed": [
+     -10.4,
+     2.7
+    ],
+    "ours": [
+     -10.423648468190983,
+     2.728165994680211
+    ],
+    "miss_in_steps": [
+     0.2364846819098254,
+     0.2816599468021064
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_13_mm_cumulative",
+    "region": "13 Central Asia",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.69,
+     0.18
+    ],
+    "ours": [
+     0.6901174158250581,
+     0.1806234037857243
+    ],
+    "miss_in_steps": [
+     0.011741582505819803,
+     0.062340378572431354
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_14_mwe_per_year",
+    "region": "14 South Asia west",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.17,
+     0.05
+    ],
+    "ours": [
+     -0.17083788393245705,
+     0.04696860295878394
+    ],
+    "miss_in_steps": [
+     0.08378839324570397,
+     0.30313970412160635
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_14_gt_per_year",
+    "region": "14 South Asia west",
+    "quantity": "gt_per_year",
+    "printed": [
+     -5.4,
+     1.6
+    ],
+    "ours": [
+     -5.432790150827185,
+     1.5777464910414756
+    ],
+    "miss_in_steps": [
+     0.3279015082718484,
+     0.22253508958524515
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_14_mm_cumulative",
+    "region": "14 South Asia west",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.36,
+     0.1
+    ],
+    "ours": [
+     0.3596881755030412,
+     0.10445769871722874
+    ],
+    "miss_in_steps": [
+     0.0311824496958768,
+     0.4457698717228731
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_15_mwe_per_year",
+    "region": "15 South Asia east",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.52,
+     0.08
+    ],
+    "ours": [
+     -0.5218560552949442,
+     0.08132340418261501
+    ],
+    "miss_in_steps": [
+     0.18560552949441478,
+     0.13234041826150067
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_15_gt_per_year",
+    "region": "15 South Asia east",
+    "quantity": "gt_per_year",
+    "printed": [
+     -7.3,
+     1.2
+    ],
+    "ours": [
+     -7.292037585301493,
+     1.1980394221293842
+    ],
+    "miss_in_steps": [
+     0.0796241469850667,
+     0.01960577870615765
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_15_mm_cumulative",
+    "region": "15 South Asia east",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.48,
+     0.08
+    ],
+    "ours": [
+     0.48278317806134025,
+     0.07931847208580751
+    ],
+    "miss_in_steps": [
+     0.27831780613402635,
+     0.06815279141924868
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_16_mwe_per_year",
+    "region": "16 Low latitudes",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.38,
+     0.06
+    ],
+    "ours": [
+     -0.4207200030056206,
+     0.06609185514164856
+    ],
+    "miss_in_steps": [
+     4.0720003005620615,
+     0.6091855141648561
+    ],
+    "verdict": "not reproduced"
+   },
+   {
+    "id": "t1_16_gt_per_year",
+    "region": "16 Low latitudes",
+    "quantity": "gt_per_year",
+    "printed": [
+     -0.8,
+     0.1
+    ],
+    "ours": [
+     -0.85004179012117,
+     0.1548503574867969
+    ],
+    "miss_in_steps": [
+     0.5004179012116994,
+     0.548503574867969
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_16_mm_cumulative",
+    "region": "16 Low latitudes",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.05,
+     0.01
+    ],
+    "ours": [
+     0.05627862886319471,
+     0.010252161599125864
+    ],
+    "miss_in_steps": [
+     0.6278628863194704,
+     0.025216159912586425
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "t1_17_mwe_per_year",
+    "region": "17 Southern Andes",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.93,
+     0.22
+    ],
+    "ours": [
+     -0.9269783120716248,
+     0.21967599110885058
+    ],
+    "miss_in_steps": [
+     0.3021687928375205,
+     0.03240088911494188
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_17_gt_per_year",
+    "region": "17 Southern Andes",
+    "quantity": "gt_per_year",
+    "printed": [
+     -26.5,
+     6.5
+    ],
+    "ours": [
+     -26.528624746988275,
+     6.456029532011786
+    ],
+    "miss_in_steps": [
+     0.2862474698827455,
+     0.43970467988214246
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_17_mm_cumulative",
+    "region": "17 Southern Andes",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.68,
+     0.41
+    ],
+    "ours": [
+     1.6831955011882216,
+     0.4096239427207478
+    ],
+    "miss_in_steps": [
+     0.319550118822165,
+     0.037605727925216215
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_18_mwe_per_year",
+    "region": "18 New Zealand",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.96,
+     0.08
+    ],
+    "ours": [
+     -0.9614493266051916,
+     0.08309051356456758
+    ],
+    "miss_in_steps": [
+     0.1449326605191592,
+     0.30905135645675763
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_18_gt_per_year",
+    "region": "18 New Zealand",
+    "quantity": "gt_per_year",
+    "printed": [
+     -0.8,
+     0.1
+    ],
+    "ours": [
+     -0.8366017496545183,
+     0.09710619269735456
+    ],
+    "miss_in_steps": [
+     0.36601749654518234,
+     0.028938073026454486
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_18_mm_cumulative",
+    "region": "18 New Zealand",
+    "quantity": "mm_cumulative",
+    "printed": [
+     0.05,
+     0.01
+    ],
+    "ours": [
+     0.05308093859876944,
+     0.006161220502176979
+    ],
+    "miss_in_steps": [
+     0.3080938598769435,
+     0.3838779497823021
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_19_mwe_per_year",
+    "region": "19 Antarctic and subantarctic islands",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.14,
+     0.06
+    ],
+    "ours": [
+     -0.1380362916416154,
+     0.061823188982283984
+    ],
+    "miss_in_steps": [
+     0.19637083583846082,
+     0.18231889822839867
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_19_gt_per_year",
+    "region": "19 Antarctic and subantarctic islands",
+    "quantity": "gt_per_year",
+    "printed": [
+     -16.9,
+     8.2
+    ],
+    "ours": [
+     -16.883487338539453,
+     8.19797481081416
+    ],
+    "miss_in_steps": [
+     0.1651266146054553,
+     0.020251891858400484
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_19_mm_cumulative",
+    "region": "19 Antarctic and subantarctic islands",
+    "quantity": "mm_cumulative",
+    "printed": [
+     1.07,
+     0.52
+    ],
+    "ours": [
+     1.0712281621693998,
+     0.5201473673068294
+    ],
+    "miss_in_steps": [
+     0.12281621693996936,
+     0.014736730682940458
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_gl_mwe_per_year",
+    "region": "Global total",
+    "quantity": "mwe_per_year",
+    "printed": [
+     -0.41,
+     0.02
+    ],
+    "ours": [
+     -0.40594989549158916,
+     0.022590223790806763
+    ],
+    "miss_in_steps": [
+     0.4050104508410812,
+     0.25902237908067627
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_gl_gt_per_year",
+    "region": "Global total",
+    "quantity": "gt_per_year",
+    "printed": [
+     -273.0,
+     16.0
+    ],
+    "ours": [
+     -272.60294283449514,
+     16.125676645211268
+    ],
+    "miss_in_steps": [
+     0.3970571655048616,
+     0.12567664521126787
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "t1_gl_mm_cumulative",
+    "region": "Global total",
+    "quantity": "mm_cumulative",
+    "printed": [
+     18.05,
+     1.07
+    ],
+    "ours": [
+     18.04819483593899,
+     1.0676310054760565
+    ],
+    "miss_in_steps": [
+     0.18051640610110553,
+     0.23689945239435684
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "global_total_gt",
+    "region": "Global total",
+    "quantity": "cumulative_gt",
+    "printed": [
+     -6542,
+     387
+    ],
+    "ours": [
+     -6542.470628027883,
+     387.01623948507046
+    ],
+    "miss_in_steps": [
+     0.4706280278833219,
+     0.01623948507045725
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "global_rate_gt",
+    "region": "Global total",
+    "quantity": "gt_per_year",
+    "printed": [
+     -273,
+     16
+    ],
+    "ours": [
+     -272.60294283449514,
+     16.125676645211268
+    ],
+    "miss_in_steps": [
+     0.3970571655048616,
+     0.12567664521126787
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "global_rate_mm",
+    "region": "Global total",
+    "quantity": "mm_per_year",
+    "printed": [
+     0.75,
+     0.04
+    ],
+    "ours": [
+     0.7520081181641245,
+     0.04448462522816902
+    ],
+    "miss_in_steps": [
+     0.2008118164124495,
+     0.44846252281690174
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "global_cumulative_mm_text",
+    "region": "Global total",
+    "quantity": "mm_cumulative",
+    "printed": [
+     18,
+     1
+    ],
+    "ours": [
+     18.04819483593899,
+     1.0676310054760565
+    ],
+    "miss_in_steps": [
+     0.048194835938989655,
+     0.0676310054760565
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "global_by_2023_mm",
+    "region": "Global total",
+    "quantity": "mm_cumulative",
+    "printed": [
+     18.1,
+     0.9
+    ],
+    "ours": [
+     18.04819483593899,
+     1.0676310054760565
+    ],
+    "miss_in_steps": [
+     0.5180516406101177,
+     1.6763100547605647
+    ],
+    "verdict": "near miss"
+   },
+   {
+    "id": "first_half_rate",
+    "region": "Global total",
+    "quantity": "gt_per_year_2000_2011",
+    "printed": [
+     -231,
+     23
+    ],
+    "ours": [
+     -230.72470754801375,
+     23.053122597678186
+    ],
+    "miss_in_steps": [
+     0.2752924519862461,
+     0.05312259767818617
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "second_half_rate",
+    "region": "Global total",
+    "quantity": "gt_per_year_2012_2023",
+    "printed": [
+     -314,
+     23
+    ],
+    "ours": [
+     -314.4811781209765,
+     22.554452499674383
+    ],
+    "miss_in_steps": [
+     0.4811781209764945,
+     0.44554750032561685
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "increase_percent",
+    "region": "Global total",
+    "quantity": "increase_percent",
+    "printed": [
+     36,
+     10
+    ],
+    "ours": [
+     36.30147436877043,
+     16.76393495421517
+    ],
+    "miss_in_steps": [
+     0.3014743687704282,
+     0.0
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "record_2023_gt",
+    "region": "Global total",
+    "quantity": "gt_2023",
+    "printed": [
+     -548,
+     120
+    ],
+    "ours": [
+     -548.025110248126,
+     120.16099017378784
+    ],
+    "miss_in_steps": [
+     0.025110248125997714,
+     0.16099017378783742
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "record_2023_mm",
+    "region": "Global total",
+    "quantity": "mm_2023",
+    "printed": [
+     1.51,
+     0.33
+    ],
+    "ours": [
+     1.5117934075810373,
+     0.331478593582863
+    ],
+    "miss_in_steps": [
+     0.17934075810372985,
+     0.1478593582863008
+    ],
+    "verdict": "reproduced"
+   },
+   {
+    "id": "rate_2002_2021_mm",
+    "region": "Global total",
+    "quantity": "mm_per_year_2002_2021",
+    "printed": [
+     0.72,
+     0.04
+    ],
+    "ours": [
+     0.7228873303631379,
+     0.04440620215658549
+    ],
+    "miss_in_steps": [
+     0.288733036313793,
+     0.44062021565854925
+    ],
+    "verdict": "reproduced"
+   }
+  ],
+  "global_from_regions": {
+   "cumulative_gt": [
+    -6449.740468534064,
+    361.0090119954201
+   ],
+   "gt_per_year": [
+    -268.73918618891935,
+    15.042042166475838
+   ],
+   "note": "sum over the hydrological years of each region, 23 or 24 of them, so not the same span as the calendar-year file"
+  },
+  "correlated_global": {
+   "gt_per_year_error": 77.61671182125637,
+   "cumulative_gt_error": 1862.8010837101529
+  }
+ },
+ "files_and_periods": {
+  "0": {
+   "file": "glambie_results_20240716/calendar_years/0_global.csv",
+   "first": [
+    2000.0,
+    2001.0
+   ],
+   "last": [
+    2023.0,
+    2024.0
+   ],
+   "rows": 24
+  },
+  "1": {
+   "file": "glambie_results_20240716/hydrological_years/1_alaska.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "2": {
+   "file": "glambie_results_20240716/hydrological_years/2_western_canada_us.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "3": {
+   "file": "glambie_results_20240716/hydrological_years/3_arctic_canada_north.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "4": {
+   "file": "glambie_results_20240716/hydrological_years/4_arctic_canada_south.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "5": {
+   "file": "glambie_results_20240716/hydrological_years/5_greenland_periphery.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "6": {
+   "file": "glambie_results_20240716/hydrological_years/6_iceland.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "7": {
+   "file": "glambie_results_20240716/hydrological_years/7_svalbard.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "8": {
+   "file": "glambie_results_20240716/hydrological_years/8_scandinavia.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "9": {
+   "file": "glambie_results_20240716/hydrological_years/9_russian_arctic.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "10": {
+   "file": "glambie_results_20240716/hydrological_years/10_north_asia.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "11": {
+   "file": "glambie_results_20240716/hydrological_years/11_central_europe.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "12": {
+   "file": "glambie_results_20240716/hydrological_years/12_caucasus_middle_east.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "13": {
+   "file": "glambie_results_20240716/hydrological_years/13_central_asia.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "14": {
+   "file": "glambie_results_20240716/hydrological_years/14_south_asia_west.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "15": {
+   "file": "glambie_results_20240716/hydrological_years/15_south_asia_east.csv",
+   "first": [
+    1999.75,
+    2000.75
+   ],
+   "last": [
+    2022.75,
+    2023.75
+   ],
+   "rows": 24
+  },
+  "16": {
+   "file": "glambie_results_20240716/hydrological_years/16_low_latitudes.csv",
+   "first": [
+    2000.0,
+    2001.0
+   ],
+   "last": [
+    2023.0,
+    2024.0
+   ],
+   "rows": 24
+  },
+  "17": {
+   "file": "glambie_results_20240716/hydrological_years/17_southern_andes.csv",
+   "first": [
+    2000.25,
+    2001.25
+   ],
+   "last": [
+    2022.25,
+    2023.25
+   ],
+   "rows": 23
+  },
+  "18": {
+   "file": "glambie_results_20240716/hydrological_years/18_new_zealand.csv",
+   "first": [
+    2000.25,
+    2001.25
+   ],
+   "last": [
+    2022.25,
+    2023.25
+   ],
+   "rows": 23
+  },
+  "19": {
+   "file": "glambie_results_20240716/hydrological_years/19_antarctic_and_subantarctic.csv",
+   "first": [
+    2000.25,
+    2001.25
+   ],
+   "last": [
+    2022.25,
+    2023.25
+   ],
+   "rows": 23
+  }
+ }
+}
