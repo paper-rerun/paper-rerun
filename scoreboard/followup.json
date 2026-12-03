@@ -46,7 +46,7 @@
   "paper": "GlaMBIE",
   "repository": "WGMS dataset 10.5904/wgms-glambie-2024-07 and earthwave/glambie (issues disabled, so by e-mail to the corresponding author)",
   "ask": "State the confidence level of the error columns in the dataset documentation; confirm that Table 1 covers 2000-2022 for the low latitudes, while the deposited file includes 2023; whether the 18.1 ± 0.9 mm of the Discussion is a 90% interval; and how the ±10% on the 36% increase was computed.",
-  "status": "ready"
+  "status": "posted: by e-mail to the corresponding author on 2026-12-03"
  },
  {
   "kind": "Issue",
