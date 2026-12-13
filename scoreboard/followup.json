@@ -46,7 +46,7 @@
   "paper": "DES-SN5YR",
   "repository": "des-science/DES-SN5YR",
   "ask": "Whether a longer chain than lcdm_SN+planck_emcee.txt (600 steps plus a 100-step resume, not converged) was used for the LCDM + Planck row of Table 2; which burn-in the table used, since about 40% reproduces it; which count N_samples/tau > 50 refers to. Smaller: the opposite Delta signs in Table 3, the 1828 supernovae in the SN + BAO + 3x2pt runs, and the README describing the BAO rows as emcee.",
-  "status": "ready"
+  "status": "posted"
  },
  {
   "kind": "Issue",
