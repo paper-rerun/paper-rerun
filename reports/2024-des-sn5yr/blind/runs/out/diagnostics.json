@@ -1,0 +1,2935 @@
+[
+ {
+  "file": "DATA_DES5YR_flcdm_polychord.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 661,
+  "cols": 7,
+  "n_columns_named": 7,
+  "sampler": "polychord",
+  "n_varied": 3,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.3,
+   1.0
+  ],
+  "header_range_m": [
+   -5.0,
+   5.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   661
+  ],
+  "log_z": [
+   -826.984756725506
+  ],
+  "log_z_error": [
+   0.5257132655830573
+  ],
+  "has_end_markers": true,
+  "live_points": "50",
+  "num_repeats": "60",
+  "tolerance": "0.1",
+  "weight_sum": 0.9999999999999866,
+  "n_eff_weights": 178.20005441072593,
+  "weight_min": 0.0,
+  "weight_max": 0.011383787197666403,
+  "zero_weight_rows": 180,
+  "header_twin_same_shape": true,
+  "header_twin_identical_values": true
+ },
+ {
+  "file": "flcdm\\flcdm_SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 23854,
+  "cols": 35,
+  "n_columns_named": 35,
+  "sampler": "polychord",
+  "n_varied": 31,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   23854
+  ],
+  "log_z": [
+   4933.366826624034
+  ],
+  "log_z_error": [
+   0.2601497974749839
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 0.9999999999996859,
+  "n_eff_weights": 6272.58164630565,
+  "weight_min": 0.0,
+  "weight_max": 0.0002424874194973693,
+  "zero_weight_rows": 2498
+ },
+ {
+  "file": "flcdm\\flcdm_SN+planck.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 15142,
+  "cols": 11,
+  "n_columns_named": 11,
+  "sampler": "polychord",
+  "n_varied": 7,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   15142
+  ],
+  "log_z": [
+   -1143.5196103746478
+  ],
+  "log_z_error": [
+   0.2083493274349391
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 0.9999999999999245,
+  "n_eff_weights": 3297.5039114473543,
+  "weight_min": 0.0,
+  "weight_max": 0.0004461768484958357,
+  "zero_weight_rows": 4079
+ },
+ {
+  "file": "flcdm\\flcdm_SN+planck_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 189000,
+  "cols": 9,
+  "n_columns_named": 9,
+  "sampler": "emcee",
+  "n_varied": 7,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "out_of_header_range": {},
+  "walkers": 27,
+  "header_samples": 7000,
+  "expected_rows": 189000,
+  "rows_div_walkers": 7000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.4377142857142858
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.562297259396845,
+  "acceptance_mean_measured": 0.437702740603155,
+  "acceptance_min_walker": 0.41334476353764826,
+  "acceptance_max_walker": 0.4507786826689527,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "h0": {
+    "tau": 159.59827749028724,
+    "steps_over_tau": 43.860122490520006,
+    "total_over_tau": 1184.2233072440401,
+    "tau_second_half": 105.93263939289629,
+    "drift_halves_in_std": -0.10792626056205697,
+    "split_rhat": 1.0254240607125147,
+    "first10pct_median_minus_rest_in_std": 0.8924338895315871
+   },
+   "omega_m": {
+    "tau": 159.56285340079302,
+    "steps_over_tau": 43.8698597499837,
+    "total_over_tau": 1184.48621324956,
+    "tau_second_half": 106.11041961194046,
+    "drift_halves_in_std": 0.10090025710308179,
+    "split_rhat": 1.0257175848383917,
+    "first10pct_median_minus_rest_in_std": -0.8200430175252778
+   },
+   "omega_b": {
+    "tau": 167.18951186236447,
+    "steps_over_tau": 41.868655049143364,
+    "total_over_tau": 1130.4536863268706,
+    "tau_second_half": 109.991431275154,
+    "drift_halves_in_std": 0.09626101185504753,
+    "split_rhat": 1.026029876313611,
+    "first10pct_median_minus_rest_in_std": -0.9136318168028215
+   },
+   "mnu": {
+    "tau": 152.14905156685376,
+    "steps_over_tau": 46.00751649723051,
+    "total_over_tau": 1242.2029454252238,
+    "tau_second_half": 100.11712103531355,
+    "drift_halves_in_std": 0.14590033676223402,
+    "split_rhat": 1.0229898605465657,
+    "first10pct_median_minus_rest_in_std": -1.0717292910843843
+   },
+   "tau": {
+    "tau": 84.83134391008251,
+    "steps_over_tau": 82.51666986933145,
+    "total_over_tau": 2227.9500864719494,
+    "tau_second_half": 70.11282244894451,
+    "drift_halves_in_std": 0.045151143056814856,
+    "split_rhat": 1.0161847677543316,
+    "first10pct_median_minus_rest_in_std": -0.15838197077756155
+   },
+   "n_s": {
+    "tau": 91.19562523928339,
+    "steps_over_tau": 76.75806796250444,
+    "total_over_tau": 2072.46783498762,
+    "tau_second_half": 74.09993028262073,
+    "drift_halves_in_std": -0.083805008796895,
+    "split_rhat": 1.0143037510076773,
+    "first10pct_median_minus_rest_in_std": 0.25782920900793005
+   },
+   "a_s": {
+    "tau": 85.99453750885576,
+    "steps_over_tau": 81.4005191815717,
+    "total_over_tau": 2197.814017902436,
+    "tau_second_half": 73.1943474707677,
+    "drift_halves_in_std": 0.04789879592379427,
+    "split_rhat": 1.0160444387477188,
+    "first10pct_median_minus_rest_in_std": -0.15698033118149762
+   }
+  }
+ },
+ {
+  "file": "flcdm\\flcdm_SN.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 5370,
+  "cols": 5,
+  "n_columns_named": 5,
+  "sampler": "polychord",
+  "n_varied": 1,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   5370
+  ],
+  "log_z": [
+   -827.6821824583976
+  ],
+  "log_z_error": [
+   0.07256661226072472
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.001",
+  "weight_sum": 0.9999999999999983,
+  "n_eff_weights": 1580.2368286031153,
+  "weight_min": 8.181772603763505e-129,
+  "weight_max": 0.0009707420897254392,
+  "zero_weight_rows": 0
+ },
+ {
+  "file": "flcdm\\flcdm_SN_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 3,
+  "n_columns_named": 3,
+  "sampler": "emcee",
+  "n_varied": 1,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.805821875
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.1941881688168817,
+  "acceptance_mean_measured": 0.8058118311831183,
+  "acceptance_min_walker": 0.7952795279527953,
+  "acceptance_max_walker": 0.817081708170817,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 27.871799591570674,
+    "steps_over_tau": 358.7855878177425,
+    "total_over_tau": 11481.13881016776,
+    "tau_second_half": 26.35685189231993,
+    "drift_halves_in_std": -0.006254370381696396,
+    "split_rhat": 1.0021556836696457,
+    "first10pct_median_minus_rest_in_std": -0.01038280486438155
+   }
+  },
+  "header_twin_same_shape": true,
+  "header_twin_identical_values": true
+ },
+ {
+  "file": "flcdm\\flcdm_planck+SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 32075,
+  "cols": 36,
+  "n_columns_named": 36,
+  "sampler": "polychord",
+  "n_varied": 32,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   32075
+  ],
+  "log_z": [
+   4618.482321577737
+  ],
+  "log_z_error": [
+   0.3139428857793133
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 0.9999999999998531,
+  "n_eff_weights": 6852.03794645128,
+  "weight_min": 0.0,
+  "weight_max": 0.00022005980799378496,
+  "zero_weight_rows": 7253
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 26267,
+  "cols": 37,
+  "n_columns_named": 37,
+  "sampler": "polychord",
+  "n_varied": 33,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_w": [
+   -2.0,
+   0.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   26267
+  ],
+  "log_z": [
+   4929.834288545482
+  ],
+  "log_z_error": [
+   0.27654753739125043
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 1.0000000000003013,
+  "n_eff_weights": 6546.277410194337,
+  "weight_min": 0.0,
+  "weight_max": 0.0002855540040962375,
+  "zero_weight_rows": 3271
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN+planck.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 1190,
+  "cols": 14,
+  "n_columns_named": 14,
+  "sampler": "polychord",
+  "n_varied": 10,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_omnuh2": [
+   0.0006,
+   0.00644
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_w": [
+   -2.0,
+   1.0
+  ],
+  "header_range_wa": [
+   -15.0,
+   4.0
+  ],
+  "header_range_m": [
+   -1.0,
+   1.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   1190
+  ],
+  "log_z": [
+   -1146.0329619727215
+  ],
+  "log_z_error": [
+   1.0191591421313184
+  ],
+  "has_end_markers": true,
+  "live_points": "30",
+  "num_repeats": "60",
+  "tolerance": "0.1",
+  "weight_sum": 0.9999999999999486,
+  "n_eff_weights": 158.65555108169653,
+  "weight_min": 0.0,
+  "weight_max": 0.02264670124400134,
+  "zero_weight_rows": 367
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN+planck_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 135000,
+  "cols": 11,
+  "n_columns_named": 11,
+  "sampler": "emcee",
+  "n_varied": 9,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_w": [
+   -10.0,
+   5.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "out_of_header_range": {},
+  "walkers": 27,
+  "header_samples": 5000,
+  "expected_rows": 135000,
+  "rows_div_walkers": 5000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.3394518518518518
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.660583968645581,
+  "acceptance_mean_measured": 0.339416031354419,
+  "acceptance_min_walker": 0.3088617723544709,
+  "acceptance_max_walker": 0.3650730146029206,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "h0": {
+    "tau": 166.7135765948436,
+    "steps_over_tau": 29.991558588844097,
+    "total_over_tau": 809.7720818987906,
+    "tau_second_half": 110.5079126087109,
+    "drift_halves_in_std": -0.14305019182654377,
+    "split_rhat": 1.070527533815365,
+    "first10pct_median_minus_rest_in_std": 0.6650343396325911
+   },
+   "omega_m": {
+    "tau": 179.74800851148487,
+    "steps_over_tau": 27.816719870253966,
+    "total_over_tau": 751.051436496857,
+    "tau_second_half": 119.19402554809236,
+    "drift_halves_in_std": 0.17778068623185225,
+    "split_rhat": 1.0708267151774944,
+    "first10pct_median_minus_rest_in_std": -0.8573345158667736
+   },
+   "omega_b": {
+    "tau": 188.2201998723915,
+    "steps_over_tau": 26.564630169290396,
+    "total_over_tau": 717.2450145708407,
+    "tau_second_half": 115.49877509865402,
+    "drift_halves_in_std": 0.17354349845166217,
+    "split_rhat": 1.0715444688504001,
+    "first10pct_median_minus_rest_in_std": -0.9026944949675261
+   },
+   "mnu": {
+    "tau": 209.50406954352914,
+    "steps_over_tau": 23.865884853187247,
+    "total_over_tau": 644.3788910360557,
+    "tau_second_half": 150.0165628178894,
+    "drift_halves_in_std": 0.29586828107955765,
+    "split_rhat": 1.0805359955789116,
+    "first10pct_median_minus_rest_in_std": -0.8258502449587086
+   },
+   "tau": {
+    "tau": 153.52932477147695,
+    "steps_over_tau": 32.567068261664836,
+    "total_over_tau": 879.3108430649506,
+    "tau_second_half": 131.53732513847504,
+    "drift_halves_in_std": 0.11378615083581048,
+    "split_rhat": 1.036298434421388,
+    "first10pct_median_minus_rest_in_std": -0.22308452004387727
+   },
+   "n_s": {
+    "tau": 201.7682224115271,
+    "steps_over_tau": 24.780909204830007,
+    "total_over_tau": 669.0845485304102,
+    "tau_second_half": 137.32705725255448,
+    "drift_halves_in_std": -0.05689183595391526,
+    "split_rhat": 1.0626663526718403,
+    "first10pct_median_minus_rest_in_std": 0.529167305962679
+   },
+   "a_s": {
+    "tau": 153.95108906773632,
+    "steps_over_tau": 32.477847544164305,
+    "total_over_tau": 876.9018836924362,
+    "tau_second_half": 131.29698426512624,
+    "drift_halves_in_std": 0.12635109574652,
+    "split_rhat": 1.037940541025347,
+    "first10pct_median_minus_rest_in_std": -0.3273097387510176
+   },
+   "w": {
+    "tau": 182.8852348952203,
+    "steps_over_tau": 27.33954987052197,
+    "total_over_tau": 738.1678465040932,
+    "tau_second_half": 127.10779073389932,
+    "drift_halves_in_std": 0.0744279561293955,
+    "split_rhat": 1.0648009384228756,
+    "first10pct_median_minus_rest_in_std": -0.6230107016679916
+   },
+   "wa": {
+    "tau": 217.90801402824286,
+    "steps_over_tau": 22.94546174585371,
+    "total_over_tau": 619.5274671380502,
+    "tau_second_half": 150.05069278186377,
+    "drift_halves_in_std": -0.11657332225392167,
+    "split_rhat": 1.081681115129458,
+    "first10pct_median_minus_rest_in_std": 0.747433861689421
+   }
+  }
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 908,
+  "cols": 9,
+  "n_columns_named": 9,
+  "sampler": "polychord",
+  "n_varied": 5,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.01,
+   0.99
+  ],
+  "header_range_h0": [
+   0.3,
+   1.0
+  ],
+  "header_range_w": [
+   -5.0,
+   1.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "header_range_m": [
+   -1.0,
+   1.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   908
+  ],
+  "log_z": [
+   -826.0119727829675
+  ],
+  "log_z_error": [
+   0.4072568340941593
+  ],
+  "has_end_markers": true,
+  "live_points": "60",
+  "num_repeats": "30",
+  "tolerance": "0.1",
+  "weight_sum": 1.0000000000000209,
+  "n_eff_weights": 299.8144431159041,
+  "weight_min": 0.0,
+  "weight_max": 0.004991128677802626,
+  "zero_weight_rows": 134
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 5,
+  "n_columns_named": 5,
+  "sampler": "emcee",
+  "n_varied": 3,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_w": [
+   -10.0,
+   5.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.6099874999999999
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.390026502650265,
+  "acceptance_mean_measured": 0.6099734973497349,
+  "acceptance_min_walker": 0.5424542454245425,
+  "acceptance_max_walker": 0.6295629562956295,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 85.91287549395521,
+    "steps_over_tau": 116.39698872264606,
+    "total_over_tau": 3724.703639124674,
+    "tau_second_half": 60.385190691386015,
+    "drift_halves_in_std": 0.024343739668433364,
+    "split_rhat": 1.0420272378817679,
+    "first10pct_median_minus_rest_in_std": -0.12437600628382779
+   },
+   "w": {
+    "tau": 51.94963941444213,
+    "steps_over_tau": 192.4941176246158,
+    "total_over_tau": 6159.8117639877055,
+    "tau_second_half": 47.891160589211616,
+    "drift_halves_in_std": 0.06226965888408203,
+    "split_rhat": 1.006949019709509,
+    "first10pct_median_minus_rest_in_std": -0.13189886635708511
+   },
+   "wa": {
+    "tau": 66.11014319273797,
+    "steps_over_tau": 151.26271880618881,
+    "total_over_tau": 4840.407001798042,
+    "tau_second_half": 54.69349543821987,
+    "drift_halves_in_std": -0.04666528979536383,
+    "split_rhat": 1.0103193970057762,
+    "first10pct_median_minus_rest_in_std": 0.1529014353324644
+   }
+  }
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 35410,
+  "cols": 38,
+  "n_columns_named": 38,
+  "sampler": "polychord",
+  "n_varied": 34,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_w": [
+   -10.0,
+   5.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   35410
+  ],
+  "log_z": [
+   4616.7049226148665
+  ],
+  "log_z_error": [
+   0.33362478243237953
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 0.9999999999997706,
+  "n_eff_weights": 7091.225867763461,
+  "weight_min": 0.0,
+  "weight_max": 0.0003262178201564146,
+  "zero_weight_rows": 9004
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 25486,
+  "cols": 36,
+  "n_columns_named": 36,
+  "sampler": "polychord",
+  "n_varied": 32,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_w": [
+   -2.0,
+   0.0
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   25486
+  ],
+  "log_z": [
+   4932.602622606264
+  ],
+  "log_z_error": [
+   0.3478132000870137
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 0.9999999999997072,
+  "n_eff_weights": 6412.749723588908,
+  "weight_min": 0.0,
+  "weight_max": 0.00047795042098733965,
+  "zero_weight_rows": 2758
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN+planck.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 2086,
+  "cols": 13,
+  "n_columns_named": 13,
+  "sampler": "polychord",
+  "n_varied": 9,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.5
+  ],
+  "header_range_h0": [
+   0.5,
+   0.8
+  ],
+  "header_range_w": [
+   -1.5,
+   -0.5
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_omnuh2": [
+   0.0006,
+   0.00644
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_m": [
+   -1.0,
+   1.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   2086
+  ],
+  "log_z": [
+   -1143.1872323901798
+  ],
+  "log_z_error": [
+   0.6780220946319081
+  ],
+  "has_end_markers": true,
+  "live_points": "60",
+  "num_repeats": "60",
+  "tolerance": "0.1",
+  "weight_sum": 0.9999999999999323,
+  "n_eff_weights": 402.02476011217755,
+  "weight_min": 0.0,
+  "weight_max": 0.010234800986547452,
+  "zero_weight_rows": 610
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN+planck_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 135000,
+  "cols": 10,
+  "n_columns_named": 10,
+  "sampler": "emcee",
+  "n_varied": 8,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   1.0
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_w": [
+   -2.0,
+   0.0
+  ],
+  "out_of_header_range": {},
+  "walkers": 27,
+  "header_samples": 5000,
+  "expected_rows": 135000,
+  "rows_div_walkers": 5000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.398274074074074
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.60175738851474,
+  "acceptance_mean_measured": 0.39824261148525997,
+  "acceptance_min_walker": 0.3762752550510102,
+  "acceptance_max_walker": 0.42568513702740546,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "h0": {
+    "tau": 126.40026554420895,
+    "steps_over_tau": 39.55687892325853,
+    "total_over_tau": 1068.0357309279802,
+    "tau_second_half": 119.04555882224025,
+    "drift_halves_in_std": 0.0005144685996834751,
+    "split_rhat": 1.033574176374504,
+    "first10pct_median_minus_rest_in_std": 0.5160670508985175
+   },
+   "omega_m": {
+    "tau": 132.57718878519546,
+    "steps_over_tau": 37.7138785775667,
+    "total_over_tau": 1018.274721594301,
+    "tau_second_half": 118.31270984063909,
+    "drift_halves_in_std": -0.0736493035884697,
+    "split_rhat": 1.0377877377197247,
+    "first10pct_median_minus_rest_in_std": -0.4184710252523848
+   },
+   "omega_b": {
+    "tau": 122.09070377196984,
+    "steps_over_tau": 40.95315896727531,
+    "total_over_tau": 1105.7352921164334,
+    "tau_second_half": 114.78419549705187,
+    "drift_halves_in_std": 0.01798262193046157,
+    "split_rhat": 1.0294919004556797,
+    "first10pct_median_minus_rest_in_std": -0.5428450697689808
+   },
+   "mnu": {
+    "tau": 140.31088621184483,
+    "steps_over_tau": 35.63515372891934,
+    "total_over_tau": 962.1491506808222,
+    "tau_second_half": 102.89573789223157,
+    "drift_halves_in_std": -0.08583000040352032,
+    "split_rhat": 1.0451781989485238,
+    "first10pct_median_minus_rest_in_std": -0.324960578434217
+   },
+   "tau": {
+    "tau": 119.16198820476133,
+    "steps_over_tau": 41.95968928789841,
+    "total_over_tau": 1132.9116107732568,
+    "tau_second_half": 107.60053630831614,
+    "drift_halves_in_std": 0.022497271206849426,
+    "split_rhat": 1.0341185657991923,
+    "first10pct_median_minus_rest_in_std": -0.23334331083648668
+   },
+   "n_s": {
+    "tau": 110.79865343470337,
+    "steps_over_tau": 45.126902223109006,
+    "total_over_tau": 1218.4263600239433,
+    "tau_second_half": 87.45739353284638,
+    "drift_halves_in_std": -0.009412673426110485,
+    "split_rhat": 1.0242439031932666,
+    "first10pct_median_minus_rest_in_std": 0.27102220281139844
+   },
+   "a_s": {
+    "tau": 119.62597709043649,
+    "steps_over_tau": 41.79694178146634,
+    "total_over_tau": 1128.5174280995911,
+    "tau_second_half": 110.78855122880404,
+    "drift_halves_in_std": 0.0038172868440161383,
+    "split_rhat": 1.0336246364033022,
+    "first10pct_median_minus_rest_in_std": -0.20582301343900541
+   },
+   "w": {
+    "tau": 137.76651873699416,
+    "steps_over_tau": 36.29328842623473,
+    "total_over_tau": 979.9187875083377,
+    "tau_second_half": 97.26672068433432,
+    "drift_halves_in_std": 0.23282352833354142,
+    "split_rhat": 1.0348209293588013,
+    "first10pct_median_minus_rest_in_std": -0.3793857789635108
+   }
+  }
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 7437,
+  "cols": 8,
+  "n_columns_named": 8,
+  "sampler": "polychord",
+  "n_varied": 4,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.0,
+   1.0
+  ],
+  "header_range_h0": [
+   0.3,
+   1.0
+  ],
+  "header_range_w": [
+   -2.0,
+   0.5
+  ],
+  "header_range_m": [
+   -5.0,
+   5.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   7437
+  ],
+  "log_z": [
+   -828.6483635904265
+  ],
+  "log_z_error": [
+   0.14322707789404182
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.1",
+  "weight_sum": 1.0000000000000218,
+  "n_eff_weights": 2292.821099249162,
+  "weight_min": 0.0,
+  "weight_max": 0.0006296752530460573,
+  "zero_weight_rows": 1875
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 4,
+  "n_columns_named": 4,
+  "sampler": "emcee",
+  "n_varied": 2,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.0,
+   1.0
+  ],
+  "header_range_w": [
+   -2.0,
+   0.5
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.6786593750000001
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.32136651165116514,
+  "acceptance_mean_measured": 0.6786334883488349,
+  "acceptance_min_walker": 0.6671667166716672,
+  "acceptance_max_walker": 0.688968896889689,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 51.045440344623245,
+    "steps_over_tau": 195.90388352979164,
+    "total_over_tau": 6268.924272953333,
+    "tau_second_half": 49.51620383646277,
+    "drift_halves_in_std": -0.03311466227027475,
+    "split_rhat": 1.0047823434606693,
+    "first10pct_median_minus_rest_in_std": 0.10133291603908325
+   },
+   "w": {
+    "tau": 48.99606007001775,
+    "steps_over_tau": 204.09804351022336,
+    "total_over_tau": 6531.137392327148,
+    "tau_second_half": 46.91494802483933,
+    "drift_halves_in_std": 0.0314069893551203,
+    "split_rhat": 1.0048002254898185,
+    "first10pct_median_minus_rest_in_std": -0.1094006762691349
+   }
+  }
+ },
+ {
+  "file": "fwcdm\\fwcdm_planck+SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 33702,
+  "cols": 37,
+  "n_columns_named": 37,
+  "sampler": "polychord",
+  "n_varied": 33,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_w": [
+   -2.0,
+   0.0
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   33702
+  ],
+  "log_z": [
+   4617.413857163297
+  ],
+  "log_z_error": [
+   0.32335016364507607
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 1.0000000000000626,
+  "n_eff_weights": 6984.6542744400895,
+  "weight_min": 0.0,
+  "weight_max": 0.0006741221576911205,
+  "zero_weight_rows": 7687
+ },
+ {
+  "file": "lcdm\\lcdm_SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 24894,
+  "cols": 36,
+  "n_columns_named": 36,
+  "sampler": "polychord",
+  "n_varied": 32,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_omega_k": [
+   -0.8,
+   0.8
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   24894
+  ],
+  "log_z": [
+   4931.671527572448
+  ],
+  "log_z_error": [
+   0.2674728153944624
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 0.9999999999995595,
+  "n_eff_weights": 6326.915576468176,
+  "weight_min": 0.0,
+  "weight_max": 0.0002475667448758953,
+  "zero_weight_rows": 2627
+ },
+ {
+  "file": "lcdm\\lcdm_SN+planck.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 8241,
+  "cols": 12,
+  "n_columns_named": 12,
+  "sampler": "polychord",
+  "n_varied": 8,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_omega_k": [
+   -0.5,
+   0.5
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   8241
+  ],
+  "log_z": [
+   -1144.5691930475973
+  ],
+  "log_z_error": [
+   0.31485891731001864
+  ],
+  "has_end_markers": true,
+  "live_points": "250",
+  "num_repeats": "30",
+  "tolerance": "0.1",
+  "weight_sum": 0.9999999999999365,
+  "n_eff_weights": 1752.512085512517,
+  "weight_min": 0.0,
+  "weight_max": 0.0009095601815104966,
+  "zero_weight_rows": 2998
+ },
+ {
+  "file": "lcdm\\lcdm_SN+planck_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 18900,
+  "cols": 10,
+  "n_columns_named": 10,
+  "sampler": "emcee",
+  "n_varied": 8,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_omega_k": [
+   -0.5,
+   0.5
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "out_of_header_range": {},
+  "walkers": 27,
+  "header_samples": 600,
+  "expected_rows": 16200,
+  "rows_div_walkers": 700.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.3361111111111111,
+   0.36999999999999994
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.6007523976050443,
+  "acceptance_mean_measured": 0.39924760239495577,
+  "acceptance_min_walker": 0.2646638054363376,
+  "acceptance_max_walker": 0.4520743919885551,
+  "stuck_walkers_lt_0.05": 0,
+  "acceptance_first_run_measured": 0.40413034069127557,
+  "acceptance_second_run_measured": 0.37,
+  "params": {
+   "h0": {
+    "tau": 91.72132509349825,
+    "steps_over_tau": 7.631812986635756,
+    "total_over_tau": 206.0589506391654,
+    "tau_second_half": 33.82091029335914,
+    "drift_halves_in_std": -1.636268849527608,
+    "split_rhat": 1.760062520694858,
+    "first10pct_median_minus_rest_in_std": 1.4300340916766525
+   },
+   "omega_m": {
+    "tau": 92.0457286283038,
+    "steps_over_tau": 7.604915626522097,
+    "total_over_tau": 205.33272191609663,
+    "tau_second_half": 34.18860656735289,
+    "drift_halves_in_std": 1.594648324479511,
+    "split_rhat": 1.777057286662981,
+    "first10pct_median_minus_rest_in_std": -1.4838562981515746
+   },
+   "omega_b": {
+    "tau": 92.98018796848994,
+    "steps_over_tau": 7.528485533253848,
+    "total_over_tau": 203.2691093978539,
+    "tau_second_half": 34.63001527866123,
+    "drift_halves_in_std": 1.5532502483066868,
+    "split_rhat": 1.6668244463101793,
+    "first10pct_median_minus_rest_in_std": -1.7816316535733299
+   },
+   "omega_k": {
+    "tau": 49.58766235820185,
+    "steps_over_tau": 14.116414581987637,
+    "total_over_tau": 381.1431937136662,
+    "tau_second_half": 31.968155121689364,
+    "drift_halves_in_std": -0.8927370071831212,
+    "split_rhat": 1.1340594497245946,
+    "first10pct_median_minus_rest_in_std": 0.2432958079895983
+   },
+   "mnu": {
+    "tau": 56.25612895207422,
+    "steps_over_tau": 12.443088656106159,
+    "total_over_tau": 335.9633937148663,
+    "tau_second_half": 27.81358383936748,
+    "drift_halves_in_std": 0.5762185737668224,
+    "split_rhat": 1.2329850999578826,
+    "first10pct_median_minus_rest_in_std": -0.34023218547268286
+   },
+   "tau": {
+    "tau": 47.56359951397291,
+    "steps_over_tau": 14.71713678428309,
+    "total_over_tau": 397.3626931756434,
+    "tau_second_half": 31.203790548938514,
+    "drift_halves_in_std": 0.308597509619988,
+    "split_rhat": 1.1286428245831923,
+    "first10pct_median_minus_rest_in_std": 0.008811421029278574
+   },
+   "n_s": {
+    "tau": 40.88333897333025,
+    "steps_over_tau": 17.121889199329747,
+    "total_over_tau": 462.2910083819031,
+    "tau_second_half": 28.445628657360057,
+    "drift_halves_in_std": 0.18884988297256866,
+    "split_rhat": 1.1321991662628699,
+    "first10pct_median_minus_rest_in_std": -0.24483997240382047
+   },
+   "a_s": {
+    "tau": 43.60695017653526,
+    "steps_over_tau": 16.052486981230516,
+    "total_over_tau": 433.417148493224,
+    "tau_second_half": 31.3061451710092,
+    "drift_halves_in_std": 0.30040573551979777,
+    "split_rhat": 1.125207288513085,
+    "first10pct_median_minus_rest_in_std": -0.3381842420148619
+   }
+  }
+ },
+ {
+  "file": "lcdm\\lcdm_SN.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 9867,
+  "cols": 6,
+  "n_columns_named": 6,
+  "sampler": "polychord",
+  "n_varied": 2,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_omega_k": [
+   -1.2,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   9867
+  ],
+  "log_z": [
+   -829.0237392646233
+  ],
+  "log_z_error": [
+   0.08975498677690498
+  ],
+  "has_end_markers": true,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "1e-06",
+  "weight_sum": 0.9999999999999909,
+  "n_eff_weights": 1991.6427599463104,
+  "weight_min": 0.0,
+  "weight_max": 0.0007432689707173854,
+  "zero_weight_rows": 13
+ },
+ {
+  "file": "lcdm\\lcdm_SN_emcee.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 4,
+  "n_columns_named": 4,
+  "sampler": "emcee",
+  "n_varied": 2,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_omega_k": [
+   -1.2,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.715553125
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.2844565706570657,
+  "acceptance_mean_measured": 0.7155434293429342,
+  "acceptance_min_walker": 0.7017701770177017,
+  "acceptance_max_walker": 0.7282728272827282,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 31.616566717396672,
+    "steps_over_tau": 316.289877056689,
+    "total_over_tau": 10121.276065814049,
+    "tau_second_half": 31.30153239563458,
+    "drift_halves_in_std": 0.01634425451355539,
+    "split_rhat": 1.0031046948863047,
+    "first10pct_median_minus_rest_in_std": 0.03012903680641173
+   },
+   "omega_k": {
+    "tau": 31.687790112658668,
+    "steps_over_tau": 315.57896478256436,
+    "total_over_tau": 10098.52687304206,
+    "tau_second_half": 31.256788543728234,
+    "drift_halves_in_std": -0.006018650398218235,
+    "split_rhat": 1.0028116501382742,
+    "first10pct_median_minus_rest_in_std": -0.06202736861768659
+   }
+  }
+ },
+ {
+  "file": "lcdm\\lcdm_planck+SN+eBOSS+3x2pt.txt",
+  "dir": "dl/repo/5_COSMOLOGY/chains",
+  "rows": 26052,
+  "cols": 37,
+  "n_columns_named": 37,
+  "sampler": "polychord",
+  "n_varied": 33,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_h0": [
+   0.55,
+   0.91
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_omega_k": [
+   -0.4,
+   0.4
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_m1": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m2": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m3": [
+   -0.1,
+   0.1
+  ],
+  "header_range_m4": [
+   -0.1,
+   0.1
+  ],
+  "header_range_bias_1": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_2": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_3": [
+   -0.05,
+   0.05
+  ],
+  "header_range_bias_4": [
+   -0.05,
+   0.05
+  ],
+  "header_range_width_1": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_2": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_3": [
+   0.1,
+   1.9
+  ],
+  "header_range_width_4": [
+   0.1,
+   1.9
+  ],
+  "header_range_b1": [
+   0.8,
+   3.0
+  ],
+  "header_range_b2": [
+   0.8,
+   3.0
+  ],
+  "header_range_b3": [
+   0.8,
+   3.0
+  ],
+  "header_range_b4": [
+   0.8,
+   3.0
+  ],
+  "header_range_a1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_a2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha1": [
+   -5.0,
+   5.0
+  ],
+  "header_range_alpha2": [
+   -5.0,
+   5.0
+  ],
+  "header_range_bias_ta": [
+   0.0,
+   2.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [],
+  "log_z": [],
+  "log_z_error": [],
+  "has_end_markers": false,
+  "live_points": "500",
+  "num_repeats": "60",
+  "tolerance": "0.01",
+  "weight_sum": 1.0000000000000095,
+  "n_eff_weights": 1756.3902591506992,
+  "weight_min": 0.0,
+  "weight_max": 0.0009658494389195661,
+  "zero_weight_rows": 8565
+ },
+ {
+  "file": "flcdm\\flcdm_SN_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 3,
+  "n_columns_named": 3,
+  "sampler": "emcee",
+  "n_varied": 1,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.805821875
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.1941881688168817,
+  "acceptance_mean_measured": 0.8058118311831183,
+  "acceptance_min_walker": 0.7952795279527953,
+  "acceptance_max_walker": 0.817081708170817,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 27.871799591570674,
+    "steps_over_tau": 358.7855878177425,
+    "total_over_tau": 11481.13881016776,
+    "tau_second_half": 26.35685189231993,
+    "drift_halves_in_std": -0.006254370381696396,
+    "split_rhat": 1.0021556836696457,
+    "first10pct_median_minus_rest_in_std": -0.01038280486438155
+   }
+  }
+ },
+ {
+  "file": "flcdm\\flcdm_SN_lessthan_z085_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 3,
+  "n_columns_named": 3,
+  "sampler": "emcee",
+  "n_varied": 1,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.807846875
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.19217234223422341,
+  "acceptance_mean_measured": 0.8078276577657766,
+  "acceptance_min_walker": 0.7956795679567957,
+  "acceptance_max_walker": 0.8140814081408141,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 26.760967220353635,
+    "steps_over_tau": 373.67857139312525,
+    "total_over_tau": 11957.714284580008,
+    "tau_second_half": 25.54425092451202,
+    "drift_halves_in_std": 0.01135726285785469,
+    "split_rhat": 1.002184964901224,
+    "first10pct_median_minus_rest_in_std": -0.032450772359858035
+   }
+  }
+ },
+ {
+  "file": "flcdm\\flcdm_SN_nolowz_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 3,
+  "n_columns_named": 3,
+  "sampler": "emcee",
+  "n_varied": 1,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.80686875
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.19315056505650566,
+  "acceptance_mean_measured": 0.8068494349434944,
+  "acceptance_min_walker": 0.7927792779277928,
+  "acceptance_max_walker": 0.8167816781678168,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 27.24251412103603,
+    "steps_over_tau": 367.07331619875106,
+    "total_over_tau": 11746.346118360034,
+    "tau_second_half": 27.06076276155086,
+    "drift_halves_in_std": 0.005109623610420114,
+    "split_rhat": 1.003044869276857,
+    "first10pct_median_minus_rest_in_std": -0.026612031141788235
+   }
+  }
+ },
+ {
+  "file": "flcdm\\flcdm_planck.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 8214,
+  "cols": 11,
+  "n_columns_named": 11,
+  "sampler": "polychord",
+  "n_varied": 7,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   0.8
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   8214
+  ],
+  "log_z": [
+   -317.34096763399015
+  ],
+  "log_z_error": [
+   0.29171933292105356
+  ],
+  "has_end_markers": true,
+  "live_points": "250",
+  "num_repeats": "30",
+  "tolerance": "0.001",
+  "weight_sum": 0.9999999999999736,
+  "n_eff_weights": 1739.580274571265,
+  "weight_min": 0.0,
+  "weight_max": 0.0008508083517654751,
+  "zero_weight_rows": 1961
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 5,
+  "n_columns_named": 5,
+  "sampler": "emcee",
+  "n_varied": 3,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_w": [
+   -10.0,
+   5.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.6099874999999999
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.390026502650265,
+  "acceptance_mean_measured": 0.6099734973497349,
+  "acceptance_min_walker": 0.5424542454245425,
+  "acceptance_max_walker": 0.6295629562956295,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 85.91287549395521,
+    "steps_over_tau": 116.39698872264606,
+    "total_over_tau": 3724.703639124674,
+    "tau_second_half": 60.385190691386015,
+    "drift_halves_in_std": 0.024343739668433364,
+    "split_rhat": 1.0420272378817679,
+    "first10pct_median_minus_rest_in_std": -0.12437600628382779
+   },
+   "w": {
+    "tau": 51.94963941444213,
+    "steps_over_tau": 192.4941176246158,
+    "total_over_tau": 6159.8117639877055,
+    "tau_second_half": 47.891160589211616,
+    "drift_halves_in_std": 0.06226965888408203,
+    "split_rhat": 1.006949019709509,
+    "first10pct_median_minus_rest_in_std": -0.13189886635708511
+   },
+   "wa": {
+    "tau": 66.11014319273797,
+    "steps_over_tau": 151.26271880618881,
+    "total_over_tau": 4840.407001798042,
+    "tau_second_half": 54.69349543821987,
+    "drift_halves_in_std": -0.04666528979536383,
+    "split_rhat": 1.0103193970057762,
+    "first10pct_median_minus_rest_in_std": 0.1529014353324644
+   }
+  }
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN_lessthan_z085_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 5,
+  "n_columns_named": 5,
+  "sampler": "emcee",
+  "n_varied": 3,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_w": [
+   -10.0,
+   5.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.52825625
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.4717721772177218,
+  "acceptance_mean_measured": 0.5282278227822782,
+  "acceptance_min_walker": 0.5013501350135013,
+  "acceptance_max_walker": 0.5475547554755475,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 134.5105302550421,
+    "steps_over_tau": 74.34362187881682,
+    "total_over_tau": 2378.995900122138,
+    "tau_second_half": 113.34370713717695,
+    "drift_halves_in_std": 0.14135849560052774,
+    "split_rhat": 1.0154619038600816,
+    "first10pct_median_minus_rest_in_std": -0.18700729506995706
+   },
+   "w": {
+    "tau": 66.85407461850886,
+    "steps_over_tau": 149.57951414425014,
+    "total_over_tau": 4786.5444526160045,
+    "tau_second_half": 60.75889742930047,
+    "drift_halves_in_std": 0.06270785691301865,
+    "split_rhat": 1.007097698599418,
+    "first10pct_median_minus_rest_in_std": -0.060460562038072714
+   },
+   "wa": {
+    "tau": 101.00904376883823,
+    "steps_over_tau": 99.00103621300737,
+    "total_over_tau": 3168.0331588162358,
+    "tau_second_half": 83.55497218234068,
+    "drift_halves_in_std": -0.13751853227987632,
+    "split_rhat": 1.0117830962506473,
+    "first10pct_median_minus_rest_in_std": 0.13503409760999538
+   }
+  }
+ },
+ {
+  "file": "fw0wacdm\\fw0wacdm_SN_nolowz_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 5,
+  "n_columns_named": 5,
+  "sampler": "emcee",
+  "n_varied": 3,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.1,
+   0.9
+  ],
+  "header_range_w": [
+   -10.0,
+   5.0
+  ],
+  "header_range_wa": [
+   -20.0,
+   10.0
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.599040625
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.40098384838483847,
+  "acceptance_mean_measured": 0.5990161516151615,
+  "acceptance_min_walker": 0.566956695669567,
+  "acceptance_max_walker": 0.6135613561356136,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 71.06831137355175,
+    "steps_over_tau": 140.70968912484284,
+    "total_over_tau": 4502.710051994971,
+    "tau_second_half": 61.68698649956457,
+    "drift_halves_in_std": -0.02673354698189762,
+    "split_rhat": 1.0076013946845392,
+    "first10pct_median_minus_rest_in_std": -0.08632257132985263
+   },
+   "w": {
+    "tau": 50.859830371167874,
+    "steps_over_tau": 196.61882328394353,
+    "total_over_tau": 6291.802345086193,
+    "tau_second_half": 47.14677554415217,
+    "drift_halves_in_std": -0.0318745448546213,
+    "split_rhat": 1.0039782947649416,
+    "first10pct_median_minus_rest_in_std": -0.12908343660544083
+   },
+   "wa": {
+    "tau": 59.98098811062561,
+    "steps_over_tau": 166.71949420967448,
+    "total_over_tau": 5335.023814709583,
+    "tau_second_half": 54.26692237991699,
+    "drift_halves_in_std": 0.03385768261297355,
+    "split_rhat": 1.0048316940771649,
+    "first10pct_median_minus_rest_in_std": 0.13177097376920083
+   }
+  }
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 4,
+  "n_columns_named": 4,
+  "sampler": "emcee",
+  "n_varied": 2,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.0,
+   1.0
+  ],
+  "header_range_w": [
+   -2.0,
+   0.5
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.6786593750000001
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.32136651165116514,
+  "acceptance_mean_measured": 0.6786334883488349,
+  "acceptance_min_walker": 0.6671667166716672,
+  "acceptance_max_walker": 0.688968896889689,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 51.045440344623245,
+    "steps_over_tau": 195.90388352979164,
+    "total_over_tau": 6268.924272953333,
+    "tau_second_half": 49.51620383646277,
+    "drift_halves_in_std": -0.03311466227027475,
+    "split_rhat": 1.0047823434606693,
+    "first10pct_median_minus_rest_in_std": 0.10133291603908325
+   },
+   "w": {
+    "tau": 48.99606007001775,
+    "steps_over_tau": 204.09804351022336,
+    "total_over_tau": 6531.137392327148,
+    "tau_second_half": 46.91494802483933,
+    "drift_halves_in_std": 0.0314069893551203,
+    "split_rhat": 1.0048002254898185,
+    "first10pct_median_minus_rest_in_std": -0.1094006762691349
+   }
+  }
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN_lessthan_z085_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 4,
+  "n_columns_named": 4,
+  "sampler": "emcee",
+  "n_varied": 2,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.0,
+   1.0
+  ],
+  "header_range_w": [
+   -2.0,
+   0.5
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.6115375000000001
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.3884888488848885,
+  "acceptance_mean_measured": 0.6115111511151115,
+  "acceptance_min_walker": 0.5892589258925892,
+  "acceptance_max_walker": 0.6285628562856286,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 87.63140251314387,
+    "steps_over_tau": 114.11434386777155,
+    "total_over_tau": 3651.6590037686897,
+    "tau_second_half": 97.4559918431684,
+    "drift_halves_in_std": 0.04008780956699879,
+    "split_rhat": 1.0093599975154766,
+    "first10pct_median_minus_rest_in_std": 0.05295685965476842
+   },
+   "w": {
+    "tau": 91.05261668843043,
+    "steps_over_tau": 109.82660755614117,
+    "total_over_tau": 3514.4514417965174,
+    "tau_second_half": 99.99407304297503,
+    "drift_halves_in_std": -0.03420495999816406,
+    "split_rhat": 1.0082788773464157,
+    "first10pct_median_minus_rest_in_std": -0.07749053167034174
+   }
+  }
+ },
+ {
+  "file": "fwcdm\\fwcdm_SN_nolowz_emcee.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 320000,
+  "cols": 4,
+  "n_columns_named": 4,
+  "sampler": "emcee",
+  "n_varied": 2,
+  "nonfinite": 0,
+  "header_range_omega_m": [
+   0.0,
+   1.0
+  ],
+  "header_range_w": [
+   -2.0,
+   0.5
+  ],
+  "out_of_header_range": {},
+  "walkers": 32,
+  "header_samples": 10000,
+  "expected_rows": 320000,
+  "rows_div_walkers": 10000.0,
+  "walkers_ge_2x_nvaried": true,
+  "header_acceptance": [
+   0.677796875
+  ],
+  "repeat_frac_lag1": 0.0,
+  "repeat_frac_lagW": 0.3222259725972597,
+  "acceptance_mean_measured": 0.6777740274027402,
+  "acceptance_min_walker": 0.667066706670667,
+  "acceptance_max_walker": 0.688068806880688,
+  "stuck_walkers_lt_0.05": 0,
+  "params": {
+   "omega_m": {
+    "tau": 53.88094038941877,
+    "steps_over_tau": 185.59438509658634,
+    "total_over_tau": 5939.020323090763,
+    "tau_second_half": 51.278885366744824,
+    "drift_halves_in_std": 0.022995788175800825,
+    "split_rhat": 1.0055321774837207,
+    "first10pct_median_minus_rest_in_std": -0.048237661381637625
+   },
+   "w": {
+    "tau": 45.78918718735388,
+    "steps_over_tau": 218.39217103993087,
+    "total_over_tau": 6988.549473277788,
+    "tau_second_half": 43.39222438383438,
+    "drift_halves_in_std": -0.02063464278933883,
+    "split_rhat": 1.0045856226210628,
+    "first10pct_median_minus_rest_in_std": 0.07814063796727028
+   }
+  }
+ },
+ {
+  "file": "fwcdm\\fwcdm_planck.txt",
+  "dir": "dl/repo_478a874/5_COSMOLOGY/chains",
+  "rows": 9836,
+  "cols": 12,
+  "n_columns_named": 12,
+  "sampler": "polychord",
+  "n_varied": 8,
+  "nonfinite": 0,
+  "header_range_h0": [
+   0.5,
+   0.9
+  ],
+  "header_range_omega_m": [
+   0.1,
+   0.5
+  ],
+  "header_range_omega_b": [
+   0.03,
+   0.07
+  ],
+  "header_range_mnu": [
+   0.06,
+   0.6
+  ],
+  "header_range_tau": [
+   0.01,
+   0.1
+  ],
+  "header_range_n_s": [
+   0.87,
+   1.07
+  ],
+  "header_range_a_s": [
+   5e-10,
+   5e-09
+  ],
+  "header_range_w": [
+   -2.0,
+   0.0
+  ],
+  "out_of_header_range": {},
+  "header_nsample": [
+   9836
+  ],
+  "log_z": [
+   -317.7436369738038
+  ],
+  "log_z_error": [
+   0.30124223691309415
+  ],
+  "has_end_markers": true,
+  "live_points": "250",
+  "num_repeats": "30",
+  "tolerance": "1e-05",
+  "weight_sum": 0.9999999999999973,
+  "n_eff_weights": 1839.224348117717,
+  "weight_min": 0.0,
+  "weight_max": 0.0008185635618722575,
+  "zero_weight_rows": 2078
+ }
+]

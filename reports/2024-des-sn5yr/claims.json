@@ -1,0 +1,593 @@
+{
+ "paper": "DES Collaboration, The Dark Energy Survey: Cosmology Results with ~1500 New High-redshift Type Ia Supernovae Using the Full 5 yr Data Set, ApJL 973, L14 (2024), doi:10.3847/2041-8213/ad6f9f, arXiv:2401.02929",
+ "source_of_values": "Table 2 macros in the arXiv LaTeX source (version of July 2025); the journal version was not compared",
+ "data": {
+  "repository": "https://github.com/des-science/DES-SN5YR",
+  "tag": "1.3",
+  "commit": "e3493cb3b9505fc1f3f392d887364b50dae21439",
+  "folder": "5_COSMOLOGY/chains",
+  "not_main": "main was switched to the Dovekie release on 2025-11-13"
+ },
+ "frozen_rule": {
+  "chain": "emcee files for DES-SN5YR and DES-SN5YR + Planck, as the 5_COSMOLOGY README says Table 2 comes from emcee. The BAO + 3x2pt sections have no emcee file, so their only chain, PolyChord, is used, and those 16 claims are also counted apart",
+  "estimator": "Table 2 caption: median of the marginalized posterior with 68.27% integrated uncertainties, ChainConsumer cumulative. We take the 50th percentile and the 15.865th and 84.135th percentiles, interpolated on the cumulative distribution of the samples, weighted by the weight column in PolyChord files and unweighted in emcee files",
+  "burn_in": "none: every row as deposited. Neither the paper nor the headers state a burn-in",
+  "omega_lambda": "1 - omega_m - omega_k per sample of the LCDM SN-only emcee chain, same estimator",
+  "tolerance": "within half of the last printed step, for each of the three numbers. A claim needs all three. Up to two steps is a near miss",
+  "verdict": "Reproduced if all claims reproduce, Not reproduced if fewer than half do, Partially reproduced otherwise"
+ },
+ "secondary_readings_declared_in_advance": {
+  "burn_in_30": "discard the first 30% of each emcee file",
+  "polychord_sn": "the PolyChord SN-only and SN+Planck files next to the emcee ones, for comparison",
+  "monte_carlo_error": "spread of the three numbers over 10 contiguous blocks",
+  "chainconsumer_kde": "not attempted: ChainConsumer cumulative on samples is a CDF interpolation, which is what we do"
+ },
+ "seen_before_freezing": {
+  "readme": "the 5_COSMOLOGY README says the PolyChord w0wa chains ran with loose convergence and Table 2 uses emcee",
+  "omega_lambda_comment": "a LaTeX comment next to the 0.55 +- 0.10 macro says an earlier draft gave +-0.17 by ignoring correlations",
+  "triage": "first lines of four chains seen on 30/11 (column names, possibly a few rows)"
+ },
+ "primary": [
+  {
+   "median": 0.352,
+   "plus": 0.017,
+   "minus": 0.017,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.352\\pm0.017",
+   "id": "flcdm_SN_omega_m",
+   "macro": "mflcdmSN",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.291,
+   "plus": 0.063,
+   "minus": 0.065,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "id": "lcdm_SN_omega_m",
+   "macro": "mlcdmSN",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.16,
+   "plus": 0.16,
+   "minus": 0.16,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "0.16\\pm0.16",
+   "id": "lcdm_SN_omega_k",
+   "macro": "klcdmSN",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--omega_k",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.264,
+   "plus": 0.074,
+   "minus": 0.096,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "id": "fwcdm_SN_omega_m",
+   "macro": "mfwcdmSN",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.8,
+   "plus": 0.14,
+   "minus": 0.16,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "id": "fwcdm_SN_w",
+   "macro": "wfwcdmSN",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.495,
+   "plus": 0.033,
+   "minus": 0.043,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "id": "fw0wacdm_SN_omega_m",
+   "macro": "mfwaSN",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.36,
+   "plus": 0.36,
+   "minus": 0.3,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "id": "fw0wacdm_SN_w",
+   "macro": "wfwaSN",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": -8.8,
+   "plus": 3.7,
+   "minus": 4.5,
+   "steps": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "id": "fw0wacdm_SN_wa",
+   "macro": "wafwaSN",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "parameter": "cosmological_parameters--wa",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.338,
+   "plus": 0.016,
+   "minus": 0.014,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "id": "flcdm_SN+planck_omega_m",
+   "macro": "mflcdmSNP",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.359,
+   "plus": 0.014,
+   "minus": 0.016,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "id": "lcdm_SN+planck_omega_m",
+   "macro": "mlcdmSNP",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.01,
+   "plus": 0.005,
+   "minus": 0.005,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "-0.010\\pm0.005",
+   "id": "lcdm_SN+planck_omega_k",
+   "macro": "klcdmSNP",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--omega_k",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.337,
+   "plus": 0.013,
+   "minus": 0.011,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "id": "fwcdm_SN+planck_omega_m",
+   "macro": "mfwcdmSNP",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.955,
+   "plus": 0.032,
+   "minus": 0.037,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "id": "fwcdm_SN+planck_w",
+   "macro": "wfwcdmSNP",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.325,
+   "plus": 0.016,
+   "minus": 0.012,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "id": "fw0wacdm_SN+planck_omega_m",
+   "macro": "mfwaSNP",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.73,
+   "plus": 0.11,
+   "minus": 0.11,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "-0.73\\pm0.11",
+   "id": "fw0wacdm_SN+planck_w",
+   "macro": "wfwaSNP",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": -1.17,
+   "plus": 0.55,
+   "minus": 0.62,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "id": "fw0wacdm_SN+planck_wa",
+   "macro": "wafwaSNP",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "parameter": "cosmological_parameters--wa",
+   "sampler": "emcee",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.33,
+   "plus": 0.011,
+   "minus": 0.01,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.330^{+0.011}_{-0.010}",
+   "id": "flcdm_SN+eBOSS+3x2pt_omega_m",
+   "macro": "mflcdmSNBpt",
+   "file": "flcdm/flcdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.327,
+   "plus": 0.012,
+   "minus": 0.011,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.327^{+0.012}_{-0.011}",
+   "id": "lcdm_SN+eBOSS+3x2pt_omega_m",
+   "macro": "mlcdmSNBpt",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.03,
+   "plus": 0.034,
+   "minus": 0.034,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.030\\pm0.034",
+   "id": "lcdm_SN+eBOSS+3x2pt_omega_k",
+   "macro": "klcdmSNBpt",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_k",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.323,
+   "plus": 0.011,
+   "minus": 0.01,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.323^{+0.011}_{-0.010}",
+   "id": "fwcdm_SN+eBOSS+3x2pt_omega_m",
+   "macro": "mfwcdmSNBpt",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.922,
+   "plus": 0.035,
+   "minus": 0.037,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "-0.922^{+0.035}_{-0.037}",
+   "id": "fwcdm_SN+eBOSS+3x2pt_w",
+   "macro": "wfwcdmSNBpt",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.334,
+   "plus": 0.012,
+   "minus": 0.012,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.334\\pm0.012",
+   "id": "fw0wacdm_SN+eBOSS+3x2pt_omega_m",
+   "macro": "mfwaSNBpt",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.778,
+   "plus": 0.088,
+   "minus": 0.08,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "-0.778^{+0.088}_{-0.080}",
+   "id": "fw0wacdm_SN+eBOSS+3x2pt_w",
+   "macro": "wfwaSNBpt",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.93,
+   "plus": 0.46,
+   "minus": 0.53,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "-0.93^{+0.46}_{-0.53}",
+   "id": "fw0wacdm_SN+eBOSS+3x2pt_wa",
+   "macro": "wafwaSNBpt",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--wa",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.315,
+   "plus": 0.007,
+   "minus": 0.007,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.315\\pm0.007",
+   "id": "flcdm_planck+SN+eBOSS+3x2pt_omega_m",
+   "macro": "mflcdmSNPBpt",
+   "file": "flcdm/flcdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.318,
+   "plus": 0.011,
+   "minus": 0.01,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.318^{+0.011}_{-0.010}",
+   "id": "lcdm_planck+SN+eBOSS+3x2pt_omega_m",
+   "macro": "mlcdmSNPBpt",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.002,
+   "plus": 0.004,
+   "minus": 0.003,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.002^{+0.004}_{-0.003}",
+   "id": "lcdm_planck+SN+eBOSS+3x2pt_omega_k",
+   "macro": "klcdmSNPBpt",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_k",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.321,
+   "plus": 0.007,
+   "minus": 0.007,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.321\\pm0.007",
+   "id": "fwcdm_planck+SN+eBOSS+3x2pt_omega_m",
+   "macro": "mfwcdmSNPBpt",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.941,
+   "plus": 0.026,
+   "minus": 0.026,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "-0.941\\pm0.026",
+   "id": "fwcdm_planck+SN+eBOSS+3x2pt_w",
+   "macro": "wfwcdmSNPBpt",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.325,
+   "plus": 0.008,
+   "minus": 0.008,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "0.325\\pm0.008",
+   "id": "fw0wacdm_planck+SN+eBOSS+3x2pt_omega_m",
+   "macro": "mfwaSNPBpt",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--omega_m",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.773,
+   "plus": 0.075,
+   "minus": 0.067,
+   "steps": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "printed": "-0.773^{+0.075}_{-0.067}",
+   "id": "fw0wacdm_planck+SN+eBOSS+3x2pt_w",
+   "macro": "wfwaSNPBpt",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--w",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": -0.83,
+   "plus": 0.33,
+   "minus": 0.42,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "-0.83^{+0.33}_{-0.42}",
+   "id": "fw0wacdm_planck+SN+eBOSS+3x2pt_wa",
+   "macro": "wafwaSNPBpt",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "parameter": "cosmological_parameters--wa",
+   "sampler": "polychord",
+   "where": "Table 2"
+  },
+  {
+   "median": 0.55,
+   "plus": 0.1,
+   "minus": 0.1,
+   "steps": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "printed": "0.55\\pm0.10",
+   "id": "lcdm_SN_omega_lambda",
+   "macro": "llcdmSN",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "parameter": "derived: 1 - omega_m - omega_k",
+   "sampler": "emcee",
+   "where": "Section 5 text"
+  }
+ ]
+}

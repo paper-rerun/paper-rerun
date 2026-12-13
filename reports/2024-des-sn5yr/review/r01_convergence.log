@@ -1,0 +1,77 @@
+
+== flcdm/flcdm_SN_emcee.txt: 320000 rows, walkers 32, steps 10000, rows % walkers = 0
+   identical row at lag 32: 0.194   at lag 1: 0.000
+   omega_m  tau(all)    27.9 steps/tau   358.8 | tau(last 60%)    26.9 | tau(last 50%)    26.4 | split-Rhat all 1.002 last60% 1.004
+
+== lcdm/lcdm_SN_emcee.txt: 320000 rows, walkers 32, steps 10000, rows % walkers = 0
+   identical row at lag 32: 0.284   at lag 1: 0.000
+   omega_m  tau(all)    31.6 steps/tau   316.3 | tau(last 60%)    31.9 | tau(last 50%)    31.3 | split-Rhat all 1.003 last60% 1.005
+   omega_k  tau(all)    31.7 steps/tau   315.6 | tau(last 60%)    32.0 | tau(last 50%)    31.3 | split-Rhat all 1.003 last60% 1.005
+
+== fwcdm/fwcdm_SN_emcee.txt: 320000 rows, walkers 32, steps 10000, rows % walkers = 0
+   identical row at lag 32: 0.321   at lag 1: 0.000
+   omega_m  tau(all)    51.0 steps/tau   195.9 | tau(last 60%)    50.7 | tau(last 50%)    49.5 | split-Rhat all 1.005 last60% 1.009
+   w        tau(all)    49.0 steps/tau   204.1 | tau(last 60%)    47.1 | tau(last 50%)    46.9 | split-Rhat all 1.005 last60% 1.009
+
+== fw0wacdm/fw0wacdm_SN_emcee.txt: 320000 rows, walkers 32, steps 10000, rows % walkers = 0
+   identical row at lag 32: 0.390   at lag 1: 0.000
+   omega_m  tau(all)    85.9 steps/tau   116.4 | tau(last 60%)    60.4 | tau(last 50%)    60.4 | split-Rhat all 1.042 last60% 1.014
+   w        tau(all)    51.9 steps/tau   192.5 | tau(last 60%)    48.3 | tau(last 50%)    47.9 | split-Rhat all 1.007 last60% 1.009
+   wa       tau(all)    66.1 steps/tau   151.3 | tau(last 60%)    54.3 | tau(last 50%)    54.7 | split-Rhat all 1.010 last60% 1.011
+
+== flcdm/flcdm_SN+planck_emcee.txt: 189000 rows, walkers 27, steps 7000, rows % walkers = 0
+   identical row at lag 27: 0.562   at lag 1: 0.000
+   h0       tau(all)   159.6 steps/tau    43.9 | tau(last 60%)   115.8 | tau(last 50%)   105.9 | split-Rhat all 1.025 last60% 1.034
+   omega_m  tau(all)   159.6 steps/tau    43.9 | tau(last 60%)   116.2 | tau(last 50%)   106.1 | split-Rhat all 1.026 last60% 1.033
+   omega_b  tau(all)   167.2 steps/tau    41.9 | tau(last 60%)   120.8 | tau(last 50%)   110.0 | split-Rhat all 1.026 last60% 1.034
+   mnu      tau(all)   152.1 steps/tau    46.0 | tau(last 60%)   108.2 | tau(last 50%)   100.1 | split-Rhat all 1.023 last60% 1.033
+   tau      tau(all)    84.8 steps/tau    82.5 | tau(last 60%)    76.5 | tau(last 50%)    70.1 | split-Rhat all 1.016 last60% 1.026
+   n_s      tau(all)    91.2 steps/tau    76.8 | tau(last 60%)    78.4 | tau(last 50%)    74.1 | split-Rhat all 1.014 last60% 1.025
+   a_s      tau(all)    86.0 steps/tau    81.4 | tau(last 60%)    78.7 | tau(last 50%)    73.2 | split-Rhat all 1.016 last60% 1.026
+
+== lcdm/lcdm_SN+planck_emcee.txt: 18900 rows, walkers 27, steps 700, rows % walkers = 0
+   identical row at lag 27: 0.601   at lag 1: 0.000
+   h0       tau(all)    91.7 steps/tau     7.6 | tau(last 60%)    43.2 | tau(last 50%)    33.8 | split-Rhat all 1.760 last60% 2.037
+   omega_m  tau(all)    92.0 steps/tau     7.6 | tau(last 60%)    44.5 | tau(last 50%)    34.2 | split-Rhat all 1.777 last60% 1.971
+   omega_b  tau(all)    93.0 steps/tau     7.5 | tau(last 60%)    43.7 | tau(last 50%)    34.6 | split-Rhat all 1.667 last60% 1.901
+   omega_k  tau(all)    49.6 steps/tau    14.1 | tau(last 60%)    38.9 | tau(last 50%)    32.0 | split-Rhat all 1.134 last60% 1.661
+   mnu      tau(all)    56.3 steps/tau    12.4 | tau(last 60%)    34.4 | tau(last 50%)    27.8 | split-Rhat all 1.233 last60% 1.327
+   tau      tau(all)    47.6 steps/tau    14.7 | tau(last 60%)    34.7 | tau(last 50%)    31.2 | split-Rhat all 1.129 last60% 1.233
+   n_s      tau(all)    40.9 steps/tau    17.1 | tau(last 60%)    32.7 | tau(last 50%)    28.4 | split-Rhat all 1.132 last60% 1.289
+   a_s      tau(all)    43.6 steps/tau    16.1 | tau(last 60%)    35.1 | tau(last 50%)    31.3 | split-Rhat all 1.125 last60% 1.238
+   omega_m median over all walkers by block of 70 steps: [0.3163, 0.3178, 0.3256, 0.337, 0.3476, 0.3549, 0.3615, 0.3637, 0.3658, 0.3648]
+   omega_k median by block of 70 steps: [-0.006, 0.0005, -0.0029, -0.0066, -0.0074, -0.0088, -0.0109, -0.0107, -0.0115, -0.011]
+   walkers whose omega_m median rose from first to last 70 steps: 26 of 27
+   per-walker omega_m median, last 70 steps: [0.295, 0.346, 0.35, 0.351, 0.353, 0.354, 0.356, 0.357, 0.358, 0.361, 0.361, 0.364, 0.364, 0.366, 0.368, 0.369, 0.371, 0.372, 0.372, 0.373, 0.373, 0.375, 0.376, 0.376, 0.376, 0.379, 0.379]
+   spread of walker means, steps 0-9: 0.002  steps 690-699: 0.0188
+   median log-post by block of 70 steps: [-1846.84, -1096.17, -1093.12, -1091.44, -1090.77, -1090.8, -1090.24, -1090.28, -1090.14, -1090.19]
+   acceptance fraction: 0.399
+   drop  0%: omega_m 0.3473 +0.0214 -0.0296   omega_k -0.0078 +0.0072 -0.0058
+   drop 30%: omega_m 0.3567 +0.0156 -0.0196   omega_k -0.0092 +0.0048 -0.0047
+   drop 40%: omega_m 0.3594 +0.0140 -0.0157   omega_k -0.0099 +0.0048 -0.0044
+   drop 50%: omega_m 0.3617 +0.0136 -0.0147   omega_k -0.0105 +0.0047 -0.0043
+   drop 60%: omega_m 0.3637 +0.0130 -0.0148   omega_k -0.0110 +0.0046 -0.0043
+   drop 70%: omega_m 0.3646 +0.0134 -0.0152   omega_k -0.0111 +0.0044 -0.0048
+
+== fwcdm/fwcdm_SN+planck_emcee.txt: 135000 rows, walkers 27, steps 5000, rows % walkers = 0
+   identical row at lag 27: 0.602   at lag 1: 0.000
+   h0       tau(all)   126.4 steps/tau    39.6 | tau(last 60%)   121.2 | tau(last 50%)   119.0 | split-Rhat all 1.034 last60% 1.066
+   omega_m  tau(all)   132.6 steps/tau    37.7 | tau(last 60%)   121.6 | tau(last 50%)   118.3 | split-Rhat all 1.038 last60% 1.065
+   omega_b  tau(all)   122.1 steps/tau    41.0 | tau(last 60%)   115.0 | tau(last 50%)   114.8 | split-Rhat all 1.029 last60% 1.061
+   mnu      tau(all)   140.3 steps/tau    35.6 | tau(last 60%)   112.2 | tau(last 50%)   102.9 | split-Rhat all 1.045 last60% 1.057
+   tau      tau(all)   119.2 steps/tau    42.0 | tau(last 60%)   125.6 | tau(last 50%)   107.6 | split-Rhat all 1.034 last60% 1.052
+   n_s      tau(all)   110.8 steps/tau    45.1 | tau(last 60%)    93.0 | tau(last 50%)    87.5 | split-Rhat all 1.024 last60% 1.031
+   a_s      tau(all)   119.6 steps/tau    41.8 | tau(last 60%)   128.9 | tau(last 50%)   110.8 | split-Rhat all 1.034 last60% 1.053
+   w        tau(all)   137.8 steps/tau    36.3 | tau(last 60%)    91.2 | tau(last 50%)    97.3 | split-Rhat all 1.035 last60% 1.049
+
+== fw0wacdm/fw0wacdm_SN+planck_emcee.txt: 135000 rows, walkers 27, steps 5000, rows % walkers = 0
+   identical row at lag 27: 0.661   at lag 1: 0.000
+   h0       tau(all)   166.7 steps/tau    30.0 | tau(last 60%)   112.5 | tau(last 50%)   110.5 | split-Rhat all 1.071 last60% 1.089
+   omega_m  tau(all)   179.7 steps/tau    27.8 | tau(last 60%)   121.9 | tau(last 50%)   119.2 | split-Rhat all 1.071 last60% 1.083
+   omega_b  tau(all)   188.2 steps/tau    26.6 | tau(last 60%)   118.5 | tau(last 50%)   115.5 | split-Rhat all 1.072 last60% 1.097
+   mnu      tau(all)   209.5 steps/tau    23.9 | tau(last 60%)   152.4 | tau(last 50%)   150.0 | split-Rhat all 1.081 last60% 1.095
+   tau      tau(all)   153.5 steps/tau    32.6 | tau(last 60%)   146.2 | tau(last 50%)   131.5 | split-Rhat all 1.036 last60% 1.078
+   n_s      tau(all)   201.8 steps/tau    24.8 | tau(last 60%)   153.5 | tau(last 50%)   137.3 | split-Rhat all 1.063 last60% 1.105
+   a_s      tau(all)   154.0 steps/tau    32.5 | tau(last 60%)   143.8 | tau(last 50%)   131.3 | split-Rhat all 1.038 last60% 1.081
+   w        tau(all)   182.9 steps/tau    27.3 | tau(last 60%)   141.4 | tau(last 50%)   127.1 | split-Rhat all 1.065 last60% 1.110
+   wa       tau(all)   217.9 steps/tau    22.9 | tau(last 60%)   164.3 | tau(last 50%)   150.1 | split-Rhat all 1.082 last60% 1.144

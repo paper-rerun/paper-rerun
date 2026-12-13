@@ -36,6 +36,7 @@ AREAS = {
 
 # The main thing each rerun found, in one category, read from the report
 MAIN_ISSUE = {
+	"2024-des-sn5yr": "A deposited chain behind one row has not converged",
 	"2025-glambie": "Error level not stated in the data documentation",
 	"2023-reardon-ppta-dr3": "Numbers differ, cause unknown",
 	"2023-afzal-nanograv15-newphysics": "Corrupt block in a deposited chain, and four dropped minus signs",

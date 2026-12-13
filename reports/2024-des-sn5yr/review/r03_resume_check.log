@@ -1,0 +1,8 @@
+flcdm/flcdm_SN_emcee.txt               steps  10000 final 0.805822 whole-file 0.805812 | trailing step counts that match exactly: []
+lcdm/lcdm_SN_emcee.txt                 steps  10000 final 0.715553 whole-file 0.715543 | trailing step counts that match exactly: []
+fwcdm/fwcdm_SN_emcee.txt               steps  10000 final 0.678659 whole-file 0.678633 | trailing step counts that match exactly: []
+fw0wacdm/fw0wacdm_SN_emcee.txt         steps  10000 final 0.609987 whole-file 0.609973 | trailing step counts that match exactly: []
+flcdm/flcdm_SN+planck_emcee.txt        steps   7000 final 0.437714 whole-file 0.437703 | trailing step counts that match exactly: []
+lcdm/lcdm_SN+planck_emcee.txt          steps    700 final 0.370000 whole-file 0.399248 | trailing step counts that match exactly: [100]
+fwcdm/fwcdm_SN+planck_emcee.txt        steps   5000 final 0.398274 whole-file 0.398243 | trailing step counts that match exactly: []
+fw0wacdm/fw0wacdm_SN+planck_emcee.txt  steps   5000 final 0.339452 whole-file 0.339416 | trailing step counts that match exactly: []

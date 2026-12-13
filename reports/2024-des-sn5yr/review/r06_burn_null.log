@@ -1,0 +1,4 @@
+printed    claims within 0.5 step by fraction {0: 5, 10: 8, 20: 7, 30: 10, 40: 15, 50: 9, 60: 6} | worst by fraction [13.64, 14.71, 8.13, 3.65, 0.64, 2.67, 4.7]
+           median miss by fraction [0.83, 0.61, 0.56, 0.49, 0.36, 0.5, 0.69]
+polychord  claims within 0.5 step by fraction {0: 0, 10: 0, 20: 0, 30: 0, 40: 0, 50: 0, 60: 0} | worst by fraction [19.74, 16.36, 13.14, 10.99, 11.96, 12.06, 11.66]
+           median miss by fraction [3.83, 3.66, 3.5, 2.87, 3.26, 3.7, 3.52]

@@ -1,5 +1,18 @@
 [
  {
+  "paper": "DES-SN5YR",
+  "report": "2024-des-sn5yr",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2024-des-sn5yr/REPORT.md",
+  "venue": "ApJL",
+  "year": 2024,
+  "field": "cosmology",
+  "area": "Physics",
+  "verdict": "Not reproduced",
+  "main_issue": "A deposited chain behind one row has not converged",
+  "finding": "Recount of Table 2 from the MCMC chains at tag 1.3 of the DES-SN5YR release, not a rerun of the inference. Under the rule we froze it is Not reproduced: 14 of 33 values reproduce, 15 are near misses and 4 are not. Our frozen estimator was not the ChainConsumer one the caption names. Run through ChainConsumer 0.34.0 the same files give 20, 8 and 5, and 30, 3 and 0 once about 40% of each emcee chain is discarded, a cut the paper does not state. The rows with BAO and 3x2pt, from PolyChord, reproduce 14 of 16 with ChainConsumer. The main finding is one chain: the LCDM + Planck emcee run is 600 steps plus a 100-step resume, its header says 600, Omega_M drifts from 0.316 to 0.365 through the file, and the split R-hat is about 1.8. The printed 0.359 and -0.010 come back only after discarding about 40% of it; the matching PolyChord chain gives 0.367. Per walker the four SN + Planck chains hold 7.6 to 44 autocorrelation times against the stated 50, all passing if every walker is counted together. Smaller: Table 3 uses opposite signs for Delta Omega_M and Delta w, and the four SN + BAO + 3x2pt runs used 1828 supernovae against 1829 elsewhere. None of this touches the flat-model results. A blind recount found the same chain problem; an adversarial review corrected our verdict, our estimator and our autocorrelation estimate.",
+  "rerun_date": "2026-12-13"
+ },
+ {
   "paper": "GlaMBIE",
   "report": "2025-glambie",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-glambie/REPORT.md",

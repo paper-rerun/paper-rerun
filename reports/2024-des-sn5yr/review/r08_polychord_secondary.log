@@ -1,0 +1,18 @@
+flcdm_SN_omega_m                 polychord worst   0.62 NM
+lcdm_SN_omega_m                  polychord worst   3.58 NR
+lcdm_SN_omega_k                  polychord worst   0.83 NM
+fwcdm_SN_omega_m                 polychord worst  10.79 NR
+fwcdm_SN_w                       polychord worst   1.03 NM
+fw0wacdm_SN_omega_m              polychord worst   6.64 NR
+fw0wacdm_SN_w                    polychord worst   4.08 NR
+fw0wacdm_SN_wa                   polychord worst   4.80 NR
+flcdm_SN+planck_omega_m          polychord worst   0.89 NM
+lcdm_SN+planck_omega_m           polychord worst   8.01 NR
+lcdm_SN+planck_omega_k           polychord worst   1.73 NM
+fwcdm_SN+planck_omega_m          polychord worst   3.26 NR
+fwcdm_SN+planck_w                polychord worst  12.05 NR
+fw0wacdm_SN+planck_omega_m       polychord worst   2.46 NR
+fw0wacdm_SN+planck_w             polychord worst   2.06 NR
+fw0wacdm_SN+planck_wa            polychord worst   6.45 NR
+lcdm_SN_omega_lambda             polychord worst   1.14 NM
+{'R': 0, 'NM': 6, 'NR': 11}

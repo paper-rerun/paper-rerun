@@ -1,0 +1,4 @@
+phi 0.95 steps 5000: true tau   39.0 | crude (04_burn_scan)   29.4 | emcee recipe   35.6
+phi 0.97 steps 5000: true tau   65.7 | crude (04_burn_scan)   39.6 | emcee recipe   64.0
+phi 0.985 steps 5000: true tau  132.3 | crude (04_burn_scan)   53.4 | emcee recipe   97.4
+phi 0.97 steps 700: true tau   65.7 | crude (04_burn_scan)   35.3 | emcee recipe   34.9

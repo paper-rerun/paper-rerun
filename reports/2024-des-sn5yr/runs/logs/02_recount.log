@@ -1,0 +1,35 @@
+24 files match their git hash
+{"emcee": {"reproduced": 5, "near miss": 8, "not reproduced": 4}, "polychord": {"reproduced": 9, "near miss": 7, "not reproduced": 0}, "all": {"reproduced": 14, "near miss": 15, "not reproduced": 4}}
+reproduced      flcdm_SN_omega_m                         printed 0.3520/0.0170/0.0170 ours 0.3520/0.0172/0.0169 steps 0.16 | burn30 0.3521/0.0172/0.0168 | mc 0.0001/0.0001/0.0002 | poly 0.3514/0.0176/0.0166
+reproduced      lcdm_SN_omega_m                          printed 0.2910/0.0630/0.0650 ours 0.2909/0.0626/0.0648 steps 0.44 | burn30 0.2909/0.0628/0.0652 | mc 0.0008/0.0005/0.0005 | poly 0.2928/0.0621/0.0614
+reproduced      lcdm_SN_omega_k                          printed 0.1600/0.1600/0.1600 ours 0.1605/0.1638/0.1586 steps 0.38 | burn30 0.1616/0.1639/0.1594 | mc 0.0022/0.0012/0.0012 | poly 0.1553/0.1580/0.1517
+near miss       fwcdm_SN_omega_m                         printed 0.2640/0.0740/0.0960 ours 0.2655/0.0732/0.0961 steps 1.47 | burn30 0.2640/0.0741/0.0967 | mc 0.0014/0.0009/0.0012 | poly 0.2748/0.0687/0.0955
+reproduced      fwcdm_SN_w                               printed -0.8000/0.1400/0.1600 ours -0.7980/0.1431/0.1596 steps 0.31 | burn30 -0.7951/0.1424/0.1593 | mc 0.0026/0.0013/0.0010 | poly -0.8103/0.1425/0.1600
+near miss       fw0wacdm_SN_omega_m                      printed 0.4950/0.0330/0.0430 ours 0.4948/0.0326/0.0449 steps 1.91 | burn30 0.4950/0.0325/0.0435 | mc 0.0008/0.0004/0.0021 | poly 0.5016/0.0277/0.0385
+near miss       fw0wacdm_SN_w                            printed -0.3600/0.3600/0.3000 ours -0.3683/0.3622/0.3039 steps 0.83 | burn30 -0.3634/0.3564/0.2993 | mc 0.0064/0.0053/0.0039 | poly -0.3556/0.3192/0.2626
+near miss       fw0wacdm_SN_wa                           printed -8.8000/3.7000/4.5000 ours -8.7714/3.8539/4.5330 steps 1.54 | burn30 -8.8156/3.7609/4.5020 | mc 0.0883/0.1066/0.0450 | poly -9.2481/3.6827/4.0200
+near miss       flcdm_SN+planck_omega_m                  printed 0.3380/0.0160/0.0140 ours 0.3375/0.0163/0.0143 steps 0.52 | burn30 0.3385/0.0161/0.0138 | mc 0.0013/0.0003/0.0002 | poly 0.3388/0.0156/0.0131
+not reproduced  lcdm_SN+planck_omega_m                   printed 0.3590/0.0140/0.0160 ours 0.3473/0.0214/0.0296 steps 13.64 | burn30 0.3567/0.0156/0.0196 | mc 0.0063/0.0011/0.0014 | poly 0.3670/0.0177/0.0172
+not reproduced  lcdm_SN+planck_omega_k                   printed -0.0100/0.0050/0.0050 ours -0.0078/0.0072/0.0058 steps 2.23 | burn30 -0.0092/0.0048/0.0047 | mc 0.0012/0.0004/0.0026 | poly -0.0117/0.0046/0.0055
+near miss       fwcdm_SN+planck_omega_m                  printed 0.3370/0.0130/0.0110 ours 0.3368/0.0136/0.0117 steps 0.71 | burn30 0.3371/0.0134/0.0112 | mc 0.0008/0.0004/0.0005 | poly 0.3403/0.0159/0.0126
+not reproduced  fwcdm_SN+planck_w                        printed -0.9550/0.0320/0.0370 ours -0.9591/0.0333/0.0377 steps 4.13 | burn30 -0.9566/0.0318/0.0369 | mc 0.0021/0.0009/0.0010 | poly -0.9671/0.0329/0.0418
+near miss       fw0wacdm_SN+planck_omega_m               printed 0.3250/0.0160/0.0120 ours 0.3233/0.0164/0.0128 steps 1.67 | burn30 0.3253/0.0159/0.0125 | mc 0.0014/0.0005/0.0008 | poly 0.3253/0.0185/0.0131
+near miss       fw0wacdm_SN+planck_w                     printed -0.7300/0.1100/0.1100 ours -0.7370/0.1087/0.1160 steps 0.70 | burn30 -0.7326/0.1108/0.1079 | mc 0.0082/0.0041/0.0096 | poly -0.7506/0.0986/0.1063
+not reproduced  fw0wacdm_SN+planck_wa                    printed -1.1700/0.5500/0.6200 ours -1.1386/0.5825/0.6108 steps 3.25 | burn30 -1.1797/0.5573/0.6204 | mc 0.0530/0.0361/0.0174 | poly -1.1395/0.5432/0.5555
+reproduced      flcdm_SN+eBOSS+3x2pt_omega_m             printed 0.3300/0.0110/0.0100 ours 0.3304/0.0106/0.0099 steps 0.41 | n 23854
+reproduced      lcdm_SN+eBOSS+3x2pt_omega_m              printed 0.3270/0.0120/0.0110 ours 0.3269/0.0118/0.0106 steps 0.42 | n 24894
+near miss       lcdm_SN+eBOSS+3x2pt_omega_k              printed 0.0300/0.0340/0.0340 ours 0.0302/0.0340/0.0334 steps 0.62 | n 24894
+reproduced      fwcdm_SN+eBOSS+3x2pt_omega_m             printed 0.3230/0.0110/0.0100 ours 0.3228/0.0105/0.0097 steps 0.46 | n 25486
+near miss       fwcdm_SN+eBOSS+3x2pt_w                   printed -0.9220/0.0350/0.0370 ours -0.9219/0.0343/0.0370 steps 0.66 | n 25486
+reproduced      fw0wacdm_SN+eBOSS+3x2pt_omega_m          printed 0.3340/0.0120/0.0120 ours 0.3336/0.0123/0.0123 steps 0.44 | n 26267
+near miss       fw0wacdm_SN+eBOSS+3x2pt_w                printed -0.7780/0.0880/0.0800 ours -0.7782/0.0872/0.0788 steps 1.19 | n 26267
+near miss       fw0wacdm_SN+eBOSS+3x2pt_wa               printed -0.9300/0.4600/0.5300 ours -0.9296/0.4528/0.5290 steps 0.72 | n 26267
+near miss       flcdm_planck+SN+eBOSS+3x2pt_omega_m      printed 0.3150/0.0070/0.0070 ours 0.3145/0.0069/0.0065 steps 0.54 | n 32075
+reproduced      lcdm_planck+SN+eBOSS+3x2pt_omega_m       printed 0.3180/0.0110/0.0100 ours 0.3184/0.0109/0.0096 steps 0.44 | n 26052
+reproduced      lcdm_planck+SN+eBOSS+3x2pt_omega_k       printed 0.0020/0.0040/0.0030 ours 0.0023/0.0037/0.0031 steps 0.29 | n 26052
+reproduced      fwcdm_planck+SN+eBOSS+3x2pt_omega_m      printed 0.3210/0.0070/0.0070 ours 0.3205/0.0066/0.0066 steps 0.49 | n 33702
+reproduced      fwcdm_planck+SN+eBOSS+3x2pt_w            printed -0.9410/0.0260/0.0260 ours -0.9406/0.0256/0.0257 steps 0.38 | n 33702
+reproduced      fw0wacdm_planck+SN+eBOSS+3x2pt_omega_m   printed 0.3250/0.0080/0.0080 ours 0.3247/0.0078/0.0075 steps 0.49 | n 35410
+near miss       fw0wacdm_planck+SN+eBOSS+3x2pt_w         printed -0.7730/0.0750/0.0670 ours -0.7727/0.0739/0.0671 steps 1.09 | n 35410
+near miss       fw0wacdm_planck+SN+eBOSS+3x2pt_wa        printed -0.8300/0.3300/0.4200 ours -0.8313/0.3208/0.4178 steps 0.92 | n 35410
+reproduced      lcdm_SN_omega_lambda                     printed 0.5500/0.1000/0.1000 ours 0.5486/0.0994/0.1026 steps 0.26 | burn30 0.5476/0.0998/0.1024 | mc 0.0014/0.0008/0.0007 | poly 0.5541/0.0886/0.1012

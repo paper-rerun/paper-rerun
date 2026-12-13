@@ -1,0 +1,9678 @@
+{
+ "cells": [
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.3519827102036567,
+    0.017155614718423695,
+    0.01691707570544132
+   ],
+   "mc_se": [
+    0.0001801791073523493,
+    9.85567402565156e-05,
+    6.553906401032263e-05
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.3519819695186402,
+    0.01715808632802529,
+    0.016913986703909145
+   ],
+   "mc_se": [
+    0.0001801791073523493,
+    9.85567402565156e-05,
+    6.553906401032263e-05
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.35213908742299266,
+    0.01710826128398889,
+    0.01710826128398889
+   ],
+   "mc_se": [
+    0.0001801791073523493,
+    9.85567402565156e-05,
+    6.553906401032263e-05
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.3519978460573844,
+    0.017225383224554303,
+    0.016776583517184085
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.35199862317014946,
+    0.017213849509997714,
+    0.016771428980221048
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.3522690805997758,
+    0.016948318193631552,
+    0.016948318193631552
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.35204464063043767,
+    0.0172475091395784,
+    0.01673100455872356
+   ],
+   "mc_se": [
+    0.00016882690779548425,
+    0.00010186041807327933,
+    8.79131130386432e-05
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.35204827696356833,
+    0.01723095620712306,
+    0.016731099229966018
+   ],
+   "mc_se": [
+    0.00016882690779548425,
+    0.00010186041807327933,
+    8.79131130386432e-05
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.3523380368174069,
+    0.016924484454931544,
+    0.016924484454931544
+   ],
+   "mc_se": [
+    0.00016882690779548425,
+    0.00010186041807327933,
+    8.79131130386432e-05
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.3520759986131726,
+    0.01719779883535788,
+    0.016799023959121084
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.35207367676602336,
+    0.017186741810111983,
+    0.01679007692840484
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.35232454334009056,
+    0.016913899951252715,
+    0.016913899951252715
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.3519311567346027,
+    0.017104112790246873,
+    0.016887087733955364
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.35192701065945897,
+    0.017106737429572305,
+    0.016882599216411776
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.3521256906805738,
+    0.016895998243877126,
+    0.016895998243877126
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.3514493451642287,
+    0.017618833306926762,
+    0.01660980520415567
+   ],
+   "mc_se": [
+    0.0006047191245833952,
+    0.0006105769239285365,
+    0.000773327327339015
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.35191130043605645,
+    0.07961306548412994,
+    0.07988210181419791
+   ],
+   "mc_se": [
+    0.0006047191245833952,
+    0.0006105769239285365,
+    0.000773327327339015
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mflcdmSN",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.35195970221946127,
+    0.01711396995650825,
+    0.01711396995650825
+   ],
+   "mc_se": [
+    0.0006047191245833952,
+    0.0006105769239285365,
+    0.000773327327339015
+   ],
+   "printed": "0.352\\pm0.017",
+   "printed_strings": [
+    "0.352",
+    "0.017",
+    "0.017"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.33747546444388743,
+    0.016299329953465946,
+    0.014284493907945173
+   ],
+   "mc_se": [
+    0.0005825818933323402,
+    0.0003757180908680502,
+    0.00015149099650358272
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.33748119374165664,
+    0.01628882389509234,
+    0.01428732498168167
+   ],
+   "mc_se": [
+    0.0005825818933323402,
+    0.0003757180908680502,
+    0.00015149099650358272
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.33837579035963844,
+    0.014951066800980047,
+    0.014951066800980047
+   ],
+   "mc_se": [
+    0.0005825818933323402,
+    0.0003757180908680502,
+    0.00015149099650358272
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.33861366453626296,
+    0.015943354864983994,
+    0.013860046538684223
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.3386076147181252,
+    0.01595301163967655,
+    0.01385347193721892
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.3395625149744322,
+    0.01452650250234901,
+    0.01452650250234901
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.3385521354435371,
+    0.01599314825505077,
+    0.01381652662568783
+   ],
+   "mc_se": [
+    0.0005998410656053868,
+    0.00045687651551798566,
+    0.00022213805246351542
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.3385574885247344,
+    0.015990236630206545,
+    0.013831917158261986
+   ],
+   "mc_se": [
+    0.0005998410656053868,
+    0.00045687651551798566,
+    0.00022213805246351542
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.33953206744294734,
+    0.014532403912748747,
+    0.014532403912748747
+   ],
+   "mc_se": [
+    0.0005998410656053868,
+    0.00045687651551798566,
+    0.00022213805246351542
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.3384998993588876,
+    0.016057120042359374,
+    0.01375260549201418
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.3385104577397853,
+    0.0160479716657137,
+    0.013764273964276541
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.3395185504001585,
+    0.014542853657365304,
+    0.014542853657365304
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.33821925369898387,
+    0.01618756423571799,
+    0.013535765386246346
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.33823259205739037,
+    0.0161677431379339,
+    0.013552554508813597
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.3393919101719116,
+    0.014579233273983286,
+    0.014579233273983286
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.3387786927415395,
+    0.015585634777537827,
+    0.013105731601214365
+   ],
+   "mc_se": [
+    0.00027940446061803587,
+    0.0004607575417942159,
+    0.0003534037210853827
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.33968652853474085,
+    0.03998728069278834,
+    0.03969672832838439
+   ],
+   "mc_se": [
+    0.00027940446061803587,
+    0.0004607575417942159,
+    0.0003534037210853827
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mflcdmSNP",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3398232593886579,
+    0.014267527635244508,
+    0.014267527635244508
+   ],
+   "mc_se": [
+    0.00027940446061803587,
+    0.0004607575417942159,
+    0.0003534037210853827
+   ],
+   "printed": "0.338^{+0.016}_{-0.014}",
+   "printed_strings": [
+    "0.338",
+    "0.016",
+    "0.014"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mflcdmSNBpt",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.33040586653551957,
+    0.01062099373824249,
+    0.009902753494484995
+   ],
+   "mc_se": [
+    0.00020064406198541,
+    0.0001932285600852382,
+    0.00021298100972486843
+   ],
+   "printed": "0.330^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.330",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mflcdmSNBpt",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.33055611007905344,
+    0.022020901072517474,
+    0.02195815155639208
+   ],
+   "mc_se": [
+    0.00020064406198541,
+    0.0001932285600852382,
+    0.00021298100972486843
+   ],
+   "printed": "0.330^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.330",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mflcdmSNBpt",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.33061783974839465,
+    0.010430303739226834,
+    0.010430303739226834
+   ],
+   "mc_se": [
+    0.00020064406198541,
+    0.0001932285600852382,
+    0.00021298100972486843
+   ],
+   "printed": "0.330^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.330",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mflcdmSNPBpt",
+   "map": "M1",
+   "file": "flcdm/flcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.31451178917278033,
+    0.00693777330824441,
+    0.006464626986041333
+   ],
+   "mc_se": [
+    8.872884832903576e-05,
+    0.000123179482006678,
+    0.0001109582366829493
+   ],
+   "printed": "0.315\\pm0.007",
+   "printed_strings": [
+    "0.315",
+    "0.007",
+    "0.007"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mflcdmSNPBpt",
+   "map": "M1",
+   "file": "flcdm/flcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.3147043918409325,
+    0.01879903977091607,
+    0.01876026881188464
+   ],
+   "mc_se": [
+    8.872884832903576e-05,
+    0.000123179482006678,
+    0.0001109582366829493
+   ],
+   "printed": "0.315\\pm0.007",
+   "printed_strings": [
+    "0.315",
+    "0.007",
+    "0.007"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mflcdmSNPBpt",
+   "map": "M1",
+   "file": "flcdm/flcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.31478744389394514,
+    0.006570517126744627,
+    0.006570517126744627
+   ],
+   "mc_se": [
+    8.872884832903576e-05,
+    0.000123179482006678,
+    0.0001109582366829493
+   ],
+   "printed": "0.315\\pm0.007",
+   "printed_strings": [
+    "0.315",
+    "0.007",
+    "0.007"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.29094475347827314,
+    0.06255890410055781,
+    0.06483182313097069
+   ],
+   "mc_se": [
+    0.0006002386999755954,
+    0.00025703140997809055,
+    0.00044398109985054605
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.29093669785330306,
+    0.06255965084606846,
+    0.06485741293511801
+   ],
+   "mc_se": [
+    0.0006002386999755954,
+    0.00025703140997809055,
+    0.00044398109985054605
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.2899772358891208,
+    0.06310586180049568,
+    0.06310586180049568
+   ],
+   "mc_se": [
+    0.0006002386999755954,
+    0.00025703140997809055,
+    0.00044398109985054605
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.2907208619390044,
+    0.06295788953920906,
+    0.06465828268754215
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.2907191874800751,
+    0.06295081502740707,
+    0.06470350213600379
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.2898959755888057,
+    0.06315823075030286,
+    0.06315823075030286
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.2904046317370892,
+    0.06297755627836282,
+    0.06490602358874176
+   ],
+   "mc_se": [
+    0.0008339299482646908,
+    0.00042794404218063245,
+    0.0005357837053796375
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.2904103076871796,
+    0.06294714792308731,
+    0.06492895687544423
+   ],
+   "mc_se": [
+    0.0008339299482646908,
+    0.00042794404218063245,
+    0.0005357837053796375
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.28951748074874273,
+    0.06318184737704162,
+    0.06318184737704162
+   ],
+   "mc_se": [
+    0.0008339299482646908,
+    0.00042794404218063245,
+    0.0005357837053796375
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.2909055897884546,
+    0.06282776626602005,
+    0.06517269555368563
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.2908874406228004,
+    0.06287329449134926,
+    0.06520204644174318
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.28987106110160166,
+    0.0632295167271207,
+    0.0632295167271207
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.29145360052483676,
+    0.06293170066181214,
+    0.06499211281266074
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.2914594066829183,
+    0.06293868465164948,
+    0.06499066732311454
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.2905005520919597,
+    0.06320960011226978,
+    0.06320960011226978
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.16045621257816414,
+    0.16382289031701588,
+    0.15859852023470622
+   ],
+   "mc_se": [
+    0.0018340960385039085,
+    0.0013917958939340957,
+    0.0004347622587472766
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.16043635732732225,
+    0.16389288255910456,
+    0.1585437100056907
+   ],
+   "mc_se": [
+    0.0018340960385039085,
+    0.0013917958939340957,
+    0.0004347622587472766
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.16269295073365678,
+    0.1592477111437957,
+    0.1592477111437957
+   ],
+   "mc_se": [
+    0.0018340960385039085,
+    0.0013917958939340957,
+    0.0004347622587472766
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.16148591251151212,
+    0.16334043370904688,
+    0.15908845984869524
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.1614548814899381,
+    0.1633979905008183,
+    0.15893450800485526
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.16340290468071184,
+    0.1593208652184298,
+    0.1593208652184298
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.16239253599990566,
+    0.163626622965932,
+    0.1590975725195781
+   ],
+   "mc_se": [
+    0.002478482105613005,
+    0.0012740951117352322,
+    0.0008587634196863476
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.16247263067527365,
+    0.1635749845996163,
+    0.15913930971485704
+   ],
+   "mc_se": [
+    0.002478482105613005,
+    0.0012740951117352322,
+    0.0008587634196863476
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.16447908218558877,
+    0.1593775243032722,
+    0.1593775243032722
+   ],
+   "mc_se": [
+    0.002478482105613005,
+    0.0012740951117352322,
+    0.0008587634196863476
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.16159883568286054,
+    0.16387438514122638,
+    0.1593776621315856
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.16161308287026943,
+    0.16385158896359908,
+    0.15925177315626682
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.163648639912668,
+    0.15947805035986187,
+    0.15947805035986187
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.15994073646137585,
+    0.1636362904274934,
+    0.1591633704862816
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.16001485508188257,
+    0.1635591309389447,
+    0.1591547282936661
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.16194822846144377,
+    0.15929390475304722,
+    0.15929390475304722
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.29280776020616606,
+    0.06211937320733241,
+    0.061416995669136804
+   ],
+   "mc_se": [
+    0.0015853834236586554,
+    0.0024653870863601715,
+    0.0020685813294277545
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.2925036913120396,
+    0.08690810793914666,
+    0.08802665958527542
+   ],
+   "mc_se": [
+    0.0015853834236586554,
+    0.0024653870863601715,
+    0.0020685813294277545
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mlcdmSN",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.29161588601755895,
+    0.061945812309904716,
+    0.061945812309904716
+   ],
+   "mc_se": [
+    0.0015853834236586554,
+    0.0024653870863601715,
+    0.0020685813294277545
+   ],
+   "printed": "0.291^{+0.063}_{-0.065}",
+   "printed_strings": [
+    "0.291",
+    "0.063",
+    "0.065"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.15526906837291518,
+    0.15802531467107625,
+    0.1516976861297515
+   ],
+   "mc_se": [
+    0.004970737643424481,
+    0.005780956543289655,
+    0.006216963922942922
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.1572849658759989,
+    0.2926615874127616,
+    0.2890228974316072
+   ],
+   "mc_se": [
+    0.004970737643424481,
+    0.005780956543289655,
+    0.006216963922942922
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "param": "omega_k",
+   "macro": "klcdmSN",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.15895975961675038,
+    0.15614716117188165,
+    0.15614716117188165
+   ],
+   "mc_se": [
+    0.004970737643424481,
+    0.005780956543289655,
+    0.006216963922942922
+   ],
+   "printed": "0.16\\pm0.16",
+   "printed_strings": [
+    "0.16",
+    "0.16",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.34726437258440596,
+    0.02139958761440408,
+    0.029635016841291828
+   ],
+   "mc_se": [
+    0.003105963322200918,
+    0.0033159468902133017,
+    0.0019354349116942906
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.34722806655821453,
+    0.02143964120972508,
+    0.029609334718833313
+   ],
+   "mc_se": [
+    0.003105963322200918,
+    0.0033159468902133017,
+    0.0019354349116942906
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3443487331098983,
+    0.023165362430027425,
+    0.023165362430027425
+   ],
+   "mc_se": [
+    0.003105963322200918,
+    0.0033159468902133017,
+    0.0019354349116942906
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.35063903586601414,
+    0.019152977621802014,
+    0.030714523461969068
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.350647224679374,
+    0.01917707403855995,
+    0.03045412395040925
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.34739380544248316,
+    0.02223155938280601,
+    0.02223155938280601
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.3538641940319268,
+    0.017311431255664034,
+    0.02412793071891267
+   ],
+   "mc_se": [
+    0.0023199838410989503,
+    0.0026517135102290747,
+    0.003108517634257949
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.3538028777200055,
+    0.017268407804587216,
+    0.024076422198528125
+   ],
+   "mc_se": [
+    0.0023199838410989503,
+    0.0026517135102290747,
+    0.003108517634257949
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.35106753339709484,
+    0.020796883601223972,
+    0.020796883601223972
+   ],
+   "mc_se": [
+    0.0023199838410989503,
+    0.0026517135102290747,
+    0.003108517634257949
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.35668461142326247,
+    0.01556622953682929,
+    0.01964884641072817
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.35677298959129006,
+    0.015600519773554311,
+    0.019692223645616458
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.35458614760871937,
+    0.019420615393507396,
+    0.019420615393507396
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.36167467776276796,
+    0.013607469315639442,
+    0.014664135648097154
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.36164513948681964,
+    0.013670445578956636,
+    0.014763043906883488
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.35973594210726095,
+    0.018263639158691617,
+    0.018263639158691617
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.007772143447969854,
+    0.007163640742996297,
+    0.0058436420583798596
+   ],
+   "mc_se": [
+    0.00042122551211718146,
+    0.0003686601544193837,
+    0.000670206964296823
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.007748950896614448,
+    0.007131609428585547,
+    0.0059036241050802645
+   ],
+   "mc_se": [
+    0.00042122551211718146,
+    0.0003686601544193837,
+    0.000670206964296823
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.007954049156661319,
+    0.007392959813569567,
+    0.007392959813569567
+   ],
+   "mc_se": [
+    0.00042122551211718146,
+    0.0003686601544193837,
+    0.000670206964296823
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    -0.007846854839546813,
+    0.0068689656047877835,
+    0.0052162373387661335
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    -0.007826450035818671,
+    0.006888235071958956,
+    0.005255364181181459
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    -0.007360145597426312,
+    0.005610816153254085,
+    0.005610816153254085
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    -0.008502880326358708,
+    0.005341346072667667,
+    0.0049621660611832204
+   ],
+   "mc_se": [
+    0.00047648937706303734,
+    0.0005468303663546546,
+    0.0006328322565928186
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    -0.00853719347316331,
+    0.005400921599183962,
+    0.004941803518389545
+   ],
+   "mc_se": [
+    0.00047648937706303734,
+    0.0005468303663546546,
+    0.0006328322565928186
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    -0.008306381769810349,
+    0.005180086415698848,
+    0.005180086415698848
+   ],
+   "mc_se": [
+    0.00047648937706303734,
+    0.0005468303663546546,
+    0.0006328322565928186
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    -0.0091674865736192,
+    0.004832748120740233,
+    0.004739932631669767
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    -0.009197235362926144,
+    0.0048406620630933915,
+    0.004709156820627241
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    -0.009059938597894172,
+    0.004956765468995444,
+    0.004956765468995444
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    -0.010534751436213095,
+    0.004685132382899894,
+    0.004285917954400649
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    -0.010503891098914307,
+    0.0047407044064026165,
+    0.004330524782813894
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    -0.010128948422859359,
+    0.004977354832334957,
+    0.004977354832334957
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.3670097379853912,
+    0.017693654766456735,
+    0.017240383022377626
+   ],
+   "mc_se": [
+    0.0005108945582457247,
+    0.0007374258826868396,
+    0.0006291654743410778
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.3674954248792268,
+    0.07122748275771074,
+    0.07149542851594959
+   ],
+   "mc_se": [
+    0.0005108945582457247,
+    0.0007374258826868396,
+    0.0006291654743410778
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mlcdmSNP",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.36753041622612564,
+    0.017248141625914152,
+    0.017248141625914152
+   ],
+   "mc_se": [
+    0.0005108945582457247,
+    0.0007374258826868396,
+    0.0006291654743410778
+   ],
+   "printed": "0.359^{+0.014}_{-0.016}",
+   "printed_strings": [
+    "0.359",
+    "0.014",
+    "0.016"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.011728160738912762,
+    0.004634789470635313,
+    0.005524194984293119
+   ],
+   "mc_se": [
+    0.00016927241258472145,
+    0.00018374615403127383,
+    0.00021743463212896822
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.008323259004526773,
+    0.08675882929217983,
+    0.08672021084428824
+   ],
+   "mc_se": [
+    0.00016927241258472145,
+    0.00018374615403127383,
+    0.00021743463212896822
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "param": "omega_k",
+   "macro": "klcdmSNP",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.01201551302903783,
+    0.0051687500735983025,
+    0.0051687500735983025
+   ],
+   "mc_se": [
+    0.00016927241258472145,
+    0.00018374615403127383,
+    0.00021743463212896822
+   ],
+   "printed": "-0.010\\pm0.005",
+   "printed_strings": [
+    "-0.010",
+    "0.005",
+    "0.005"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mlcdmSNBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.3269304691395781,
+    0.011802664294938647,
+    0.010581330547738577
+   ],
+   "mc_se": [
+    0.00017719497966359684,
+    0.0002075360192066373,
+    0.0002120514600058733
+   ],
+   "printed": "0.327^{+0.012}_{-0.011}",
+   "printed_strings": [
+    "0.327",
+    "0.012",
+    "0.011"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mlcdmSNBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.32741344595814853,
+    0.02236264710028585,
+    0.02218973512289546
+   ],
+   "mc_se": [
+    0.00017719497966359684,
+    0.0002075360192066373,
+    0.0002120514600058733
+   ],
+   "printed": "0.327^{+0.012}_{-0.011}",
+   "printed_strings": [
+    "0.327",
+    "0.012",
+    "0.011"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mlcdmSNBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3274974236262118,
+    0.011205769952584883,
+    0.011205769952584883
+   ],
+   "mc_se": [
+    0.00017719497966359684,
+    0.0002075360192066373,
+    0.0002120514600058733
+   ],
+   "printed": "0.327^{+0.012}_{-0.011}",
+   "printed_strings": [
+    "0.327",
+    "0.012",
+    "0.011"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_k",
+   "macro": "klcdmSNBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.030189796412662347,
+    0.033977388085506134,
+    0.0333761451492422
+   ],
+   "mc_se": [
+    0.00053483927555884,
+    0.0006403557243990904,
+    0.0006948908178159183
+   ],
+   "printed": "0.030\\pm0.034",
+   "printed_strings": [
+    "0.030",
+    "0.034",
+    "0.034"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_k",
+   "macro": "klcdmSNBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.030286599319685716,
+    0.0506770543644547,
+    0.050699442992268105
+   ],
+   "mc_se": [
+    0.00053483927555884,
+    0.0006403557243990904,
+    0.0006948908178159183
+   ],
+   "printed": "0.030\\pm0.034",
+   "printed_strings": [
+    "0.030",
+    "0.034",
+    "0.034"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_k",
+   "macro": "klcdmSNBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.03006350250530997,
+    0.034336621030619435,
+    0.034336621030619435
+   ],
+   "mc_se": [
+    0.00053483927555884,
+    0.0006403557243990904,
+    0.0006948908178159183
+   ],
+   "printed": "0.030\\pm0.034",
+   "printed_strings": [
+    "0.030",
+    "0.034",
+    "0.034"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mlcdmSNPBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.31838546718488236,
+    0.01093121070212244,
+    0.009560010962640919
+   ],
+   "mc_se": [
+    0.0003227968962811582,
+    0.0004045983922523661,
+    0.00032968260296101806
+   ],
+   "printed": "0.318^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.318",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mlcdmSNPBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.3191030755250505,
+    0.06971540901729328,
+    0.06976225515024234
+   ],
+   "mc_se": [
+    0.0003227968962811582,
+    0.0004045983922523661,
+    0.00032968260296101806
+   ],
+   "printed": "0.318^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.318",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mlcdmSNPBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3189151970954009,
+    0.009745443600456753,
+    0.009745443600456753
+   ],
+   "mc_se": [
+    0.0003227968962811582,
+    0.0004045983922523661,
+    0.00032968260296101806
+   ],
+   "printed": "0.318^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.318",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_k",
+   "macro": "klcdmSNPBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.0022589319615851657,
+    0.0037055873934593573,
+    0.003131593889179652
+   ],
+   "mc_se": [
+    8.428920789014286e-05,
+    0.00015570805847124082,
+    9.928630627050425e-05
+   ],
+   "printed": "0.002^{+0.004}_{-0.003}",
+   "printed_strings": [
+    "0.002",
+    "0.004",
+    "0.003"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_k",
+   "macro": "klcdmSNPBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.0007474157467539308,
+    0.06905488115229072,
+    0.06905462806449683
+   ],
+   "mc_se": [
+    8.428920789014286e-05,
+    0.00015570805847124082,
+    9.928630627050425e-05
+   ],
+   "printed": "0.002^{+0.004}_{-0.003}",
+   "printed_strings": [
+    "0.002",
+    "0.004",
+    "0.003"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_k",
+   "macro": "klcdmSNPBpt",
+   "map": "M1",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.0024702445918133665,
+    0.003316156630087761,
+    0.003316156630087761
+   ],
+   "mc_se": [
+    8.428920789014286e-05,
+    0.00015570805847124082,
+    9.928630627050425e-05
+   ],
+   "printed": "0.002^{+0.004}_{-0.003}",
+   "printed_strings": [
+    "0.002",
+    "0.004",
+    "0.003"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.2654657858547734,
+    0.0731515760549517,
+    0.09610072236198361
+   ],
+   "mc_se": [
+    0.0009853939307954125,
+    0.0007831966855819361,
+    0.0013893323788644186
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.2654743399316047,
+    0.07313356971402007,
+    0.09609832946139812
+   ],
+   "mc_se": [
+    0.0009853939307954125,
+    0.0007831966855819361,
+    0.0013893323788644186
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.25547418986841214,
+    0.08421294318049834,
+    0.08421294318049834
+   ],
+   "mc_se": [
+    0.0009853939307954125,
+    0.0007831966855819361,
+    0.0013893323788644186
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.264652298716858,
+    0.07377902120926666,
+    0.09576634988983132
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.2646420973698169,
+    0.07376973712955598,
+    0.09579192562424779
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.25488393061693077,
+    0.08427039191960262,
+    0.08427039191960262
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.2641602299163286,
+    0.07389777094556121,
+    0.09633315929222688
+   ],
+   "mc_se": [
+    0.0010638744483997247,
+    0.0009396041054161602,
+    0.0009448074654913205
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.2641689498160745,
+    0.07388676809935679,
+    0.09633710004611631
+   ],
+   "mc_se": [
+    0.0010638744483997247,
+    0.0009396041054161602,
+    0.0009448074654913205
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.25437625335392444,
+    0.08438546043041278,
+    0.08438546043041278
+   ],
+   "mc_se": [
+    0.0010638744483997247,
+    0.0009396041054161602,
+    0.0009448074654913205
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.26401398863767717,
+    0.07408992780949442,
+    0.09669765601467886
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.2640377953759808,
+    0.07405387506313915,
+    0.09673041533503879
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.2541527091457709,
+    0.0845549083030604,
+    0.0845549083030604
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.2641263891579344,
+    0.07380000416648036,
+    0.09696527165655783
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.26413364314331494,
+    0.07379663044330259,
+    0.09701100008495214
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.2540993463385307,
+    0.08454756344838668,
+    0.08454756344838668
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.7979790212004895,
+    0.14305150273931122,
+    0.1595585940367551
+   ],
+   "mc_se": [
+    0.0018006464874493779,
+    0.001444580336753219,
+    0.001735806334042194
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.797985419044397,
+    0.14306758264379327,
+    0.15956121244318655
+   ],
+   "mc_se": [
+    0.0018006464874493779,
+    0.001444580336753219,
+    0.001735806334042194
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.8071372966331563,
+    0.1485224651188357,
+    0.1485224651188357
+   ],
+   "mc_se": [
+    0.0018006464874493779,
+    0.001444580336753219,
+    0.001735806334042194
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    -0.796379244343461,
+    0.14225167400865713,
+    0.15935919608134996
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    -0.7963830915872298,
+    0.142252182318494,
+    0.15940822001457455
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    -0.8057837072856978,
+    0.14805808084597527,
+    0.14805808084597527
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    -0.7954524416630872,
+    0.1422853656567411,
+    0.1592651396020066
+   ],
+   "mc_se": [
+    0.0020455356455543567,
+    0.0016100192743740533,
+    0.0023658484855426398
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    -0.7954956811156944,
+    0.1423368305051952,
+    0.15924488081448362
+   ],
+   "mc_se": [
+    0.0020455356455543567,
+    0.0016100192743740533,
+    0.0023658484855426398
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    -0.8049836826158595,
+    0.14809318723129802,
+    0.14809318723129802
+   ],
+   "mc_se": [
+    0.0020455356455543567,
+    0.0016100192743740533,
+    0.0023658484855426398
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    -0.7950851896377882,
+    0.14235777429891494,
+    0.15932140055571975
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    -0.7950955382005959,
+    0.14238189301629833,
+    0.15933195947251222
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    -0.8045785572586639,
+    0.14802348991461825,
+    0.14802348991461825
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    -0.7956133672879546,
+    0.14316216900639245,
+    0.15812067775670124
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    -0.7956690444473481,
+    0.14326560125122934,
+    0.15810947407375564
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    -0.8046494668401319,
+    0.14820718074076814,
+    0.14820718074076814
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.2747850852250638,
+    0.06870118010462506,
+    0.09552462024133618
+   ],
+   "mc_se": [
+    0.0021363017799856366,
+    0.0023853411605849846,
+    0.003060008389120463
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.27027710694038304,
+    0.10001196623213626,
+    0.11280317437865783
+   ],
+   "mc_se": [
+    0.0021363017799856366,
+    0.0023853411605849846,
+    0.003060008389120463
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwcdmSN",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.26435940491905763,
+    0.08292890941668558,
+    0.08292890941668558
+   ],
+   "mc_se": [
+    0.0021363017799856366,
+    0.0023853411605849846,
+    0.003060008389120463
+   ],
+   "printed": "0.264^{+0.074}_{-0.096}",
+   "printed_strings": [
+    "0.264",
+    "0.074",
+    "0.096"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.8102521150675891,
+    0.14245281901174656,
+    0.15999341106523235
+   ],
+   "mc_se": [
+    0.0038671376814318663,
+    0.003929310877507067,
+    0.00445209177508567
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.8151671438083095,
+    0.19601857490979946,
+    0.2061509204363854
+   ],
+   "mc_se": [
+    0.0038671376814318663,
+    0.003929310877507067,
+    0.00445209177508567
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwcdmSN",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.8205512474308206,
+    0.15043509622206572,
+    0.15043509622206572
+   ],
+   "mc_se": [
+    0.0038671376814318663,
+    0.003929310877507067,
+    0.00445209177508567
+   ],
+   "printed": "-0.80^{+0.14}_{-0.16}",
+   "printed_strings": [
+    "-0.80",
+    "0.14",
+    "0.16"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.33675067776301876,
+    0.013560131321520175,
+    0.011705883366872727
+   ],
+   "mc_se": [
+    0.0006330342584509823,
+    0.0005977911573192584,
+    0.0002517171319116148
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.33675167159600433,
+    0.013556683828163774,
+    0.011695970837720171
+   ],
+   "mc_se": [
+    0.0006330342584509823,
+    0.0005977911573192584,
+    0.0002517171319116148
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3377499891303098,
+    0.01290492553780984,
+    0.01290492553780984
+   ],
+   "mc_se": [
+    0.0006330342584509823,
+    0.0005977911573192584,
+    0.0002517171319116148
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.3372722978908267,
+    0.013423748459090168,
+    0.01127797651784962
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.337280071492701,
+    0.013428980020694814,
+    0.01129059889144457
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.3383880260805506,
+    0.01264210342286674,
+    0.01264210342286674
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.33722661397886877,
+    0.013558871751279788,
+    0.011320890041356724
+   ],
+   "mc_se": [
+    0.0005748938143305417,
+    0.0006250688016188044,
+    0.00025388609873238304
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.33723478884177166,
+    0.013576739588916475,
+    0.011329572888136463
+   ],
+   "mc_se": [
+    0.0005748938143305417,
+    0.0006250688016188044,
+    0.00025388609873238304
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.3383846748880817,
+    0.01273886033970861,
+    0.01273886033970861
+   ],
+   "mc_se": [
+    0.0005748938143305417,
+    0.0006250688016188044,
+    0.00025388609873238304
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.337131746725613,
+    0.013410245197724657,
+    0.011190105564914787
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.3371322036541027,
+    0.013407923417077361,
+    0.011203951796338374
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.33831727966947117,
+    0.01268510039299113,
+    0.01268510039299113
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.33629880645362364,
+    0.01310678991099945,
+    0.010781854307011618
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.336301711762862,
+    0.013096865962784643,
+    0.010786620874889463
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.33746113819123225,
+    0.012221205292403114,
+    0.012221205292403114
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.9591276359934817,
+    0.03331013443952835,
+    0.03765812286159298
+   ],
+   "mc_se": [
+    0.0016893119332710735,
+    0.0009276102589726021,
+    0.0008473596067892215
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.9591490190922735,
+    0.03333345382736663,
+    0.03765315316461704
+   ],
+   "mc_se": [
+    0.0016893119332710735,
+    0.0009276102589726021,
+    0.0008473596067892215
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.9612031248144702,
+    0.03579666792207669,
+    0.03579666792207669
+   ],
+   "mc_se": [
+    0.0016893119332710735,
+    0.0009276102589726021,
+    0.0008473596067892215
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    -0.957728163512203,
+    0.03245169180215768,
+    0.03762534377966087
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    -0.9577120867750161,
+    0.03244368494342742,
+    0.03761086837521199
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    -0.9601236246254282,
+    0.035671569860854555,
+    0.035671569860854555
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    -0.956922765795744,
+    0.03206428749248258,
+    0.03687295716351957
+   ],
+   "mc_se": [
+    0.001471723999280467,
+    0.0009340388226312002,
+    0.0010389109860135914
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    -0.9569136866607625,
+    0.03204142251124531,
+    0.036861526714861315
+   ],
+   "mc_se": [
+    0.001471723999280467,
+    0.0009340388226312002,
+    0.0010389109860135914
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    -0.9591787489864593,
+    0.03510606170310029,
+    0.03510606170310029
+   ],
+   "mc_se": [
+    0.001471723999280467,
+    0.0009340388226312002,
+    0.0010389109860135914
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    -0.9565615278756026,
+    0.031811021480255275,
+    0.036927207459517164
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    -0.9565484280473644,
+    0.03181197659060664,
+    0.03690513046702104
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    -0.9588760628983771,
+    0.03513866932507582,
+    0.03513866932507582
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    -0.954944608507908,
+    0.03167764621446556,
+    0.03582331869956412
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    -0.954997678327856,
+    0.03178612216594079,
+    0.03579656319173663
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    -0.9567397848932518,
+    0.03418173761761502,
+    0.03418173761761502
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.34025988948395436,
+    0.015945942977704353,
+    0.012559102144743095
+   ],
+   "mc_se": [
+    0.0008499513362655834,
+    0.0011938077750558186,
+    0.0009864271016275696
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.34143104229783955,
+    0.06089367428809078,
+    0.06095972685427653
+   ],
+   "mc_se": [
+    0.0008499513362655834,
+    0.0011938077750558186,
+    0.0009864271016275696
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwcdmSNP",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3415290011354564,
+    0.013580265102160732,
+    0.013580265102160732
+   ],
+   "mc_se": [
+    0.0008499513362655834,
+    0.0011938077750558186,
+    0.0009864271016275696
+   ],
+   "printed": "0.337^{+0.013}_{-0.011}",
+   "printed_strings": [
+    "0.337",
+    "0.013",
+    "0.011"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.9670500886444178,
+    0.03290316843649865,
+    0.0417571459255246
+   ],
+   "mc_se": [
+    0.002457472331945151,
+    0.0022489179822732944,
+    0.0030142752874430306
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.9713418407088374,
+    0.15518794691687232,
+    0.15570988423951015
+   ],
+   "mc_se": [
+    0.002457472331945151,
+    0.0022489179822732944,
+    0.0030142752874430306
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwcdmSNP",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.97044780778362,
+    0.036162703561329834,
+    0.036162703561329834
+   ],
+   "mc_se": [
+    0.002457472331945151,
+    0.0022489179822732944,
+    0.0030142752874430306
+   ],
+   "printed": "-0.955^{+0.032}_{-0.037}",
+   "printed_strings": [
+    "-0.955",
+    "0.032",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwcdmSNBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.32276988401239626,
+    0.010541945951305531,
+    0.00971351635654033
+   ],
+   "mc_se": [
+    0.0001570913754672629,
+    0.0002041798232608169,
+    0.00018241690696410394
+   ],
+   "printed": "0.323^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.323",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwcdmSNBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.32294744064642616,
+    0.02139817874907196,
+    0.021231710212453236
+   ],
+   "mc_se": [
+    0.0001570913754672629,
+    0.0002041798232608169,
+    0.00018241690696410394
+   ],
+   "printed": "0.323^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.323",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwcdmSNBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.32308882601224215,
+    0.010060310722964285,
+    0.010060310722964285
+   ],
+   "mc_se": [
+    0.0001570913754672629,
+    0.0002041798232608169,
+    0.00018241690696410394
+   ],
+   "printed": "0.323^{+0.011}_{-0.010}",
+   "printed_strings": [
+    "0.323",
+    "0.011",
+    "0.010"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwcdmSNBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.9219481147510633,
+    0.034344242734620445,
+    0.03700899948175207
+   ],
+   "mc_se": [
+    0.00043001737700179126,
+    0.0006402661519090665,
+    0.0006253427857318757
+   ],
+   "printed": "-0.922^{+0.035}_{-0.037}",
+   "printed_strings": [
+    "-0.922",
+    "0.035",
+    "0.037"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwcdmSNBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.9223797473020464,
+    0.059301413046796925,
+    0.05973411725665534
+   ],
+   "mc_se": [
+    0.00043001737700179126,
+    0.0006402661519090665,
+    0.0006253427857318757
+   ],
+   "printed": "-0.922^{+0.035}_{-0.037}",
+   "printed_strings": [
+    "-0.922",
+    "0.035",
+    "0.037"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwcdmSNBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.9227122015533862,
+    0.036287612955596404,
+    0.036287612955596404
+   ],
+   "mc_se": [
+    0.00043001737700179126,
+    0.0006402661519090665,
+    0.0006253427857318757
+   ],
+   "printed": "-0.922^{+0.035}_{-0.037}",
+   "printed_strings": [
+    "-0.922",
+    "0.035",
+    "0.037"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwcdmSNPBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.3205072293199983,
+    0.006649062237300385,
+    0.0065537946230317945
+   ],
+   "mc_se": [
+    0.0001077514779703151,
+    0.0001141116467662056,
+    0.00011467084400296242
+   ],
+   "printed": "0.321\\pm0.007",
+   "printed_strings": [
+    "0.321",
+    "0.007",
+    "0.007"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwcdmSNPBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.32059915527294747,
+    0.01860268443872698,
+    0.018516943153246423
+   ],
+   "mc_se": [
+    0.0001077514779703151,
+    0.0001141116467662056,
+    0.00011467084400296242
+   ],
+   "printed": "0.321\\pm0.007",
+   "printed_strings": [
+    "0.321",
+    "0.007",
+    "0.007"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwcdmSNPBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3206289355578654,
+    0.0065672027429268115,
+    0.0065672027429268115
+   ],
+   "mc_se": [
+    0.0001077514779703151,
+    0.0001141116467662056,
+    0.00011467084400296242
+   ],
+   "printed": "0.321\\pm0.007",
+   "printed_strings": [
+    "0.321",
+    "0.007",
+    "0.007"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwcdmSNPBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.940633256910337,
+    0.02561880989902443,
+    0.025660970774796343
+   ],
+   "mc_se": [
+    0.0003883962323025318,
+    0.0004899065569527417,
+    0.0004710630731888773
+   ],
+   "printed": "-0.941\\pm0.026",
+   "printed_strings": [
+    "-0.941",
+    "0.026",
+    "0.026"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwcdmSNPBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.9404365818036964,
+    0.0504658692815122,
+    0.05064505207902903
+   ],
+   "mc_se": [
+    0.0003883962323025318,
+    0.0004899065569527417,
+    0.0004710630731888773
+   ],
+   "printed": "-0.941\\pm0.026",
+   "printed_strings": [
+    "-0.941",
+    "0.026",
+    "0.026"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwcdmSNPBpt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.9406392050403425,
+    0.025671929728499066,
+    0.025671929728499066
+   ],
+   "mc_se": [
+    0.0003883962323025318,
+    0.0004899065569527417,
+    0.0004710630731888773
+   ],
+   "printed": "-0.941\\pm0.026",
+   "printed_strings": [
+    "-0.941",
+    "0.026",
+    "0.026"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.4948110105040978,
+    0.03256116132653719,
+    0.04491323747756171
+   ],
+   "mc_se": [
+    0.00036649848968683274,
+    0.0002329077615955014,
+    0.0016204739107800524
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.4948108025527258,
+    0.03257815259312513,
+    0.044932185514444556
+   ],
+   "mc_se": [
+    0.00036649848968683274,
+    0.0002329077615955014,
+    0.0016204739107800524
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.4861785861252947,
+    0.05036981673293964,
+    0.05036981673293964
+   ],
+   "mc_se": [
+    0.00036649848968683274,
+    0.0002329077615955014,
+    0.0016204739107800524
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.4954173139830922,
+    0.03223420978424718,
+    0.04382897913545092
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.4954058948247179,
+    0.03226715066559499,
+    0.043816017322329315
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.4883603998630257,
+    0.04450318409210319,
+    0.04450318409210319
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.4953503470158977,
+    0.032416394952749894,
+    0.043647506216829945
+   ],
+   "mc_se": [
+    0.0004050028038062856,
+    0.0003084590501937227,
+    0.0011560723158007007
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.49534134071018754,
+    0.03243581680820484,
+    0.043638835300098267
+   ],
+   "mc_se": [
+    0.0004050028038062856,
+    0.0003084590501937227,
+    0.0011560723158007007
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.4887430287324641,
+    0.04303904444454215,
+    0.04303904444454215
+   ],
+   "mc_se": [
+    0.0004050028038062856,
+    0.0003084590501937227,
+    0.0011560723158007007
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.4950299968250555,
+    0.0325465440882991,
+    0.043468442670614005
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.4950291822731474,
+    0.03256458811943419,
+    0.043477037090238146
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.48841931092180174,
+    0.04342092564334956,
+    0.04342092564334956
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.49541701790614323,
+    0.032501592452144346,
+    0.0431505371739585
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.4954012804902706,
+    0.032542809243669646,
+    0.04312610582636356
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.4889150169843178,
+    0.04331197755708769,
+    0.04331197755708769
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.36831043024281207,
+    0.3621632243128992,
+    0.3038800714169916
+   ],
+   "mc_se": [
+    0.004162984247558384,
+    0.0058625344435706645,
+    0.002779177590378769
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.368321916185549,
+    0.3622065403811778,
+    0.30389894764382397
+   ],
+   "mc_se": [
+    0.004162984247558384,
+    0.0058625344435706645,
+    0.002779177590378769
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.34291772465502957,
+    0.3258034346724281,
+    0.3258034346724281
+   ],
+   "mc_se": [
+    0.004162984247558384,
+    0.0058625344435706645,
+    0.002779177590378769
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    -0.36448646856930367,
+    0.3585447217257261,
+    0.29978527345560524
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    -0.364440794655657,
+    0.35857068518819607,
+    0.29998344713351094
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    -0.33857498190166946,
+    0.3221791267766738,
+    0.3221791267766738
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    -0.36313114742955166,
+    0.35673736476514295,
+    0.2988421081537621
+   ],
+   "mc_se": [
+    0.003983950965427091,
+    0.006166899197442532,
+    0.0030671025708178877
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    -0.36310069578975024,
+    0.35666241566071355,
+    0.2989339931467766
+   ],
+   "mc_se": [
+    0.003983950965427091,
+    0.006166899197442532,
+    0.0030671025708178877
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    -0.33735720790241586,
+    0.321222689776008,
+    0.321222689776008
+   ],
+   "mc_se": [
+    0.003983950965427091,
+    0.006166899197442532,
+    0.0030671025708178877
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    -0.36338960894289934,
+    0.3563877352193483,
+    0.2993157397418202
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    -0.36341473126758395,
+    0.3564229626741351,
+    0.2995279396806858
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    -0.33783220848631923,
+    0.32135140121306516,
+    0.32135140121306516
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    -0.3585578549814863,
+    0.3599168617004661,
+    0.30088005470418033
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    -0.3587062290990725,
+    0.3599617494797494,
+    0.30056089101624844
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    -0.33278308743827667,
+    0.3222422846861812,
+    0.3222422846861812
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -8.771437464329034,
+    3.853853974791326,
+    4.5329794766310805
+   ],
+   "mc_se": [
+    0.049031629996867124,
+    0.08398297737117501,
+    0.0541931381793053
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -8.770993855547072,
+    3.8530304050772797,
+    4.5358354624677695
+   ],
+   "mc_se": [
+    0.049031629996867124,
+    0.08398297737117501,
+    0.0541931381793053
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -9.035458937476825,
+    4.128814186975371,
+    4.128814186975371
+   ],
+   "mc_se": [
+    0.049031629996867124,
+    0.08398297737117501,
+    0.0541931381793053
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    -8.825728804115588,
+    3.7800269107221762,
+    4.505876091280317
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    -8.82624750147023,
+    3.781294984269148,
+    4.504541912585079
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    -9.121585189385913,
+    4.051477744990066,
+    4.051477744990066
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    -8.829943521975625,
+    3.7645375874913913,
+    4.51431492551859
+   ],
+   "mc_se": [
+    0.040873972725503145,
+    0.064796332490865,
+    0.05506621268952355
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    -8.831235225485802,
+    3.7657892063934604,
+    4.512259676558823
+   ],
+   "mc_se": [
+    0.040873972725503145,
+    0.064796332490865,
+    0.05506621268952355
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    -9.136081268080416,
+    4.036197619456842,
+    4.036197619456842
+   ],
+   "mc_se": [
+    0.040873972725503145,
+    0.064796332490865,
+    0.05506621268952355
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    -8.815577646951164,
+    3.760946294300001,
+    4.5019912722546795
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    -8.816063783362143,
+    3.761775641444559,
+    4.502179588302019
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    -9.116387806898313,
+    4.036645507534682,
+    4.036645507534682
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    -8.86282426117714,
+    3.7587736416948374,
+    4.54672094779678
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    -8.863657888862639,
+    3.7585474235523346,
+    4.5457244544795525
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    -9.178769143043523,
+    4.052044749210274,
+    4.052044749210274
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.5016354329920139,
+    0.02766499033962122,
+    0.03848583225896851
+   ],
+   "mc_se": [
+    0.0016553706915249829,
+    0.002865969701682215,
+    0.004318186170064696
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.49623781405602013,
+    0.1479394263156481,
+    0.15064375487782206
+   ],
+   "mc_se": [
+    0.0016553706915249829,
+    0.002865969701682215,
+    0.004318186170064696
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "omega_m",
+   "macro": "mfwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.4949159432331898,
+    0.04015108015164098,
+    0.04015108015164098
+   ],
+   "mc_se": [
+    0.0016553706915249829,
+    0.002865969701682215,
+    0.004318186170064696
+   ],
+   "printed": "0.495^{+0.033}_{-0.043}",
+   "printed_strings": [
+    "0.495",
+    "0.033",
+    "0.043"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.35557809276881236,
+    0.31922059419980364,
+    0.2626426309152481
+   ],
+   "mc_se": [
+    0.02246062462091644,
+    0.039472024717229263,
+    0.02571547064421756
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.3203492816438323,
+    0.8480331400100289,
+    0.9503728742089665
+   ],
+   "mc_se": [
+    0.02246062462091644,
+    0.039472024717229263,
+    0.02571547064421756
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "w",
+   "macro": "wfwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.31647405073077484,
+    0.29617192408679643,
+    0.29617192408679643
+   ],
+   "mc_se": [
+    0.02246062462091644,
+    0.039472024717229263,
+    0.02571547064421756
+   ],
+   "printed": "-0.36^{+0.36}_{-0.30}",
+   "printed_strings": [
+    "-0.36",
+    "0.36",
+    "0.30"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -9.248066074823905,
+    3.682677299959961,
+    4.019978409570866
+   ],
+   "mc_se": [
+    0.3493291757940396,
+    0.32338482026928395,
+    0.3703572969093619
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -9.320507864517639,
+    5.1820227350138754,
+    5.37496019290726
+   ],
+   "mc_se": [
+    0.3493291757940396,
+    0.32338482026928395,
+    0.3703572969093619
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "param": "wa",
+   "macro": "wafwaSN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -9.427163338364915,
+    3.776616475815461,
+    3.776616475815461
+   ],
+   "mc_se": [
+    0.3493291757940396,
+    0.32338482026928395,
+    0.3703572969093619
+   ],
+   "printed": "-8.8^{+3.7}_{-4.5}",
+   "printed_strings": [
+    "-8.8",
+    "3.7",
+    "4.5"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.3233294530021034,
+    0.01644064079866986,
+    0.012787294580611175
+   ],
+   "mc_se": [
+    0.00089646272992823,
+    0.0005406273358203592,
+    0.0005194129148249674
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.3233257375849012,
+    0.016468099518516854,
+    0.012788423550962491
+   ],
+   "mc_se": [
+    0.00089646272992823,
+    0.0005406273358203592,
+    0.0005194129148249674
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.32483378311196615,
+    0.014512430829218147,
+    0.014512430829218147
+   ],
+   "mc_se": [
+    0.00089646272992823,
+    0.0005406273358203592,
+    0.0005194129148249674
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    0.32468536386951985,
+    0.015992153756093475,
+    0.01279628445263814
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    0.32466925401841984,
+    0.016007046959538973,
+    0.012769495432482958
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    0.3260056159412776,
+    0.014421694928719028,
+    0.014421694928719028
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    0.32516761161842045,
+    0.016011713228389624,
+    0.012860657202176162
+   ],
+   "mc_se": [
+    0.001097156880031113,
+    0.000560252841915687,
+    0.0006102416137971511
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    0.32516590867088985,
+    0.016013412034798835,
+    0.012849784711326917
+   ],
+   "mc_se": [
+    0.001097156880031113,
+    0.000560252841915687,
+    0.0006102416137971511
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    0.3264902503170637,
+    0.01444424278707886,
+    0.01444424278707886
+   ],
+   "mc_se": [
+    0.001097156880031113,
+    0.000560252841915687,
+    0.0006102416137971511
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    0.32530068095320624,
+    0.015910977038179952,
+    0.012546606540775496
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    0.32529032606498504,
+    0.015927827816956897,
+    0.01254421704649511
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    0.3266852719807096,
+    0.014261528419728426,
+    0.014261528419728426
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    0.3246191491360032,
+    0.016016761046838968,
+    0.012225753938572836
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    0.3246108844753606,
+    0.016008240727233503,
+    0.012182723823373598
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    0.3261595363306879,
+    0.014094144136045456,
+    0.014094144136045456
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.7370367049749872,
+    0.1087148446239935,
+    0.11599183066693297
+   ],
+   "mc_se": [
+    0.004792031421633464,
+    0.003580958825554221,
+    0.00569282737293645
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.7370200019340073,
+    0.108662783199585,
+    0.1160827715620355
+   ],
+   "mc_se": [
+    0.004792031421633464,
+    0.003580958825554221,
+    0.00569282737293645
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.7422885210109822,
+    0.11763117643033145,
+    0.11763117643033145
+   ],
+   "mc_se": [
+    0.004792031421633464,
+    0.003580958825554221,
+    0.00569282737293645
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    -0.7319690612003733,
+    0.10689611427408574,
+    0.1081343511669246
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    -0.732012431309277,
+    0.1068987167930977,
+    0.10815836473750606
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    -0.7332256806208676,
+    0.10998181342907677,
+    0.10998181342907677
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    -0.7318831900043643,
+    0.10733514296202784,
+    0.10791502718764912
+   ],
+   "mc_se": [
+    0.006143307256284023,
+    0.0032053767828888937,
+    0.005916716523403923
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    -0.7319059509504539,
+    0.10728505222739193,
+    0.1078930833654449
+   ],
+   "mc_se": [
+    0.006143307256284023,
+    0.0032053767828888937,
+    0.005916716523403923
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    -0.7333176690532042,
+    0.11033767505704545,
+    0.11033767505704545
+   ],
+   "mc_se": [
+    0.006143307256284023,
+    0.0032053767828888937,
+    0.005916716523403923
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    -0.7326183909414056,
+    0.11084575479393377,
+    0.10789639764822445
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    -0.7326649673076551,
+    0.11077222574426948,
+    0.10785366547041864
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    -0.7331430406099564,
+    0.11177281988133594,
+    0.11177281988133594
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    -0.7327692901359811,
+    0.11178664769286084,
+    0.10400700208778202
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    -0.7327332439195176,
+    0.11160584517409822,
+    0.10407137499889196
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    -0.7313332762038685,
+    0.1097634975925816,
+    0.1097634975925816
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -1.138646817259866,
+    0.582508782726423,
+    0.6107974553846078
+   ],
+   "mc_se": [
+    0.02686048040590918,
+    0.03158131194593952,
+    0.03842855914718288
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -1.1391464946597294,
+    0.5831295825546898,
+    0.6101278081113266
+   ],
+   "mc_se": [
+    0.02686048040590918,
+    0.03158131194593952,
+    0.03842855914718288
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -1.1461088986722399,
+    0.6244420020919571,
+    0.6244420020919571
+   ],
+   "mc_se": [
+    0.02686048040590918,
+    0.03158131194593952,
+    0.03842855914718288
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E1",
+   "mine": [
+    -1.1750289388420685,
+    0.5541691309577172,
+    0.6035062258832442
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E2",
+   "mine": [
+    -1.174921359165193,
+    0.5532508363451611,
+    0.6044817383673966
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.1,
+   "estimator": "E3",
+   "mine": [
+    -1.1981925802898425,
+    0.5951869311930504,
+    0.5951869311930504
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E1",
+   "mine": [
+    -1.1834449200618624,
+    0.5518505639907955,
+    0.6132578645878646
+   ],
+   "mc_se": [
+    0.0346562022789926,
+    0.034541357820514144,
+    0.0359803766646932
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E2",
+   "mine": [
+    -1.1832214533695795,
+    0.5517468071973419,
+    0.6129872758686297
+   ],
+   "mc_se": [
+    0.0346562022789926,
+    0.034541357820514144,
+    0.0359803766646932
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.2,
+   "estimator": "E3",
+   "mine": [
+    -1.2070300516604733,
+    0.5972859765801819,
+    0.5972859765801819
+   ],
+   "mc_se": [
+    0.0346562022789926,
+    0.034541357820514144,
+    0.0359803766646932
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E1",
+   "mine": [
+    -1.179725997033811,
+    0.5573191725744618,
+    0.6203776746598835
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E2",
+   "mine": [
+    -1.1794617208149347,
+    0.556403077069601,
+    0.6218054496449237
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.3,
+   "estimator": "E3",
+   "mine": [
+    -1.2050434234148515,
+    0.6055988201065523,
+    0.6055988201065523
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E1",
+   "mine": [
+    -1.1740462421440143,
+    0.5423836390801748,
+    0.630454091277117
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E2",
+   "mine": [
+    -1.1741963431826952,
+    0.5418315884803274,
+    0.6316133271841522
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "sampler": "emcee",
+   "burn": 0.5,
+   "estimator": "E3",
+   "mine": [
+    -1.2098717186889982,
+    0.5940095755421954,
+    0.5940095755421954
+   ],
+   "mc_se": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.32532596351763177,
+    0.018424056962782986,
+    0.01307861641138025
+   ],
+   "mc_se": [
+    0.0017155952198594129,
+    0.001722413338742917,
+    0.0019124641632630823
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.32685904943366506,
+    0.11346508389312943,
+    0.10773003329939027
+   ],
+   "mc_se": [
+    0.0017155952198594129,
+    0.001722413338742917,
+    0.0019124641632630823
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "omega_m",
+   "macro": "mfwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3276159088893859,
+    0.015410569696298154,
+    0.015410569696298154
+   ],
+   "mc_se": [
+    0.0017155952198594129,
+    0.001722413338742917,
+    0.0019124641632630823
+   ],
+   "printed": "0.325^{+0.016}_{-0.012}",
+   "printed_strings": [
+    "0.325",
+    "0.016",
+    "0.012"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.7505624766947355,
+    0.09857865078413319,
+    0.10631633652287298
+   ],
+   "mc_se": [
+    0.008660778040512442,
+    0.009470513679540247,
+    0.012965971992495969
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.7516161440364871,
+    0.464510350873436,
+    0.46307695061335863
+   ],
+   "mc_se": [
+    0.008660778040512442,
+    0.009470513679540247,
+    0.012965971992495969
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "w",
+   "macro": "wfwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.7516541591616955,
+    0.103340010950555,
+    0.103340010950555
+   ],
+   "mc_se": [
+    0.008660778040512442,
+    0.009470513679540247,
+    0.012965971992495969
+   ],
+   "printed": "-0.73\\pm0.11",
+   "printed_strings": [
+    "-0.73",
+    "0.11",
+    "0.11"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -1.1394741605362446,
+    0.5432110644670528,
+    0.5554962536408947
+   ],
+   "mc_se": [
+    0.03721355207338597,
+    0.05061846032181443,
+    0.06138650624470293
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -1.2280834838674677,
+    2.0409159638100713,
+    2.545642572513029
+   ],
+   "mc_se": [
+    0.03721355207338597,
+    0.05061846032181443,
+    0.06138650624470293
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "param": "wa",
+   "macro": "wafwaSNP",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -1.1531369082708811,
+    0.5413548707972089,
+    0.5413548707972089
+   ],
+   "mc_se": [
+    0.03721355207338597,
+    0.05061846032181443,
+    0.06138650624470293
+   ],
+   "printed": "-1.17^{+0.55}_{-0.62}",
+   "printed_strings": [
+    "-1.17",
+    "0.55",
+    "0.62"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.333564112525399,
+    0.012328460547584963,
+    0.012255590831453222
+   ],
+   "mc_se": [
+    0.0001902616893589526,
+    0.00021619644482589952,
+    0.00020198186292842262
+   ],
+   "printed": "0.334\\pm0.012",
+   "printed_strings": [
+    "0.334",
+    "0.012",
+    "0.012"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.33369392448096025,
+    0.02219033172075824,
+    0.02195778991566555
+   ],
+   "mc_se": [
+    0.0001902616893589526,
+    0.00021619644482589952,
+    0.00020198186292842262
+   ],
+   "printed": "0.334\\pm0.012",
+   "printed_strings": [
+    "0.334",
+    "0.012",
+    "0.012"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.333793748865453,
+    0.012211679426438282,
+    0.012211679426438282
+   ],
+   "mc_se": [
+    0.0001902616893589526,
+    0.00021619644482589952,
+    0.00020198186292842262
+   ],
+   "printed": "0.334\\pm0.012",
+   "printed_strings": [
+    "0.334",
+    "0.012",
+    "0.012"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.7782481691450024,
+    0.08720396768504557,
+    0.07881189438773695
+   ],
+   "mc_se": [
+    0.001144213950892881,
+    0.0015243490744549998,
+    0.001394018053344397
+   ],
+   "printed": "-0.778^{+0.088}_{-0.080}",
+   "printed_strings": [
+    "-0.778",
+    "0.088",
+    "0.080"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.7765013458886345,
+    0.09762552116516732,
+    0.09246974320367451
+   ],
+   "mc_se": [
+    0.001144213950892881,
+    0.0015243490744549998,
+    0.001394018053344397
+   ],
+   "printed": "-0.778^{+0.088}_{-0.080}",
+   "printed_strings": [
+    "-0.778",
+    "0.088",
+    "0.080"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.774131970727754,
+    0.08287474265299712,
+    0.08287474265299712
+   ],
+   "mc_se": [
+    0.001144213950892881,
+    0.0015243490744549998,
+    0.001394018053344397
+   ],
+   "printed": "-0.778^{+0.088}_{-0.080}",
+   "printed_strings": [
+    "-0.778",
+    "0.088",
+    "0.080"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "wa",
+   "macro": "wafwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.9295730442009247,
+    0.4527726234376156,
+    0.5290407259822334
+   ],
+   "mc_se": [
+    0.006742750886755035,
+    0.00778394807179198,
+    0.010965652911291354
+   ],
+   "printed": "-0.93^{+0.46}_{-0.53}",
+   "printed_strings": [
+    "-0.93",
+    "0.46",
+    "0.53"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "wa",
+   "macro": "wafwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.9457223282096275,
+    0.6917840151993959,
+    0.7230513112831095
+   ],
+   "mc_se": [
+    0.006742750886755035,
+    0.00778394807179198,
+    0.010965652911291354
+   ],
+   "printed": "-0.93^{+0.46}_{-0.53}",
+   "printed_strings": [
+    "-0.93",
+    "0.46",
+    "0.53"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "param": "wa",
+   "macro": "wafwaSNBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.9607002983977089,
+    0.4945274573176346,
+    0.4945274573176346
+   ],
+   "mc_se": [
+    0.006742750886755035,
+    0.00778394807179198,
+    0.010965652911291354
+   ],
+   "printed": "-0.93^{+0.46}_{-0.53}",
+   "printed_strings": [
+    "-0.93",
+    "0.46",
+    "0.53"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    0.32472459057366493,
+    0.007828422334131169,
+    0.007507204885631835
+   ],
+   "mc_se": [
+    0.00011978146762706986,
+    0.00016086218421072418,
+    0.00013234035363455425
+   ],
+   "printed": "0.325\\pm0.008",
+   "printed_strings": [
+    "0.325",
+    "0.008",
+    "0.008"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    0.3248668125343761,
+    0.018493579440965635,
+    0.0184336210158087
+   ],
+   "mc_se": [
+    0.00011978146762706986,
+    0.00016086218421072418,
+    0.00013234035363455425
+   ],
+   "printed": "0.325\\pm0.008",
+   "printed_strings": [
+    "0.325",
+    "0.008",
+    "0.008"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "omega_m",
+   "macro": "mfwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    0.3249099460954778,
+    0.0076377086928969724,
+    0.0076377086928969724
+   ],
+   "mc_se": [
+    0.00011978146762706986,
+    0.00016086218421072418,
+    0.00013234035363455425
+   ],
+   "printed": "0.325\\pm0.008",
+   "printed_strings": [
+    "0.325",
+    "0.008",
+    "0.008"
+   ],
+   "verdict": "EXACT"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.7726614762342912,
+    0.07391256556782044,
+    0.06713225067858064
+   ],
+   "mc_se": [
+    0.0010027400579625022,
+    0.0010427683671629042,
+    0.001174537058701184
+   ],
+   "printed": "-0.773^{+0.075}_{-0.067}",
+   "printed_strings": [
+    "-0.773",
+    "0.075",
+    "0.067"
+   ],
+   "verdict": "NEAR"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.7693827473358021,
+    0.31596020442069683,
+    0.3169392188572262
+   ],
+   "mc_se": [
+    0.0010027400579625022,
+    0.0010427683671629042,
+    0.001174537058701184
+   ],
+   "printed": "-0.773^{+0.075}_{-0.067}",
+   "printed_strings": [
+    "-0.773",
+    "0.075",
+    "0.067"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "w",
+   "macro": "wfwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.7693331749031758,
+    0.0709149014270586,
+    0.0709149014270586
+   ],
+   "mc_se": [
+    0.0010027400579625022,
+    0.0010427683671629042,
+    0.001174537058701184
+   ],
+   "printed": "-0.773^{+0.075}_{-0.067}",
+   "printed_strings": [
+    "-0.773",
+    "0.075",
+    "0.067"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "wa",
+   "macro": "wafwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E1",
+   "mine": [
+    -0.8312972021029369,
+    0.3207805198818583,
+    0.41778802935901915
+   ],
+   "mc_se": [
+    0.005067292096591659,
+    0.005933456522816369,
+    0.008816945602357691
+   ],
+   "printed": "-0.83^{+0.33}_{-0.42}",
+   "printed_strings": [
+    "-0.83",
+    "0.33",
+    "0.42"
+   ],
+   "verdict": "MATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "wa",
+   "macro": "wafwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E2",
+   "mine": [
+    -0.8634410071838977,
+    0.7300708269637137,
+    0.7482615738644761
+   ],
+   "mc_se": [
+    0.005067292096591659,
+    0.005933456522816369,
+    0.008816945602357691
+   ],
+   "printed": "-0.83^{+0.33}_{-0.42}",
+   "printed_strings": [
+    "-0.83",
+    "0.33",
+    "0.42"
+   ],
+   "verdict": "MISMATCH"
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "param": "wa",
+   "macro": "wafwaSNPBpt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "sampler": "polychord",
+   "burn": 0.0,
+   "estimator": "E3",
+   "mine": [
+    -0.8717655315379259,
+    0.37410501118272116,
+    0.37410501118272116
+   ],
+   "mc_se": [
+    0.005067292096591659,
+    0.005933456522816369,
+    0.008816945602357691
+   ],
+   "printed": "-0.83^{+0.33}_{-0.42}",
+   "printed_strings": [
+    "-0.83",
+    "0.33",
+    "0.42"
+   ],
+   "verdict": "MISMATCH"
+  }
+ ],
+ "chi2": [
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN_emcee.txt",
+   "chi2_min": 1649.241718770876,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1649,
+   "delta": 0.24171877087610483
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN.txt",
+   "chi2_min": 1649.2417187708174,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1649,
+   "delta": 0.24171877081744242
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+planck_emcee.txt",
+   "chi2_min": 2236.7360126963677,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2237,
+   "delta": -0.2639873036323479
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck",
+   "map": "M2",
+   "file": "flcdm/flcdm_SN+planck.txt",
+   "chi2_min": 2236.643821113361,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2237,
+   "delta": -0.3561788866390998
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+BAO+3x2pt",
+   "map": "M1",
+   "file": "flcdm/flcdm_SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2193.678644916481,
+   "norm": 6074.755521681298,
+   "info": "flcdm_SN+eBOSS+3x2pt_info.txt",
+   "printed": 2194,
+   "delta": -0.32135508351893805
+  },
+  {
+   "model": "flcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "map": "M1",
+   "file": "flcdm/flcdm_planck+SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2790.6839821096637,
+   "norm": 6074.755521681302,
+   "info": "flcdm_planck+SN+eBOSS+3x2pt_info.txt",
+   "printed": 2791,
+   "delta": -0.31601789033629757
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN_emcee.txt",
+   "chi2_min": 1648.2527600056171,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1648,
+   "delta": 0.25276000561711953
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN.txt",
+   "chi2_min": 1648.2527590894408,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1648,
+   "delta": 0.25275908944081493
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+planck_emcee.txt",
+   "chi2_min": 2230.490702562958,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2231,
+   "delta": -0.5092974370418233
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck",
+   "map": "M2",
+   "file": "lcdm/lcdm_SN+planck.txt",
+   "chi2_min": 2230.804669888938,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2231,
+   "delta": -0.19533011106204867
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+BAO+3x2pt",
+   "map": "M1",
+   "file": "lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2194.1814015657474,
+   "norm": 6074.755521681298,
+   "info": "lcdm_SN+eBOSS+3x2pt_info.txt",
+   "printed": 2194,
+   "delta": 0.18140156574736466
+  },
+  {
+   "model": "lcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "map": "M1",
+   "file": "lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2824.992834319746,
+   "norm": 6074.755521681298,
+   "info": "lcdm_planck+SN+eBOSS+3x2pt_info.txt",
+   "printed": 2825,
+   "delta": -0.007165680253820028
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN_emcee.txt",
+   "chi2_min": 1647.6722196985204,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1648,
+   "delta": -0.32778030147960635
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN.txt",
+   "chi2_min": 1634.0863326781034,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1648,
+   "delta": -13.913667321896583
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+planck_emcee.txt",
+   "chi2_min": 2233.507569738572,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2234,
+   "delta": -0.49243026142812596
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck",
+   "map": "M2",
+   "file": "fwcdm/fwcdm_SN+planck.txt",
+   "chi2_min": 2221.566987651655,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2234,
+   "delta": -12.433012348345073
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+BAO+3x2pt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2187.508734468858,
+   "norm": 6074.755521681298,
+   "info": "fwcdm_SN+eBOSS+3x2pt_info.txt",
+   "printed": 2188,
+   "delta": -0.4912655311418348
+  },
+  {
+   "model": "fwcdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "map": "M1",
+   "file": "fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2785.4167447517193,
+   "norm": 6074.755521681298,
+   "info": "fwcdm_planck+SN+eBOSS+3x2pt_info.txt",
+   "printed": 2785,
+   "delta": 0.4167447517193068
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "chi2_min": 1641.085997852239,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1641,
+   "delta": 0.08599785223896106
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN.txt",
+   "chi2_min": 1628.1423827455876,
+   "norm": 0.0,
+   "info": null,
+   "printed": 1641,
+   "delta": -12.85761725441239
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "chi2_min": 2230.6412557275917,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2231,
+   "delta": -0.3587442724083303
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck",
+   "map": "M2",
+   "file": "fw0wacdm/fw0wacdm_SN+planck.txt",
+   "chi2_min": 2218.4832252914844,
+   "norm": 0.0,
+   "info": null,
+   "printed": 2231,
+   "delta": -12.51677470851564
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+BAO+3x2pt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2191.229165514078,
+   "norm": 6074.755521681298,
+   "info": "fw0wacdm_SN+eBOSS+3x2pt_info.txt",
+   "printed": 2191,
+   "delta": 0.2291655140779767
+  },
+  {
+   "model": "fw0wacdm",
+   "combo": "SN+Planck+BAO+3x2pt",
+   "map": "M1",
+   "file": "fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "chi2_min": 2781.8078127192257,
+   "norm": 6074.755521681302,
+   "info": "fw0wacdm_planck+SN+eBOSS+3x2pt_info.txt",
+   "printed": 2782,
+   "delta": -0.1921872807743057
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "commit": "e3493cb3b9505fc1f3f392d887364b50dae21439",
+ "files": [
+  {
+   "path": "5_COSMOLOGY/chains/flcdm/flcdm_SN+eBOSS+3x2pt.txt",
+   "bytes": 15608858,
+   "git_blob_sha1": "d52213bb86e2e836b94c408ac89f83813cbcd72c"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/flcdm/flcdm_SN+planck_emcee.txt",
+   "bytes": 33590021,
+   "git_blob_sha1": "ea3fc2b3b4383f307401337d83046d5172f50892"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/flcdm/flcdm_SN_emcee.txt",
+   "bytes": 18324924,
+   "git_blob_sha1": "41c622340360790efa462f9f90e0b182db7fa511"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/flcdm/flcdm_planck+SN+eBOSS+3x2pt.txt",
+   "bytes": 21482098,
+   "git_blob_sha1": "6de1b717d716915b099e4f4ec054b6d4a841e610"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fw0wacdm/fw0wacdm_SN+eBOSS+3x2pt.txt",
+   "bytes": 18352140,
+   "git_blob_sha1": "cca58baab2b3ce0a800472466d55b551acf6521e"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fw0wacdm/fw0wacdm_SN+planck_emcee.txt",
+   "bytes": 29364159,
+   "git_blob_sha1": "47015071f811ebae1662fec75c5930818f6eb1d2"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fw0wacdm/fw0wacdm_SN_emcee.txt",
+   "bytes": 30912716,
+   "git_blob_sha1": "4c245facbb1a01ec5516574af80071dc308ee127"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fw0wacdm/fw0wacdm_planck+SN+eBOSS+3x2pt.txt",
+   "bytes": 25071398,
+   "git_blob_sha1": "14df99cccfad3ab7f7d4e5e1c1119163857dbe45"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fwcdm/fwcdm_SN+eBOSS+3x2pt.txt",
+   "bytes": 17251314,
+   "git_blob_sha1": "fd9d853ca80d5c6b736a3a2bedb3de0261f09897"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fwcdm/fwcdm_SN+planck_emcee.txt",
+   "bytes": 26689313,
+   "git_blob_sha1": "c55f296761f3416ed0bdf1b941eaa002b85c9e6d"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fwcdm/fwcdm_SN_emcee.txt",
+   "bytes": 25052934,
+   "git_blob_sha1": "757e963dd0478d4dfc1a8693c1c995d184860121"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fwcdm/fwcdm_planck+SN+eBOSS+3x2pt.txt",
+   "bytes": 23307308,
+   "git_blob_sha1": "bc01345d315b10bfe184a31fb518afe152e6f3b8"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/lcdm/lcdm_SN+eBOSS+3x2pt.txt",
+   "bytes": 16763376,
+   "git_blob_sha1": "3a0507bd1576cf37ce0ba1da4b528a6cb1760197"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/lcdm/lcdm_SN+planck_emcee.txt",
+   "bytes": 3780920,
+   "git_blob_sha1": "03426fc03ce1f8c94b9dab98ac246c9ebf80d78b"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/lcdm/lcdm_SN_emcee.txt",
+   "bytes": 25052559,
+   "git_blob_sha1": "96de8ff2969886620b8ed148ae23e5e56ed54789"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/lcdm/lcdm_planck+SN+eBOSS+3x2pt.txt",
+   "bytes": 17922866,
+   "git_blob_sha1": "276ce1d8c8cc69508bac0ea94d59f9a5fa8626c7"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/flcdm/flcdm_SN+planck.txt",
+   "bytes": 3103247,
+   "git_blob_sha1": "3bed2506426900fbf7a306f4e619fec1c4cc6077"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/flcdm/flcdm_SN.txt",
+   "bytes": 531393,
+   "git_blob_sha1": "67a2f2fa2e5e447e45584a70139ca87c054c616e"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fw0wacdm/fw0wacdm_SN+planck.txt",
+   "bytes": 313543,
+   "git_blob_sha1": "f29b298d5a6a66f8ebb374b2c25fc7c6f555f6cf"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fw0wacdm/fw0wacdm_SN.txt",
+   "bytes": 160971,
+   "git_blob_sha1": "56bbff960f6d24df6684d4f6cd83e987db957b42"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fwcdm/fwcdm_SN+planck.txt",
+   "bytes": 515031,
+   "git_blob_sha1": "49a723f8a36c8509cad8fca9e0d683a5057983a1"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/fwcdm/fwcdm_SN.txt",
+   "bytes": 1140360,
+   "git_blob_sha1": "66295ca07cfb2d489676d4c19f6f6380a99c899e"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/lcdm/lcdm_SN+planck.txt",
+   "bytes": 1821754,
+   "git_blob_sha1": "47b825cc2210ccb1c5de4b99fe022da40ad2f6c5"
+  },
+  {
+   "path": "5_COSMOLOGY/chains/lcdm/lcdm_SN.txt",
+   "bytes": 1135406,
+   "git_blob_sha1": "fe6ff16b09288e30b85cebcfa17e457eda098fd9"
+  }
+ ]
+}
