@@ -46,7 +46,7 @@
   "paper": "PoseBusters",
   "repository": "maabuu/posebusters",
   "ask": "Whether the planarity tests were run on the energy-minimised poses, since both columns are empty for every minimised run in the deposited CSV and Fig. 5's solid bars cannot be checked against it; which denominator the figures use for ligands that failed to load; whether the CSV came from the same run as the figures, since several printed labels are not reachable from 308 cases; and whether the list of the 308 benchmark cases could go into the Zenodo record instead of an issue attachment. Smaller: the supplementary caption whose arithmetic needs the 428-case set, and the Astex set called 81 cases in two places and 85 in three.",
-  "status": "ready"
+  "status": "posted"
  },
  {
   "kind": "Issue",
