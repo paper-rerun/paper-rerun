@@ -1,0 +1,670 @@
+{
+ "no_drop": {
+  "sum_fraction": 16.255,
+  "count_differences": [
+   [
+    "fig1_left",
+    "diffdock",
+    "none",
+    "all",
+    "rmsd",
+    117,
+    116,
+    307
+   ],
+   [
+    "fig1_left",
+    "diffdock",
+    "none",
+    "all",
+    "rmsd_pb",
+    39,
+    38,
+    307
+   ],
+   [
+    "fig4",
+    "diffdock",
+    "none",
+    "id_mid",
+    "rmsd_pb",
+    9,
+    8,
+    75
+   ],
+   [
+    "fig5",
+    "gold",
+    "energy",
+    "all",
+    "rmsd_pb",
+    146,
+    145,
+    299
+   ],
+   [
+    "fig5",
+    "vina",
+    "energy",
+    "all",
+    "rmsd_pb",
+    149,
+    148,
+    301
+   ],
+   [
+    "fig5",
+    "diffdock",
+    "none",
+    "all",
+    "rmsd",
+    117,
+    116,
+    307
+   ],
+   [
+    "fig5",
+    "diffdock",
+    "none",
+    "all",
+    "rmsd_pb",
+    39,
+    38,
+    307
+   ],
+   [
+    "fig5",
+    "diffdock",
+    "energy",
+    "all",
+    "rmsd",
+    122,
+    121,
+    300
+   ],
+   [
+    "fig5",
+    "diffdock",
+    "energy",
+    "all",
+    "rmsd_pb",
+    107,
+    106,
+    300
+   ],
+   [
+    "fig5",
+    "equibind",
+    "energy",
+    "all",
+    "rmsd",
+    17,
+    16,
+    299
+   ],
+   [
+    "fig5",
+    "equibind",
+    "energy",
+    "all",
+    "rmsd_pb",
+    15,
+    14,
+    299
+   ],
+   [
+    "figS4",
+    "diffdock",
+    "none",
+    "no_cofactor",
+    "rmsd",
+    74,
+    73,
+    160
+   ],
+   [
+    "figS4",
+    "diffdock",
+    "none",
+    "has_cofactor",
+    "rmsd_pb",
+    12,
+    11,
+    147
+   ]
+  ]
+ },
+ "best_single_drops": [
+  {
+   "case": "7QFM_AY3",
+   "n_count_differences": 4,
+   "sum_fraction": 0.446,
+   "count_differences": [
+    [
+     "fig1_left",
+     "diffdock",
+     "none",
+     "all",
+     "rmsd_pb",
+     39,
+     38,
+     306
+    ],
+    [
+     "fig4",
+     "diffdock",
+     "none",
+     "id_mid",
+     "rmsd_pb",
+     9,
+     8,
+     75
+    ],
+    [
+     "fig5",
+     "diffdock",
+     "none",
+     "all",
+     "rmsd_pb",
+     39,
+     38,
+     306
+    ],
+    [
+     "figS4",
+     "diffdock",
+     "none",
+     "has_cofactor",
+     "rmsd_pb",
+     12,
+     11,
+     147
+    ]
+   ]
+  },
+  {
+   "case": "8EXL_799",
+   "n_count_differences": 6,
+   "sum_fraction": 0.446,
+   "count_differences": [
+    [
+     "fig1_left",
+     "diffdock",
+     "none",
+     "all",
+     "rmsd_pb",
+     39,
+     38,
+     306
+    ],
+    [
+     "fig4",
+     "diffdock",
+     "none",
+     "id_mid",
+     "rmsd_pb",
+     9,
+     8,
+     75
+    ],
+    [
+     "fig5",
+     "diffdock",
+     "none",
+     "all",
+     "rmsd_pb",
+     39,
+     38,
+     306
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd",
+     17,
+     16,
+     298
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd_pb",
+     15,
+     14,
+     298
+    ],
+    [
+     "figS4",
+     "diffdock",
+     "none",
+     "has_cofactor",
+     "rmsd_pb",
+     12,
+     11,
+     147
+    ]
+   ]
+  },
+  {
+   "case": "7NR8_UOE",
+   "n_count_differences": 6,
+   "sum_fraction": 6.117,
+   "count_differences": [
+    [
+     "fig4",
+     "diffdock",
+     "none",
+     "id_mid",
+     "rmsd_pb",
+     9,
+     8,
+     75
+    ],
+    [
+     "fig4",
+     "diffdock",
+     "none",
+     "id_high",
+     "rmsd_pb",
+     28,
+     29,
+     122
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd",
+     17,
+     16,
+     298
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd_pb",
+     15,
+     14,
+     298
+    ],
+    [
+     "figS4",
+     "diffdock",
+     "none",
+     "no_cofactor",
+     "rmsd",
+     74,
+     73,
+     160
+    ],
+    [
+     "figS4",
+     "diffdock",
+     "none",
+     "has_cofactor",
+     "rmsd",
+     42,
+     43,
+     146
+    ]
+   ]
+  },
+  {
+   "case": "6YSP_PAL",
+   "n_count_differences": 7,
+   "sum_fraction": 6.526,
+   "count_differences": [
+    [
+     "fig1_left",
+     "diffdock",
+     "none",
+     "all",
+     "rmsd_pb",
+     39,
+     38,
+     306
+    ],
+    [
+     "fig4",
+     "diffdock",
+     "none",
+     "id_mid",
+     "rmsd",
+     33,
+     34,
+     74
+    ],
+    [
+     "fig4",
+     "diffdock",
+     "none",
+     "id_mid",
+     "rmsd_pb",
+     9,
+     8,
+     74
+    ],
+    [
+     "fig5",
+     "diffdock",
+     "none",
+     "all",
+     "rmsd_pb",
+     39,
+     38,
+     306
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd",
+     17,
+     16,
+     298
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd_pb",
+     15,
+     14,
+     298
+    ],
+    [
+     "figS4",
+     "diffdock",
+     "none",
+     "has_cofactor",
+     "rmsd_pb",
+     12,
+     11,
+     147
+    ]
+   ]
+  },
+  {
+   "case": "7X5N_5M5",
+   "n_count_differences": 7,
+   "sum_fraction": 12.197,
+   "count_differences": [
+    [
+     "fig4",
+     "diffdock",
+     "none",
+     "id_mid",
+     "rmsd",
+     33,
+     34,
+     74
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd",
+     17,
+     16,
+     298
+    ],
+    [
+     "fig5",
+     "equibind",
+     "energy",
+     "all",
+     "rmsd_pb",
+     15,
+     14,
+     298
+    ],
+    [
+     "fig5",
+     "tankbind",
+     "energy",
+     "all",
+     "rmsd",
+     65,
+     66,
+     299
+    ],
+    [
+     "fig5",
+     "tankbind",
+     "energy",
+     "all",
+     "rmsd_pb",
+     37,
+     38,
+     299
+    ],
+    [
+     "figS4",
+     "diffdock",
+     "none",
+     "no_cofactor",
+     "rmsd",
+     74,
+     73,
+     160
+    ],
+    [
+     "figS4",
+     "diffdock",
+     "none",
+     "has_cofactor",
+     "rmsd",
+     42,
+     43,
+     146
+    ]
+   ]
+  }
+ ],
+ "best_case_profile": {
+  "crystal_structures/none": {
+   "loaded": "True",
+   "rmsd": "0.0",
+   "rmsd_ok": "True",
+   "pb_valid_16": true,
+   "pb_valid_18": true,
+   "failed_tests": [],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "deepdock/energy minimization": {
+   "loaded": "True",
+   "rmsd": "8.213269773817245",
+   "rmsd_ok": "False",
+   "pb_valid_16": true,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "aromatic_ring_flatness_passes",
+    "double_bond_flatness_passes"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "deepdock/none": {
+   "loaded": "True",
+   "rmsd": "6.529216812987601",
+   "rmsd_ok": "False",
+   "pb_valid_16": false,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "no_clashes_with_protein"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "diffdock/energy minimization": {
+   "loaded": "True",
+   "rmsd": "0.6660535342598212",
+   "rmsd_ok": "True",
+   "pb_valid_16": true,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "aromatic_ring_flatness_passes",
+    "double_bond_flatness_passes"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "diffdock/none": {
+   "loaded": "True",
+   "rmsd": "1.3074377254768197",
+   "rmsd_ok": "True",
+   "pb_valid_16": false,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "no_clashes_with_protein"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "equibind/energy minimization": {
+   "loaded": "True",
+   "rmsd": "0.3282116009527991",
+   "rmsd_ok": "True",
+   "pb_valid_16": true,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "aromatic_ring_flatness_passes",
+    "double_bond_flatness_passes"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "equibind/none": {
+   "loaded": "True",
+   "rmsd": "2.559079454413246",
+   "rmsd_ok": "False",
+   "pb_valid_16": false,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "energy_ratio_within_threshold",
+    "no_clashes_with_protein"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "gold/energy minimization": {
+   "loaded": "True",
+   "rmsd": "0.3802155474201429",
+   "rmsd_ok": "True",
+   "pb_valid_16": true,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "aromatic_ring_flatness_passes",
+    "double_bond_flatness_passes"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "gold/none": {
+   "loaded": "True",
+   "rmsd": "0.4749890156624659",
+   "rmsd_ok": "True",
+   "pb_valid_16": true,
+   "pb_valid_18": true,
+   "failed_tests": [],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "tankbind/energy minimization": {
+   "loaded": "True",
+   "rmsd": "3.739351906079447",
+   "rmsd_ok": "False",
+   "pb_valid_16": false,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "double_bond_stereochemistry_preserved",
+    "aromatic_ring_flatness_passes",
+    "double_bond_flatness_passes"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "tankbind/none": {
+   "loaded": "True",
+   "rmsd": "2.657087574017836",
+   "rmsd_ok": "False",
+   "pb_valid_16": false,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "double_bond_stereochemistry_preserved",
+    "no_clashes_with_protein"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "unimol/energy minimization": {
+   "loaded": "True",
+   "rmsd": "5.839353380640703",
+   "rmsd_ok": "False",
+   "pb_valid_16": true,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "aromatic_ring_flatness_passes",
+    "double_bond_flatness_passes"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "unimol/none": {
+   "loaded": "True",
+   "rmsd": "7.42095157456239",
+   "rmsd_ok": "False",
+   "pb_valid_16": false,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "double_bond_stereochemistry_preserved",
+    "bond_lengths_within_bounds",
+    "aromatic_ring_flatness_passes",
+    "no_clashes_with_protein",
+    "no_volume_clash_with_protein"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "vina/energy minimization": {
+   "loaded": "True",
+   "rmsd": "0.3855235926632779",
+   "rmsd_ok": "True",
+   "pb_valid_16": true,
+   "pb_valid_18": false,
+   "failed_tests": [
+    "aromatic_ring_flatness_passes",
+    "double_bond_flatness_passes"
+   ],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  },
+  "vina/none": {
+   "loaded": "True",
+   "rmsd": "0.493320230681855",
+   "rmsd_ok": "True",
+   "pb_valid_16": true,
+   "pb_valid_18": true,
+   "failed_tests": [],
+   "sequence_identity": "1.0",
+   "has_cofactors": "False"
+  }
+ },
+ "same_pdb_in_308": [
+  "7QFM_AY3"
+ ],
+ "same_pdb_in_428": [
+  "7QFM_AY3"
+ ]
+}

@@ -1,0 +1,127 @@
+panel	method	printed	k	n	computed_pct	verdict	counts_matching_label
+Fig1 Astex RMSD	gold	67	57	85	67.06	match	57
+Fig1 Astex RMSD	vina	58	49	85	57.65	match	49
+Fig1 Astex RMSD	deepdock	35	29	85	34.12	near	30
+Fig1 Astex RMSD	unimol	45	38	85	44.71	match	38
+Fig1 Astex RMSD	diffdock	72	61	85	71.76	match	61
+Fig1 Astex RMSD	equibind	7.1	6	85	7.06	match	6
+Fig1 Astex RMSD	tankbind	59	50	85	58.82	match	50
+Fig1 Astex RMSD&PB	gold	64	54	85	63.53	match	54
+Fig1 Astex RMSD&PB	vina	56	48	85	56.47	match	48
+Fig1 Astex RMSD&PB	deepdock	11	9	85	10.59	match	9
+Fig1 Astex RMSD&PB	unimol	12	10	85	11.76	match	10
+Fig1 Astex RMSD&PB	diffdock	47	40	85	47.06	match	40
+Fig1 Astex RMSD&PB	equibind	1.2	1	85	1.18	match	1
+Fig1 Astex RMSD&PB	tankbind	5.9	5	85	5.88	match	5
+Fig1 Bench RMSD	gold	58	179	308	58.12	match	178,179,180
+Fig1 Bench RMSD	vina	60	184	308	59.74	match	184,185,186
+Fig1 Bench RMSD	deepdock	20	60	308	19.48	near	61,62,63
+Fig1 Bench RMSD	unimol	22	67	308	21.75	match	67,68,69
+Fig1 Bench RMSD	diffdock	38	117	308	37.99	match	116,117,118
+Fig1 Bench RMSD	equibind	2.0	6	308	1.95	near	
+Fig1 Bench RMSD	tankbind	16	49	308	15.91	match	48,49,50
+Fig1 Bench RMSD&PB	gold	55	168	308	54.55	match	168,169,170
+Fig1 Bench RMSD&PB	vina	58	179	308	58.12	match	178,179,180
+Fig1 Bench RMSD&PB	deepdock	5.2	16	308	5.19	match	16
+Fig1 Bench RMSD&PB	unimol	2.0	6	308	1.95	near	
+Fig1 Bench RMSD&PB	diffdock	12	39	308	12.66	near	36,37,38
+Fig1 Bench RMSD&PB	equibind	None	0	308	0.00	unlabelled	
+Fig1 Bench RMSD&PB	tankbind	3.3	10	308	3.25	near	
+Fig4 [0,30] RMSD	gold	53	58	109	53.21	match	58
+Fig4 [0,30] RMSD	vina	56	61	109	55.96	match	61
+Fig4 [0,30] RMSD	deepdock	13	14	109	12.84	match	14
+Fig4 [0,30] RMSD	unimol	21	23	109	21.10	match	23
+Fig4 [0,30] RMSD	diffdock	15	16	109	14.68	match	16
+Fig4 [0,30] RMSD	equibind	0.0	0	109	0.00	match	0
+Fig4 [0,30] RMSD	tankbind	1.8	2	109	1.83	match	2
+Fig4 (30,95] RMSD	gold	64	47	76	61.84	MISMATCH	49
+Fig4 (30,95] RMSD	vina	57	43	76	56.58	match	43
+Fig4 (30,95] RMSD	deepdock	21	16	76	21.05	match	16
+Fig4 (30,95] RMSD	unimol	21	16	76	21.05	match	16
+Fig4 (30,95] RMSD	diffdock	45	34	76	44.74	match	34
+Fig4 (30,95] RMSD	equibind	1.3	1	76	1.32	match	1
+Fig4 (30,95] RMSD	tankbind	13	10	76	13.16	match	10
+Fig4 (95,100] RMSD	gold	60	74	123	60.16	match	74
+Fig4 (95,100] RMSD	vina	65	80	123	65.04	match	80
+Fig4 (95,100] RMSD	deepdock	25	30	123	24.39	near	31
+Fig4 (95,100] RMSD	unimol	23	28	123	22.76	match	28
+Fig4 (95,100] RMSD	diffdock	54	67	123	54.47	match	66,67
+Fig4 (95,100] RMSD	equibind	4.1	5	123	4.07	match	5
+Fig4 (95,100] RMSD	tankbind	30	37	123	30.08	match	37
+Fig4 [0,30] RMSD&PB	gold	49	53	109	48.62	match	53
+Fig4 [0,30] RMSD&PB	vina	54	59	109	54.13	match	59
+Fig4 [0,30] RMSD&PB	deepdock	1.8	2	109	1.83	match	2
+Fig4 [0,30] RMSD&PB	unimol	0.0	0	109	0.00	match	0
+Fig4 [0,30] RMSD&PB	diffdock	0.92	1	109	0.92	match	1
+Fig4 [0,30] RMSD&PB	equibind	None	0	109	0.00	unlabelled	
+Fig4 [0,30] RMSD&PB	tankbind	None	0	109	0.00	unlabelled	
+Fig4 (30,95] RMSD&PB	gold	58	43	76	56.58	MISMATCH	44
+Fig4 (30,95] RMSD&PB	vina	53	40	76	52.63	match	40
+Fig4 (30,95] RMSD&PB	deepdock	7.9	6	76	7.89	match	6
+Fig4 (30,95] RMSD&PB	unimol	3.9	3	76	3.95	match	3
+Fig4 (30,95] RMSD&PB	diffdock	11	9	76	11.84	near	8
+Fig4 (30,95] RMSD&PB	equibind	None	0	76	0.00	unlabelled	
+Fig4 (30,95] RMSD&PB	tankbind	1.3	1	76	1.32	match	1
+Fig4 (95,100] RMSD&PB	gold	58	72	123	58.54	near	71
+Fig4 (95,100] RMSD&PB	vina	65	80	123	65.04	match	80
+Fig4 (95,100] RMSD&PB	deepdock	6.6	8	123	6.50	near	
+Fig4 (95,100] RMSD&PB	unimol	2.5	3	123	2.44	near	
+Fig4 (95,100] RMSD&PB	diffdock	24	29	123	23.58	match	29,30
+Fig4 (95,100] RMSD&PB	equibind	None	0	123	0.00	unlabelled	
+Fig4 (95,100] RMSD&PB	tankbind	7.4	9	123	7.32	near	
+Fig5 none RMSD	gold	58	179	308	58.12	match	178,179,180
+Fig5 none RMSD	vina	60	184	308	59.74	match	184,185,186
+Fig5 none RMSD	deepdock	20	60	308	19.48	near	61,62,63
+Fig5 none RMSD	unimol	22	67	308	21.75	match	67,68,69
+Fig5 none RMSD	diffdock	38	117	308	37.99	match	116,117,118
+Fig5 none RMSD	equibind	2.0	6	308	1.95	near	
+Fig5 none RMSD	tankbind	16	49	308	15.91	match	48,49,50
+Fig5 none RMSD&PB	gold	55	168	308	54.55	match	168,169,170
+Fig5 none RMSD&PB	vina	58	179	308	58.12	match	178,179,180
+Fig5 none RMSD&PB	deepdock	5.2	16	308	5.19	match	16
+Fig5 none RMSD&PB	unimol	2.0	6	308	1.95	near	
+Fig5 none RMSD&PB	diffdock	12	39	308	12.66	near	36,37,38
+Fig5 none RMSD&PB	equibind	None	0	308	0.00	unlabelled	
+Fig5 none RMSD&PB	tankbind	3.3	10	308	3.25	near	
+Fig5 EM RMSD	gold	56	167	308	54.22	MISMATCH	171,172,173,174
+Fig5 EM RMSD	vina	56	169	308	54.87	MISMATCH	171,172,173,174
+Fig5 EM RMSD	deepdock	21	64	308	20.78	match	64,65,66
+Fig5 EM RMSD	unimol	29	87	308	28.25	near	88,89,90
+Fig5 EM RMSD	diffdock	40	122	308	39.61	match	122,123,124
+Fig5 EM RMSD	equibind	5.4	17	308	5.52	MISMATCH	
+Fig5 EM RMSD	tankbind	22	66	308	21.43	near	67,68,69
+Fig5 EM RMSD&PB	gold	49	0	308	0.00	MISMATCH	150,151,152
+Fig5 EM RMSD&PB	vina	49	0	308	0.00	MISMATCH	150,151,152
+Fig5 EM RMSD&PB	deepdock	14	0	308	0.00	MISMATCH	42,43,44
+Fig5 EM RMSD&PB	unimol	18	0	308	0.00	MISMATCH	54,55,56
+Fig5 EM RMSD&PB	diffdock	35	0	308	0.00	MISMATCH	107,108,109
+Fig5 EM RMSD&PB	equibind	4.7	0	308	0.00	MISMATCH	
+Fig5 EM RMSD&PB	tankbind	13	0	308	0.00	MISMATCH	39,40,41
+FigS4 no-cof RMSD	gold	58	93	161	57.76	match	93,94
+FigS4 no-cof RMSD	vina	55	89	161	55.28	match	88,89
+FigS4 no-cof RMSD	deepdock	20	32	161	19.88	match	32,33
+FigS4 no-cof RMSD	unimol	26	41	161	25.47	near	42
+FigS4 no-cof RMSD	diffdock	46	74	161	45.96	match	74
+FigS4 no-cof RMSD	equibind	2.5	4	161	2.48	match	4
+FigS4 no-cof RMSD	tankbind	20	32	161	19.88	match	32,33
+FigS4 has-cof RMSD	gold	59	86	147	58.50	match	86,87
+FigS4 has-cof RMSD	vina	65	95	147	64.63	match	95,96
+FigS4 has-cof RMSD	deepdock	19	28	147	19.05	match	28
+FigS4 has-cof RMSD	unimol	18	26	147	17.69	match	26,27
+FigS4 has-cof RMSD	diffdock	29	43	147	29.25	match	42,43
+FigS4 has-cof RMSD	equibind	1.4	2	147	1.36	match	2
+FigS4 has-cof RMSD	tankbind	12	17	147	11.56	match	17,18
+FigS4 no-cof RMSD&PB	gold	56	90	161	55.90	match	90
+FigS4 no-cof RMSD&PB	vina	54	87	161	54.04	match	87
+FigS4 no-cof RMSD&PB	deepdock	7.5	12	161	7.45	match	12
+FigS4 no-cof RMSD&PB	unimol	2.5	4	161	2.48	match	4
+FigS4 no-cof RMSD&PB	diffdock	17	27	161	16.77	match	27,28
+FigS4 no-cof RMSD&PB	equibind	None	0	161	0.00	unlabelled	
+FigS4 no-cof RMSD&PB	tankbind	5.0	8	161	4.97	match	8
+FigS4 has-cof RMSD&PB	gold	53	78	147	53.06	match	78
+FigS4 has-cof RMSD&PB	vina	63	92	147	62.59	match	92,93
+FigS4 has-cof RMSD&PB	deepdock	2.7	4	147	2.72	match	4
+FigS4 has-cof RMSD&PB	unimol	1.4	2	147	1.36	match	2
+FigS4 has-cof RMSD&PB	diffdock	7.5	12	147	8.16	MISMATCH	11
+FigS4 has-cof RMSD&PB	equibind	None	0	147	0.00	unlabelled	
+FigS4 has-cof RMSD&PB	tankbind	1.4	2	147	1.36	match	2

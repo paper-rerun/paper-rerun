@@ -1,0 +1,66 @@
+== astex L1 n=85
+8a any of lengths/angles/clash: fail 1 1JD0_AZM | empty 0
+8a bond lengths: fail 0  | empty 0
+8a bond angles: fail 0  | empty 0
+8a internal clash: fail 1 1JD0_AZM | empty 0
+8b aromatic flatness: fail 0  | empty 0
+8b double bond flatness: fail 0  | empty 0
+8c energy ratio: fail 1 1YGC_905 | empty 0
+8d I1 protein distance: fail 0  | empty 0
+8d I2 any distance: fail 0  | empty 0
+other: protein volume: fail 0  | empty 0
+other: organic volume: fail 0  | empty 0
+other: inorganic volume: fail 0  | empty 0
+has_cofactors True 32 False 53 empty 0 -> 37.65%
+identity: n=85 empty=0 min=19.916142557651987 max=100.0 scale=100.0
+bins B1 sizes [4, 14, 67]
+bins B2 sizes [4, 12, 69]
+  values exactly at 30.0: 0
+  values exactly at 90.0: 0
+  values exactly at 95.0: 0
+  values exactly at 100.0: 60
+  > 95: 67, >= 95: 67
+== posebuster L1 n=308
+8a any of lengths/angles/clash: fail 0  | empty 0
+8a bond lengths: fail 0  | empty 0
+8a bond angles: fail 0  | empty 0
+8a internal clash: fail 0  | empty 0
+8b aromatic flatness: fail 0  | empty 0
+8b double bond flatness: fail 0  | empty 0
+8c energy ratio: fail 0  | empty 0
+8d I1 protein distance: fail 0  | empty 0
+8d I2 any distance: fail 1 7T0D_FPP | empty 0
+other: protein volume: fail 0  | empty 0
+other: organic volume: fail 0  | empty 0
+other: inorganic volume: fail 0  | empty 0
+has_cofactors True 147 False 161 empty 0 -> 47.73%
+identity: n=308 empty=0 min=10.439024390243901 max=100.0 scale=100.0
+bins B1 sizes [109, 76, 123]
+bins B2 sizes [109, 64, 135]
+  values exactly at 30.0: 1
+  values exactly at 90.0: 0
+  values exactly at 95.0: 0
+  values exactly at 100.0: 71
+  > 95: 123, >= 95: 123
+== posebuster L2 n=428
+8a any of lengths/angles/clash: fail 0  | empty 0
+8a bond lengths: fail 0  | empty 0
+8a bond angles: fail 0  | empty 0
+8a internal clash: fail 0  | empty 0
+8b aromatic flatness: fail 0  | empty 0
+8b double bond flatness: fail 0  | empty 0
+8c energy ratio: fail 1 7T0U_E3I | empty 0
+8d I1 protein distance: fail 0  | empty 0
+8d I2 any distance: fail 1 7T0D_FPP | empty 0
+other: protein volume: fail 0  | empty 0
+other: organic volume: fail 0  | empty 0
+other: inorganic volume: fail 0  | empty 0
+has_cofactors True 187 False 241 empty 0 -> 43.69%
+identity: n=428 empty=0 min=10.439024390243901 max=100.0 scale=100.0
+bins B1 sizes [129, 111, 188]
+bins B2 sizes [129, 95, 204]
+  values exactly at 30.0: 1
+  values exactly at 90.0: 0
+  values exactly at 95.0: 0
+  values exactly at 100.0: 104
+  > 95: 188, >= 95: 188

@@ -1,0 +1,18 @@
+astex all n=85 has_cofactors column: 32 (37.65%)
+  C1+H1: 29 (34.12%), agreement with column 82/85
+  C1+H2: 29 (34.12%), agreement with column 82/85
+  C2+H1: 31 (36.47%), agreement with column 84/85
+  C2+H2: 31 (36.47%), agreement with column 84/85
+  C1+H1 disagreements (case, column, nearest-hit resname): [('1HVY_D16', True, None), ('1TZ8_DES', True, None), ('1W1P_GIO', True, None)]
+posebuster all n=428 has_cofactors column: 187 (43.69%)
+  C1+H1: 178 (41.59%), agreement with column 413/428
+  C1+H2: 174 (40.65%), agreement with column 409/428
+  C2+H1: 186 (43.46%), agreement with column 421/428
+  C2+H2: 182 (42.52%), agreement with column 417/428
+  C1+H1 disagreements (case, column, nearest-hit resname): [('6Z5Z_BDF', True, None), ('7AMC_73B', True, None), ('7JG0_GAR', True, None), ('7LOU_IFM', True, None), ('7MFP_Z7P', True, None), ('7P4C_5OV', True, None), ('7QE4_NGA', False, 'A2G'), ('7QHG_T3B', True, None), ('7R3D_APR', True, None), ('7R9N_F97', True, None), ('7T0U_E3I', True, None), ('7WUX_6OI', False, '6OI'), ('7ZXZ_K9R', True, None), ('8C7Y_TXV', True, None), ('8EX2_Q2Q', False, 'Q2Q')]
+posebuster 308 n=308 has_cofactors column: 147 (47.73%)
+  C1+H1: 143 (46.43%), agreement with column 298/308
+  C1+H2: 139 (45.13%), agreement with column 294/308
+  C2+H1: 146 (47.40%), agreement with column 301/308
+  C2+H2: 142 (46.10%), agreement with column 297/308
+  C1+H1 disagreements (case, column, nearest-hit resname): [('7JG0_GAR', True, None), ('7LOU_IFM', True, None), ('7MFP_Z7P', True, None), ('7P4C_5OV', True, None), ('7QE4_NGA', False, 'A2G'), ('7QHG_T3B', True, None), ('7R3D_APR', True, None), ('7R9N_F97', True, None), ('7WUX_6OI', False, '6OI'), ('8EX2_Q2Q', False, 'Q2Q')]

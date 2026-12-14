@@ -1,0 +1,175 @@
+== 1. Panel denominators n (60..450) for which every printed label is reachable by an integer count
+Fig1 Astex: [85, 169, 170, 253, 254, 255, 322, 323, 324, 337, 338, 339, 340, 406, 407, 408, 409, 410, 421, 422, 423, 424, 425]
+Fig1 Bench (=Fig5 none): [153, 305, 306, 307, 400]
+Fig4 [0,30]: [109, 217, 218, 325, 326, 327, 433, 434, 435, 436, 437]
+Fig4 (30,95]: [76, 152, 228, 229, 304, 305, 380, 381, 382]
+Fig4 (95,100]: [121, 122, 242, 243, 244, 363, 364, 365, 366, 393, 394]
+Fig5 EM: [129, 148, 149, 257, 258, 276, 277, 278, 279, 295, 296, 297, 298, 299, 316, 317, 386, 387, 404, 405, 406, 407, 408, 423, 424, 425, 426, 427, 428, 429, 443, 444, 445, 446, 447, 448]
+FigS4 no-cof: [120, 159, 160, 161, 199, 200, 201, 239, 240, 241, 279, 280, 281, 318, 319, 320, 321, 322, 358, 359, 360, 361, 362, 398, 399, 400, 401, 402, 438, 439, 440, 441, 442]
+FigS4 has-cof: [146, 147, 292, 293, 294, 295, 414, 415, 438, 439, 440, 441, 442]
+
+Per-label feasible n in 290..310 for Fig1 Bench labels:
+  58: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  60: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  20: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  22: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  38: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  2.0: [293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307]
+  16: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  55: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  58: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  5.2: [290, 291, 305, 306, 307, 308, 309, 310]
+  2.0: [293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307]
+  12: [290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310]
+  3.3: [299, 300, 301, 302, 303, 304, 305, 306, 307]
+Per-label feasible n in 110..130 for Fig4 (95,100] labels:
+  60: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  65: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  25: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  23: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  54: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  4.1: [121, 122, 123]
+  30: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  58: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  65: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  6.6: [121, 122]
+  2.5: [118, 119, 120, 121, 122]
+  24: [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+  7.4: [121, 122]
+
+== 2. Reading D2 + empty test cells in loaded rows ignored (only the flatness columns of EM runs are empty)
+Fig1 Astex	gold	RMSD	67	57/85	67.06	match
+Fig1 Astex	vina	RMSD	58	49/85	57.65	match
+Fig1 Astex	deepdock	RMSD	35	29/84	34.52	match
+Fig1 Astex	unimol	RMSD	45	38/85	44.71	match
+Fig1 Astex	diffdock	RMSD	72	61/85	71.76	match
+Fig1 Astex	equibind	RMSD	7.1	6/85	7.06	match
+Fig1 Astex	tankbind	RMSD	59	50/85	58.82	match
+Fig1 Astex	gold	PB	64	54/85	63.53	match
+Fig1 Astex	vina	PB	56	48/85	56.47	match
+Fig1 Astex	deepdock	PB	11	9/84	10.71	match
+Fig1 Astex	unimol	PB	12	10/85	11.76	match
+Fig1 Astex	diffdock	PB	47	40/85	47.06	match
+Fig1 Astex	equibind	PB	1.2	1/85	1.18	match
+Fig1 Astex	tankbind	PB	5.9	5/85	5.88	match
+Fig1 Bench (=Fig5 none)	gold	RMSD	58	179/306	58.50	match
+Fig1 Bench (=Fig5 none)	vina	RMSD	60	184/308	59.74	match
+Fig1 Bench (=Fig5 none)	deepdock	RMSD	20	60/308	19.48	near
+Fig1 Bench (=Fig5 none)	unimol	RMSD	22	67/308	21.75	match
+Fig1 Bench (=Fig5 none)	diffdock	RMSD	38	117/307	38.11	match
+Fig1 Bench (=Fig5 none)	equibind	RMSD	2.0	6/307	1.95	match
+Fig1 Bench (=Fig5 none)	tankbind	RMSD	16	49/308	15.91	match
+Fig1 Bench (=Fig5 none)	gold	PB	55	168/306	54.90	match
+Fig1 Bench (=Fig5 none)	vina	PB	58	179/308	58.12	match
+Fig1 Bench (=Fig5 none)	deepdock	PB	5.2	16/308	5.19	match
+Fig1 Bench (=Fig5 none)	unimol	PB	2.0	6/308	1.95	near
+Fig1 Bench (=Fig5 none)	diffdock	PB	12	39/307	12.70	near
+Fig1 Bench (=Fig5 none)	tankbind	PB	3.3	10/308	3.25	near
+Fig4 [0,30]	gold	RMSD	53	58/109	53.21	match
+Fig4 [0,30]	vina	RMSD	56	61/109	55.96	match
+Fig4 [0,30]	deepdock	RMSD	13	14/109	12.84	match
+Fig4 [0,30]	unimol	RMSD	21	23/109	21.10	match
+Fig4 [0,30]	diffdock	RMSD	15	16/109	14.68	match
+Fig4 [0,30]	equibind	RMSD	0.0	0/108	0.00	match
+Fig4 [0,30]	tankbind	RMSD	1.8	2/109	1.83	match
+Fig4 [0,30]	gold	PB	49	53/109	48.62	match
+Fig4 [0,30]	vina	PB	54	59/109	54.13	match
+Fig4 [0,30]	deepdock	PB	1.8	2/109	1.83	match
+Fig4 [0,30]	unimol	PB	0.0	0/109	0.00	match
+Fig4 [0,30]	diffdock	PB	0.92	1/109	0.92	match
+Fig4 (30,95]	gold	RMSD	64	47/74	63.51	match
+Fig4 (30,95]	vina	RMSD	57	43/76	56.58	match
+Fig4 (30,95]	deepdock	RMSD	21	16/76	21.05	match
+Fig4 (30,95]	unimol	RMSD	21	16/76	21.05	match
+Fig4 (30,95]	diffdock	RMSD	45	34/75	45.33	match
+Fig4 (30,95]	equibind	RMSD	1.3	1/76	1.32	match
+Fig4 (30,95]	tankbind	RMSD	13	10/76	13.16	match
+Fig4 (30,95]	gold	PB	58	43/74	58.11	match
+Fig4 (30,95]	vina	PB	53	40/76	52.63	match
+Fig4 (30,95]	deepdock	PB	7.9	6/76	7.89	match
+Fig4 (30,95]	unimol	PB	3.9	3/76	3.95	match
+Fig4 (30,95]	diffdock	PB	11	9/75	12.00	near
+Fig4 (30,95]	tankbind	PB	1.3	1/76	1.32	match
+Fig4 (95,100]	gold	RMSD	60	74/123	60.16	match
+Fig4 (95,100]	vina	RMSD	65	80/123	65.04	match
+Fig4 (95,100]	deepdock	RMSD	25	30/123	24.39	near
+Fig4 (95,100]	unimol	RMSD	23	28/123	22.76	match
+Fig4 (95,100]	diffdock	RMSD	54	67/123	54.47	match
+Fig4 (95,100]	equibind	RMSD	4.1	5/123	4.07	match
+Fig4 (95,100]	tankbind	RMSD	30	37/123	30.08	match
+Fig4 (95,100]	gold	PB	58	72/123	58.54	near
+Fig4 (95,100]	vina	PB	65	80/123	65.04	match
+Fig4 (95,100]	deepdock	PB	6.6	8/123	6.50	near
+Fig4 (95,100]	unimol	PB	2.5	3/123	2.44	near
+Fig4 (95,100]	diffdock	PB	24	29/123	23.58	match
+Fig4 (95,100]	tankbind	PB	7.4	9/123	7.32	near
+Fig5 EM	gold	RMSD	56	167/299	55.85	match
+Fig5 EM	vina	RMSD	56	169/301	56.15	match
+Fig5 EM	deepdock	RMSD	21	64/301	21.26	match
+Fig5 EM	unimol	RMSD	29	87/301	28.90	match
+Fig5 EM	diffdock	RMSD	40	122/300	40.67	near
+Fig5 EM	equibind	RMSD	5.4	17/299	5.69	MISMATCH
+Fig5 EM	tankbind	RMSD	22	66/300	22.00	match
+Fig5 EM	gold	PB	49	146/299	48.83	match
+Fig5 EM	vina	PB	49	149/301	49.50	near
+Fig5 EM	deepdock	PB	14	42/301	13.95	match
+Fig5 EM	unimol	PB	18	53/301	17.61	match
+Fig5 EM	diffdock	PB	35	107/300	35.67	near
+Fig5 EM	equibind	PB	4.7	15/299	5.02	MISMATCH
+Fig5 EM	tankbind	PB	13	38/300	12.67	match
+FigS4 no-cof	gold	RMSD	58	93/160	58.12	match
+FigS4 no-cof	vina	RMSD	55	89/161	55.28	match
+FigS4 no-cof	deepdock	RMSD	20	32/161	19.88	match
+FigS4 no-cof	unimol	RMSD	26	41/161	25.47	near
+FigS4 no-cof	diffdock	RMSD	46	74/160	46.25	match
+FigS4 no-cof	equibind	RMSD	2.5	4/161	2.48	match
+FigS4 no-cof	tankbind	RMSD	20	32/161	19.88	match
+FigS4 no-cof	gold	PB	56	90/160	56.25	match
+FigS4 no-cof	vina	PB	54	87/161	54.04	match
+FigS4 no-cof	deepdock	PB	7.5	12/161	7.45	match
+FigS4 no-cof	unimol	PB	2.5	4/161	2.48	match
+FigS4 no-cof	diffdock	PB	17	27/160	16.88	match
+FigS4 no-cof	tankbind	PB	5.0	8/161	4.97	match
+FigS4 has-cof	gold	RMSD	59	86/146	58.90	match
+FigS4 has-cof	vina	RMSD	65	95/147	64.63	match
+FigS4 has-cof	deepdock	RMSD	19	28/147	19.05	match
+FigS4 has-cof	unimol	RMSD	18	26/147	17.69	match
+FigS4 has-cof	diffdock	RMSD	29	43/147	29.25	match
+FigS4 has-cof	equibind	RMSD	1.4	2/146	1.37	match
+FigS4 has-cof	tankbind	RMSD	12	17/147	11.56	match
+FigS4 has-cof	gold	PB	53	78/146	53.42	match
+FigS4 has-cof	vina	PB	63	92/147	62.59	match
+FigS4 has-cof	deepdock	PB	2.7	4/147	2.72	match
+FigS4 has-cof	unimol	PB	1.4	2/147	1.36	match
+FigS4 has-cof	diffdock	PB	7.5	12/147	8.16	MISMATCH
+FigS4 has-cof	tankbind	PB	1.4	2/147	1.36	match
+tally: [(('Fig1 Astex', 'match'), 14), (('Fig1 Bench (=Fig5 none)', 'match'), 9), (('Fig1 Bench (=Fig5 none)', 'near'), 4), (('Fig4 (30,95]', 'match'), 12), (('Fig4 (30,95]', 'near'), 1), (('Fig4 (95,100]', 'match'), 8), (('Fig4 (95,100]', 'near'), 5), (('Fig4 [0,30]', 'match'), 12), (('Fig5 EM', 'MISMATCH'), 2), (('Fig5 EM', 'match'), 9), (('Fig5 EM', 'near'), 3), (('FigS4 has-cof', 'MISMATCH'), 1), (('FigS4 has-cof', 'match'), 12), (('FigS4 no-cof', 'match'), 12), (('FigS4 no-cof', 'near'), 1)]
+
+== 3. Benchmark (308) identity values within 2 points of 30, 90 and 95
+30: ['8AUH_L9I 28.0323', '7TH4_FFO 28.0405', '7OZC_G6S 28.0464', '7ULC_56B 28.0967', '7OLI_8HG 28.0992', '7P5T_5YG 28.1407', '7AN5_RDH 28.1787', '7UY4_SMI 28.2946', '7C0U_FGO 28.3251', '8HFN_XGC 28.3293', '7MGT_ZD4 28.4553', '7XBV_APC 28.4600', '7CL8_TES 28.5714', '7SZA_DUI 28.6275', '7RZL_NPO 28.6996', '8D5D_5DK 28.7212', '6VTA_AKN 28.7293', '7WUX_6OI 28.7554', '7PGX_FMN 28.7671', '7XQZ_FPF 28.7938', '7KZ9_XN7 28.9206', '7PL1_SFG 28.9683', '7PT3_3KK 29.2484', '6YJA_2BA 29.2517', '6Z0R_Q4H 29.4118', '7C3U_AZG 29.5337', '7P1F_KFN 30.0000', '7ED2_A3P 30.1310', '7UAW_MF6 30.4000', '7BCP_GCO 30.6785', '7Q2B_M6H 30.8176', '7C8Q_DSG 31.1170', '8EAB_VN2 31.7829', '7JY3_VUD 31.9149']
+90: ['8FO5_Y4U 88.4259', '7NFB_GEN 89.0688', '7BMI_U4B 89.7436', '6Z2C_Q5E 89.8936', '7JXX_VP7 90.3614', '7WQQ_5Z6 90.5660', '8C3N_ADP 90.9091', '8C5M_MTA 91.4474', '6Z1C_7EY 91.5916', '7ZTL_BCN 91.9094']
+95: ['7N4W_P4V 93.2990', '7XFA_D9J 93.3333', '7B94_ANP 93.8650', '7UQ3_O2U 94.1406', '7SIU_9ID 94.1935', '6XG5_TOP 95.1515', '7ZOC_T8E 95.1574', '7PRM_81I 95.9752', '8GFD_ZHR 96.3235', '7UYB_OK0 96.3415', '7LCU_XTA 96.5306', '7KRU_ATP 96.5580', '6WTN_RXT 96.7638', '8D19_GSH 96.8974']
+rounded to 1 decimal, cases with 95.0 < id < 95.05 or 94.95..95.0: []
+
+== 4. EM runs: flatness columns empty. Cases that pass every other test with RMSD<=2 (upper bound),
+and the same cases in the 'none' run that fail a flatness test there
+gold: upper bound 146 (n loaded 299, 48.83% ; /308 47.40%); of these, flatness failed before EM: 0
+    EM not loaded: ['6YRV_PJ8', '7A9H_TPP', '7FT9_4MB', '7M31_TDR', '7P2I_MFU', '7SDD_4IP', '7TOM_5AD', '8HO0_3ZI', '8SLG_G5A']
+vina: upper bound 149 (n loaded 301, 49.50% ; /308 48.38%); of these, flatness failed before EM: 0
+    EM not loaded: ['7A9H_TPP', '7FT9_4MB', '7M31_TDR', '7SDD_4IP', '7TOM_5AD', '8HO0_3ZI', '8SLG_G5A']
+deepdock: upper bound 42 (n loaded 301, 13.95% ; /308 13.64%); of these, flatness failed before EM: 0
+    EM not loaded: ['7A9H_TPP', '7FT9_4MB', '7M31_TDR', '7SDD_4IP', '7TOM_5AD', '8HO0_3ZI', '8SLG_G5A']
+unimol: upper bound 53 (n loaded 301, 17.61% ; /308 17.21%); of these, flatness failed before EM: 7
+    EM not loaded: ['7A9H_TPP', '7FT9_4MB', '7M31_TDR', '7SDD_4IP', '7TOM_5AD', '8HO0_3ZI', '8SLG_G5A']
+diffdock: upper bound 107 (n loaded 300, 35.67% ; /308 34.74%); of these, flatness failed before EM: 0
+    EM not loaded: ['7A9H_TPP', '7FT9_4MB', '7M31_TDR', '7SDD_4IP', '7TOM_5AD', '7U0U_FK5', '8HO0_3ZI', '8SLG_G5A']
+equibind: upper bound 15 (n loaded 299, 5.02% ; /308 4.87%); of these, flatness failed before EM: 0
+    EM not loaded: ['7A9H_TPP', '7FT9_4MB', '7M31_TDR', '7PK0_BYC', '7SDD_4IP', '7TOM_5AD', '8F4J_PHO', '8HO0_3ZI', '8SLG_G5A']
+tankbind: upper bound 38 (n loaded 300, 12.67% ; /308 12.34%); of these, flatness failed before EM: 4
+    EM not loaded: ['6Z2C_Q5E', '7A9H_TPP', '7FT9_4MB', '7M31_TDR', '7SDD_4IP', '7TOM_5AD', '8HO0_3ZI', '8SLG_G5A']
+
+== 5. Failed loads in 'none' runs (308 subset) and Astex
+astex deepdock: ['1G9V_RQ3']
+posebuster gold: ['6YRV_PJ8', '7P2I_MFU']
+posebuster diffdock: ['7U0U_FK5']
+posebuster equibind: ['8F4J_PHO']

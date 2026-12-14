@@ -1,0 +1,49 @@
+dataset	panel	reading	equal	diff_positions	printed	computed
+astex	crystal_structures	L1+E1	True		85 0 0 85 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 0 0 0 83	85 0 0 85 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 0 0 0 83
+astex	crystal_structures	L1+E2	True		85 0 0 85 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 0 0 0 83	85 0 0 85 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 0 0 0 83
+astex	vina	L1+E1	True		85 0 -36 49 0 0 0 0 0 0 0 0 0 0 -1 0 0 0 0 0 0 48	85 0 -36 49 0 0 0 0 0 0 0 0 0 0 -1 0 0 0 0 0 0 48
+astex	vina	L1+E2	True		85 0 -36 49 0 0 0 0 0 0 0 0 0 0 -1 0 0 0 0 0 0 48	85 0 -36 49 0 0 0 0 0 0 0 0 0 0 -1 0 0 0 0 0 0 48
+astex	gold	L1+E1	True		85 0 -28 57 0 0 0 0 0 0 0 0 0 0 0 -3 0 0 0 0 0 54	85 0 -28 57 0 0 0 0 0 0 0 0 0 0 0 -3 0 0 0 0 0 54
+astex	gold	L1+E2	True		85 0 -28 57 0 0 0 0 0 0 0 0 0 0 0 -3 0 0 0 0 0 54	85 0 -28 57 0 0 0 0 0 0 0 0 0 0 0 -3 0 0 0 0 0 54
+astex	deepdock	L1+E1	True		85 -1 -55 29 0 0 0 -7 0 0 0 -5 0 0 -2 -6 0 0 0 0 0 9	85 -1 -55 29 0 0 0 -7 0 0 0 -5 0 0 -2 -6 0 0 0 0 0 9
+astex	deepdock	L1+E2	False	Not loaded|RMSD<=2|Pass	85 -1 -55 29 0 0 0 -7 0 0 0 -5 0 0 -2 -6 0 0 0 0 0 9	85 0 -55 30 0 0 0 -7 0 0 0 -5 0 0 -2 -6 0 0 0 0 0 10
+astex	diffdock	L1+E1	True		85 0 -24 61 0 0 0 0 0 0 0 0 0 0 -1 -19 0 -1 0 0 0 40	85 0 -24 61 0 0 0 0 0 0 0 0 0 0 -1 -19 0 -1 0 0 0 40
+astex	diffdock	L1+E2	True		85 0 -24 61 0 0 0 0 0 0 0 0 0 0 -1 -19 0 -1 0 0 0 40	85 0 -24 61 0 0 0 0 0 0 0 0 0 0 -1 -19 0 -1 0 0 0 40
+astex	equibind	L1+E1	True		85 0 -79 6 0 0 0 0 0 0 0 0 0 0 0 -5 0 0 0 0 0 1	85 0 -79 6 0 0 0 0 0 0 0 0 0 0 0 -5 0 0 0 0 0 1
+astex	equibind	L1+E2	True		85 0 -79 6 0 0 0 0 0 0 0 0 0 0 0 -5 0 0 0 0 0 1	85 0 -79 6 0 0 0 0 0 0 0 0 0 0 0 -5 0 0 0 0 0 1
+astex	tankbind	L1+E1	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	85 0 -35 50 0 0 0 -17 -2 0 0 -3 0 0 -3 -20 0 0 0 0 0 5	85 0 -35 50 0 0 0 -17 -2 0 0 -3 0 0 -3 -19 -1 0 0 0 0 5
+astex	tankbind	L1+E2	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	85 0 -35 50 0 0 0 -17 -2 0 0 -3 0 0 -3 -20 0 0 0 0 0 5	85 0 -35 50 0 0 0 -17 -2 0 0 -3 0 0 -3 -19 -1 0 0 0 0 5
+astex	unimol	L1+E1	True		85 0 -47 38 0 0 0 -7 0 -15 -2 0 0 0 0 -4 0 0 0 0 0 10	85 0 -47 38 0 0 0 -7 0 -15 -2 0 0 0 0 -4 0 0 0 0 0 10
+astex	unimol	L1+E2	True		85 0 -47 38 0 0 0 -7 0 -15 -2 0 0 0 0 -4 0 0 0 0 0 10	85 0 -47 38 0 0 0 -7 0 -15 -2 0 0 0 0 -4 0 0 0 0 0 10
+posebuster	crystal_structures	L1+E1	False	no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 0 308 0 0 0 0 0 0 0 0 0 0 0 -2 0 0 0 0 0 306	308 0 0 308 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 0 0 307
+posebuster	crystal_structures	L1+E2	False	no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 0 308 0 0 0 0 0 0 0 0 0 0 0 -2 0 0 0 0 0 306	308 0 0 308 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 0 0 307
+posebuster	crystal_structures	L2+E1	False	All|RMSD<=2|energy_ratio_within_threshold|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 0 308 0 0 0 0 0 0 0 0 0 0 0 -2 0 0 0 0 0 306	428 0 0 428 0 0 0 0 0 0 0 0 0 0 -1 0 -1 0 0 0 0 426
+posebuster	crystal_structures	L2+E2	False	All|RMSD<=2|energy_ratio_within_threshold|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 0 308 0 0 0 0 0 0 0 0 0 0 0 -2 0 0 0 0 0 306	428 0 0 428 0 0 0 0 0 0 0 0 0 0 -1 0 -1 0 0 0 0 426
+posebuster	vina	L1+E1	False	no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -124 184 0 0 0 0 0 0 0 0 0 0 -2 -4 0 0 0 0 0 178	308 0 -124 184 0 0 0 0 0 0 0 0 0 0 -2 -2 -1 0 0 0 0 179
+posebuster	vina	L1+E2	False	no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -124 184 0 0 0 0 0 0 0 0 0 0 -2 -4 0 0 0 0 0 178	308 0 -124 184 0 0 0 0 0 0 0 0 0 0 -2 -2 -1 0 0 0 0 179
+posebuster	vina	L2+E1	False	All|RMSD>2|RMSD<=2|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -124 184 0 0 0 0 0 0 0 0 0 0 -2 -4 0 0 0 0 0 178	428 0 -204 224 0 0 0 0 0 0 0 0 0 0 -2 -2 -1 0 0 0 0 219
+posebuster	vina	L2+E2	False	All|RMSD>2|RMSD<=2|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -124 184 0 0 0 0 0 0 0 0 0 0 -2 -4 0 0 0 0 0 178	428 0 -204 224 0 0 0 0 0 0 0 0 0 0 -2 -2 -1 0 0 0 0 219
+posebuster	gold	L1+E1	False	no_clashes_with_protein|Pass	308 -2 -127 179 0 0 0 0 0 0 0 0 0 0 -1 -11 0 0 0 0 0 167	308 -2 -127 179 0 0 0 0 0 0 0 0 0 0 -1 -10 0 0 0 0 0 168
+posebuster	gold	L1+E2	False	Not loaded|RMSD<=2|no_clashes_with_protein|Pass	308 -2 -127 179 0 0 0 0 0 0 0 0 0 0 -1 -11 0 0 0 0 0 167	308 0 -127 181 0 0 0 0 0 0 0 0 0 0 -1 -10 0 0 0 0 0 170
+posebuster	gold	L2+E1	False	All|Not loaded|RMSD>2|RMSD<=2|no_clashes_with_protein|no_volume_clash_with_protein|Pass	308 -2 -127 179 0 0 0 0 0 0 0 0 0 0 -1 -11 0 0 0 0 0 167	428 -3 -206 219 0 0 0 0 0 0 0 0 0 0 -1 -13 0 0 -1 0 0 204
+posebuster	gold	L2+E2	False	All|Not loaded|RMSD>2|RMSD<=2|no_clashes_with_protein|no_volume_clash_with_protein|Pass	308 -2 -127 179 0 0 0 0 0 0 0 0 0 0 -1 -11 0 0 0 0 0 167	428 0 -206 222 0 0 0 0 0 0 0 0 0 0 -1 -13 0 0 -1 0 0 207
+posebuster	deepdock	L1+E1	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	308 0 -248 60 0 0 0 -6 0 0 0 -5 0 0 -4 -28 0 -1 0 0 0 16	308 0 -248 60 0 0 0 -6 0 0 0 -5 0 0 -4 -27 -1 -1 0 0 0 16
+posebuster	deepdock	L1+E2	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	308 0 -248 60 0 0 0 -6 0 0 0 -5 0 0 -4 -28 0 -1 0 0 0 16	308 0 -248 60 0 0 0 -6 0 0 0 -5 0 0 -4 -27 -1 -1 0 0 0 16
+posebuster	deepdock	L2+E1	False	All|Not loaded|RMSD>2|RMSD<=2|sp3_stereochemistry_preserved|energy_ratio_within_threshold|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -248 60 0 0 0 -6 0 0 0 -5 0 0 -4 -28 0 -1 0 0 0 16	428 -1 -351 76 0 0 0 -8 0 0 0 -5 0 0 -6 -35 -1 -1 0 0 0 20
+posebuster	deepdock	L2+E2	False	All|RMSD>2|RMSD<=2|sp3_stereochemistry_preserved|energy_ratio_within_threshold|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -248 60 0 0 0 -6 0 0 0 -5 0 0 -4 -28 0 -1 0 0 0 16	428 0 -351 77 0 0 0 -8 0 0 0 -5 0 0 -6 -35 -1 -1 0 0 0 21
+posebuster	diffdock	L1+E1	False	no_clashes_with_protein|no_clashes_with_organic_cofactors|no_volume_clash_with_protein|Pass	308 -1 -190 117 0 0 0 0 -1 0 0 -3 0 0 -2 -72 0 0 -1 0 0 38	308 -1 -190 117 0 0 0 0 -1 0 0 -3 0 0 -2 -69 -3 0 0 0 0 39
+posebuster	diffdock	L1+E2	False	Not loaded|RMSD<=2|no_clashes_with_protein|no_clashes_with_organic_cofactors|no_volume_clash_with_protein|Pass	308 -1 -190 117 0 0 0 0 -1 0 0 -3 0 0 -2 -72 0 0 -1 0 0 38	308 0 -190 118 0 0 0 0 -1 0 0 -3 0 0 -2 -69 -3 0 0 0 0 40
+posebuster	diffdock	L2+E1	False	All|Not loaded|RMSD>2|RMSD<=2|no_internal_clashes|no_clashes_with_protein|no_clashes_with_organic_cofactors|no_volume_clash_with_protein|Pass	308 -1 -190 117 0 0 0 0 -1 0 0 -3 0 0 -2 -72 0 0 -1 0 0 38	428 -2 -264 162 0 0 0 0 -1 0 0 -7 0 0 -2 -90 -4 0 0 0 0 58
+posebuster	diffdock	L2+E2	False	All|Not loaded|RMSD>2|RMSD<=2|no_internal_clashes|no_clashes_with_protein|no_clashes_with_organic_cofactors|no_volume_clash_with_protein|Pass	308 -1 -190 117 0 0 0 0 -1 0 0 -3 0 0 -2 -72 0 0 -1 0 0 38	428 0 -264 164 0 0 0 0 -1 0 0 -7 0 0 -2 -90 -4 0 0 0 0 60
+posebuster	equibind	L1+E1	True		308 -1 -301 6 0 0 0 0 0 0 0 0 0 0 0 -6 0 0 0 0 0 0	308 -1 -301 6 0 0 0 0 0 0 0 0 0 0 0 -6 0 0 0 0 0 0
+posebuster	equibind	L1+E2	False	Not loaded|RMSD<=2|Pass	308 -1 -301 6 0 0 0 0 0 0 0 0 0 0 0 -6 0 0 0 0 0 0	308 0 -301 7 0 0 0 0 0 0 0 0 0 0 0 -6 0 0 0 0 0 1
+posebuster	equibind	L2+E1	False	All|Not loaded|RMSD>2|RMSD<=2|no_clashes_with_protein|Pass	308 -1 -301 6 0 0 0 0 0 0 0 0 0 0 0 -6 0 0 0 0 0 0	428 -2 -415 11 0 0 0 0 0 0 0 0 0 0 0 -10 0 0 0 0 0 1
+posebuster	equibind	L2+E2	False	All|Not loaded|RMSD>2|RMSD<=2|no_clashes_with_protein|Pass	308 -1 -301 6 0 0 0 0 0 0 0 0 0 0 0 -6 0 0 0 0 0 0	428 0 -415 13 0 0 0 0 0 0 0 0 0 0 0 -10 0 0 0 0 0 3
+posebuster	tankbind	L1+E1	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	308 0 -259 49 0 0 0 -13 0 -1 0 -8 0 0 -3 -14 0 0 0 0 0 10	308 0 -259 49 0 0 0 -13 0 -1 0 -8 0 0 -3 -13 -1 0 0 0 0 10
+posebuster	tankbind	L1+E2	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	308 0 -259 49 0 0 0 -13 0 -1 0 -8 0 0 -3 -14 0 0 0 0 0 10	308 0 -259 49 0 0 0 -13 0 -1 0 -8 0 0 -3 -13 -1 0 0 0 0 10
+posebuster	tankbind	L2+E1	False	All|RMSD>2|RMSD<=2|sp3_stereochemistry_preserved|bond_lengths_within_bounds|no_internal_clashes|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -259 49 0 0 0 -13 0 -1 0 -8 0 0 -3 -14 0 0 0 0 0 10	428 0 -364 64 0 0 0 -17 0 -2 0 -11 0 0 -3 -19 -1 0 0 0 0 11
+posebuster	tankbind	L2+E2	False	All|RMSD>2|RMSD<=2|sp3_stereochemistry_preserved|bond_lengths_within_bounds|no_internal_clashes|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -259 49 0 0 0 -13 0 -1 0 -8 0 0 -3 -14 0 0 0 0 0 10	428 0 -364 64 0 0 0 -17 0 -2 0 -11 0 0 -3 -19 -1 0 0 0 0 11
+posebuster	unimol	L1+E1	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	308 0 -241 67 0 0 0 -20 0 -15 -9 0 -1 0 0 -16 0 0 0 0 0 6	308 0 -241 67 0 0 0 -20 0 -15 -9 0 -1 0 0 -15 -1 0 0 0 0 6
+posebuster	unimol	L1+E2	False	no_clashes_with_protein|no_clashes_with_organic_cofactors	308 0 -241 67 0 0 0 -20 0 -15 -9 0 -1 0 0 -16 0 0 0 0 0 6	308 0 -241 67 0 0 0 -20 0 -15 -9 0 -1 0 0 -15 -1 0 0 0 0 6
+posebuster	unimol	L2+E1	False	All|Not loaded|RMSD>2|RMSD<=2|sp3_stereochemistry_preserved|bond_lengths_within_bounds|bond_angles_within_bounds|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -241 67 0 0 0 -20 0 -15 -9 0 -1 0 0 -16 0 0 0 0 0 6	428 -1 -329 98 0 0 0 -26 0 -31 -14 0 -1 0 0 -17 -1 0 0 0 0 8
+posebuster	unimol	L2+E2	False	All|RMSD>2|RMSD<=2|sp3_stereochemistry_preserved|bond_lengths_within_bounds|bond_angles_within_bounds|no_clashes_with_protein|no_clashes_with_organic_cofactors|Pass	308 0 -241 67 0 0 0 -20 0 -15 -9 0 -1 0 0 -16 0 0 0 0 0 6	428 0 -329 99 0 0 0 -26 0 -31 -14 0 -1 0 0 -17 -1 0 0 0 0 9

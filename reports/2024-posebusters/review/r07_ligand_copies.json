@@ -1,0 +1,87 @@
+{
+ "7MFP_Z7P": {
+  "n_instances_in_ligands_sdf": 4,
+  "min_distance_to_each_instance": [
+   0.0,
+   16.87,
+   40.22,
+   49.66
+  ]
+ },
+ "7P4C_5OV": {
+  "n_instances_in_ligands_sdf": 1,
+  "min_distance_to_each_instance": [
+   0.0
+  ]
+ },
+ "7QHG_T3B": {
+  "n_instances_in_ligands_sdf": 2,
+  "min_distance_to_each_instance": [
+   0.0,
+   29.57
+  ]
+ },
+ "7R3D_APR": {
+  "n_instances_in_ligands_sdf": 2,
+  "min_distance_to_each_instance": [
+   0.0,
+   40.02
+  ]
+ },
+ "7R9N_F97": {
+  "n_instances_in_ligands_sdf": 2,
+  "min_distance_to_each_instance": [
+   0.0,
+   48.87
+  ]
+ },
+ "7JG0_GAR": {
+  "n_instances_in_ligands_sdf": 1,
+  "min_distance_to_each_instance": [
+   0.0
+  ]
+ },
+ "7LOU_IFM": {
+  "n_instances_in_ligands_sdf": 2,
+  "min_distance_to_each_instance": [
+   0.0,
+   42.31
+  ]
+ },
+ "nonstandard_ATOM_within_4A": {
+  "7B2C_TP7": {
+   "residues_within_4A": [
+    "MHS"
+   ],
+   "draft_flag": true
+  },
+  "7CTM_BDP": {
+   "residues_within_4A": [
+    "CSD"
+   ],
+   "draft_flag": true
+  },
+  "7JG0_GAR": {
+   "residues_within_4A": [
+    "V97"
+   ],
+   "draft_flag": false
+  },
+  "7LOU_IFM": {
+   "residues_within_4A": [
+    "UDP"
+   ],
+   "draft_flag": false
+  },
+  "7ZXV_45D": {
+   "residues_within_4A": [
+    "4OG"
+   ],
+   "draft_flag": true
+  }
+ },
+ "draft_flag_false_but_ATOM_cofactor_within_4A": [
+  "7JG0_GAR",
+  "7LOU_IFM"
+ ]
+}

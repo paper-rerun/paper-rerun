@@ -1,0 +1,247 @@
+{
+ "diffdock_mid_hascof_pbvalid": [
+  {
+   "case": "7QGP_DJ8",
+   "rmsd": "1.323978226407066",
+   "sequence_identity": "0.4271523178807947",
+   "min_run_rmsd_ok": "True",
+   "min_run_pb16": true
+  },
+  {
+   "case": "7TM6_GPJ",
+   "rmsd": "0.2831122180337683",
+   "sequence_identity": "0.8735632183908046",
+   "min_run_rmsd_ok": "True",
+   "min_run_pb16": false
+  },
+  {
+   "case": "7X5N_5M5",
+   "rmsd": "0.682289190641819",
+   "sequence_identity": "0.6091127098321343",
+   "min_run_rmsd_ok": "True",
+   "min_run_pb16": true
+  }
+ ],
+ "tankbind_astex_first_fail_organic_cofactor": [
+  {
+   "case": "1HQ2_PH2",
+   "failed": [
+    "no_clashes_with_organic_cofactors"
+   ],
+   "has_cofactors": "True"
+  }
+ ],
+ "planarity_risk_after_minimisation": {
+  "gold": {
+   "fig5_solid_count_16_tests": 146,
+   "of_which_failed_planarity_before_minimisation": 0
+  },
+  "vina": {
+   "fig5_solid_count_16_tests": 149,
+   "of_which_failed_planarity_before_minimisation": 0
+  },
+  "deepdock": {
+   "fig5_solid_count_16_tests": 42,
+   "of_which_failed_planarity_before_minimisation": 0
+  },
+  "unimol": {
+   "fig5_solid_count_16_tests": 53,
+   "of_which_failed_planarity_before_minimisation": 7
+  },
+  "diffdock": {
+   "fig5_solid_count_16_tests": 107,
+   "of_which_failed_planarity_before_minimisation": 0
+  },
+  "equibind": {
+   "fig5_solid_count_16_tests": 15,
+   "of_which_failed_planarity_before_minimisation": 0
+  },
+  "tankbind": {
+   "fig5_solid_count_16_tests": 38,
+   "of_which_failed_planarity_before_minimisation": 4
+  }
+ },
+ "planarity_fail_no_post_processing": {
+  "crystal_structures": {
+   "loaded": 308,
+   "aromatic_ring_flatness_passes_fail": 0,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 0,
+   "double_bond_flatness_passes_empty": 0
+  },
+  "gold": {
+   "loaded": 306,
+   "aromatic_ring_flatness_passes_fail": 0,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 0,
+   "double_bond_flatness_passes_empty": 0
+  },
+  "vina": {
+   "loaded": 308,
+   "aromatic_ring_flatness_passes_fail": 0,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 0,
+   "double_bond_flatness_passes_empty": 0
+  },
+  "deepdock": {
+   "loaded": 308,
+   "aromatic_ring_flatness_passes_fail": 0,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 0,
+   "double_bond_flatness_passes_empty": 0
+  },
+  "unimol": {
+   "loaded": 308,
+   "aromatic_ring_flatness_passes_fail": 67,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 6,
+   "double_bond_flatness_passes_empty": 0
+  },
+  "diffdock": {
+   "loaded": 307,
+   "aromatic_ring_flatness_passes_fail": 0,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 2,
+   "double_bond_flatness_passes_empty": 0
+  },
+  "equibind": {
+   "loaded": 307,
+   "aromatic_ring_flatness_passes_fail": 0,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 0,
+   "double_bond_flatness_passes_empty": 0
+  },
+  "tankbind": {
+   "loaded": 308,
+   "aromatic_ring_flatness_passes_fail": 50,
+   "aromatic_ring_flatness_passes_empty": 0,
+   "double_bond_flatness_passes_fail": 7,
+   "double_bond_flatness_passes_empty": 0
+  }
+ },
+ "empty_cells_other_than_flatness": {
+  "('crystal_structures', 'none', 'True')": {
+   "0": 513
+  },
+  "('deepdock', 'none', '')": {
+   "18": 2
+  },
+  "('deepdock', 'energy minimization', '')": {
+   "18": 11
+  },
+  "('deepdock', 'none', 'True')": {
+   "0": 511
+  },
+  "('deepdock', 'energy minimization', 'True')": {
+   "0": 502
+  },
+  "('diffdock', 'none', 'True')": {
+   "0": 511
+  },
+  "('diffdock', 'energy minimization', 'True')": {
+   "0": 502
+  },
+  "('diffdock', 'energy minimization', '')": {
+   "18": 11
+  },
+  "('diffdock', 'none', '')": {
+   "18": 2
+  },
+  "('equibind', 'none', 'True')": {
+   "0": 511
+  },
+  "('equibind', 'energy minimization', 'True')": {
+   "0": 501
+  },
+  "('equibind', 'energy minimization', '')": {
+   "18": 12
+  },
+  "('equibind', 'none', '')": {
+   "18": 2
+  },
+  "('gold', 'none', 'True')": {
+   "0": 510
+  },
+  "('gold', 'energy minimization', 'True')": {
+   "0": 501
+  },
+  "('gold', 'none', '')": {
+   "18": 3
+  },
+  "('gold', 'energy minimization', '')": {
+   "18": 12
+  },
+  "('tankbind', 'none', 'True')": {
+   "0": 513
+  },
+  "('tankbind', 'energy minimization', 'True')": {
+   "0": 503
+  },
+  "('tankbind', 'energy minimization', '')": {
+   "18": 10
+  },
+  "('unimol', 'none', 'True')": {
+   "0": 512
+  },
+  "('unimol', 'energy minimization', 'True')": {
+   "0": 503
+  },
+  "('unimol', 'energy minimization', '')": {
+   "18": 10
+  },
+  "('unimol', 'none', '')": {
+   "18": 1
+  },
+  "('vina', 'none', 'True')": {
+   "0": 513
+  },
+  "('vina', 'energy minimization', 'True')": {
+   "0": 504
+  },
+  "('vina', 'energy minimization', '')": {
+   "18": 9
+  }
+ },
+ "loaded_values": {
+  "True": 7610,
+  "": 85
+ },
+ "tallies": {
+  "D": {
+   "match": 75,
+   "near": 13,
+   "miss": 3
+  },
+  "D_minus_7QFM": {
+   "match": 88,
+   "near": 2,
+   "miss": 1
+  }
+ },
+ "not_matching_after_D_minus_7QFM": [
+  [
+   "fig1_posebuster_all_diffdock_rmsd_pb",
+   12.0,
+   39,
+   306,
+   12.745,
+   "near"
+  ],
+  [
+   "fig4_posebuster_id_mid_diffdock_rmsd_pb",
+   11.0,
+   9,
+   75,
+   12.0,
+   "near"
+  ],
+  [
+   "figS4_posebuster_has_cofactor_diffdock_rmsd_pb",
+   7.5,
+   12,
+   147,
+   8.163,
+   "miss"
+  ]
+ ]
+}

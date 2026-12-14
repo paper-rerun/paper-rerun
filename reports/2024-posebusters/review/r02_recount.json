@@ -1,0 +1,3584 @@
+{
+ "tallies_91": {
+  "A": {
+   "match": 65,
+   "near": 17,
+   "miss": 9
+  },
+  "B": {
+   "match": 67,
+   "near": 19,
+   "miss": 5
+  },
+  "C": {
+   "match": 71,
+   "near": 12,
+   "miss": 8
+  },
+  "D": {
+   "match": 75,
+   "near": 13,
+   "miss": 3
+  },
+  "B_flat_only": {
+   "match": 67,
+   "near": 19,
+   "miss": 5
+  }
+ },
+ "axis_fits": {
+  "fig1_left": {
+   "slope": 0.9977446838863983,
+   "intercept": 0.053183740851441286,
+   "n": 60,
+   "median_abs_residual": 0.05262520779157143,
+   "max_abs_residual": 0.30187790376906065
+  },
+  "fig4": {
+   "slope": 0.9977446838863983,
+   "intercept": 0.053183740851441286,
+   "n": 60,
+   "median_abs_residual": 0.05262520779157143,
+   "max_abs_residual": 0.30187790376906065
+  },
+  "fig5": {
+   "slope": 0.9977446838863983,
+   "intercept": 0.053183740851441286,
+   "n": 60,
+   "median_abs_residual": 0.05262520779157143,
+   "max_abs_residual": 0.30187790376906065
+  },
+  "figS4": {
+   "slope": 0.9986377552474189,
+   "intercept": -0.010204923476695882,
+   "n": 19,
+   "median_abs_residual": 0.04835221896036046,
+   "max_abs_residual": 0.6619400173185603
+  }
+ },
+ "bars": [
+  {
+   "figure": "fig1_left",
+   "x0": 70.1,
+   "method": "gold",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 67.06,
+   "A": [
+    57,
+    85
+   ],
+   "B": [
+    57,
+    85
+   ],
+   "D": [
+    57,
+    85
+   ],
+   "bar": 67.06,
+   "diff_A": 0.001,
+   "diff_B": 0.001,
+   "diff_D": 0.001,
+   "bar_as_count_of_n_D": 57.0,
+   "bar_as_count_of_n_A": 57.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 70.1,
+   "method": "gold",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 63.53,
+   "A": [
+    54,
+    85
+   ],
+   "B": [
+    54,
+    85
+   ],
+   "D": [
+    54,
+    85
+   ],
+   "bar": 63.53,
+   "diff_A": 0.001,
+   "diff_B": 0.001,
+   "diff_D": 0.001,
+   "bar_as_count_of_n_D": 54.0,
+   "bar_as_count_of_n_A": 54.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 83.2,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 58.36,
+   "A": [
+    179,
+    308
+   ],
+   "B": [
+    179,
+    308
+   ],
+   "D": [
+    179,
+    306
+   ],
+   "bar": 58.36,
+   "diff_A": 0.243,
+   "diff_B": 0.243,
+   "diff_D": -0.137,
+   "bar_as_count_of_n_D": 178.58,
+   "bar_as_count_of_n_A": 179.75
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 83.2,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 54.75,
+   "A": [
+    168,
+    308
+   ],
+   "B": [
+    168,
+    308
+   ],
+   "D": [
+    168,
+    306
+   ],
+   "bar": 54.75,
+   "diff_A": 0.205,
+   "diff_B": 0.205,
+   "diff_D": -0.152,
+   "bar_as_count_of_n_D": 167.53,
+   "bar_as_count_of_n_A": 168.63
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 103.0,
+   "method": "vina",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 57.65,
+   "A": [
+    49,
+    85
+   ],
+   "B": [
+    49,
+    85
+   ],
+   "D": [
+    49,
+    85
+   ],
+   "bar": 57.65,
+   "diff_A": 0.003,
+   "diff_B": 0.003,
+   "diff_D": 0.003,
+   "bar_as_count_of_n_D": 49.0,
+   "bar_as_count_of_n_A": 49.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 103.0,
+   "method": "vina",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 56.47,
+   "A": [
+    48,
+    85
+   ],
+   "B": [
+    48,
+    85
+   ],
+   "D": [
+    48,
+    85
+   ],
+   "bar": 56.47,
+   "diff_A": -0.001,
+   "diff_B": -0.001,
+   "diff_D": -0.001,
+   "bar_as_count_of_n_D": 48.0,
+   "bar_as_count_of_n_A": 48.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 116.1,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 59.61,
+   "A": [
+    184,
+    308
+   ],
+   "B": [
+    184,
+    308
+   ],
+   "D": [
+    184,
+    308
+   ],
+   "bar": 59.61,
+   "diff_A": -0.13,
+   "diff_B": -0.13,
+   "diff_D": -0.13,
+   "bar_as_count_of_n_D": 183.6,
+   "bar_as_count_of_n_A": 183.6
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 116.1,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 57.98,
+   "A": [
+    179,
+    308
+   ],
+   "B": [
+    179,
+    308
+   ],
+   "D": [
+    179,
+    308
+   ],
+   "bar": 57.98,
+   "diff_A": -0.137,
+   "diff_B": -0.137,
+   "diff_D": -0.137,
+   "bar_as_count_of_n_D": 178.58,
+   "bar_as_count_of_n_A": 178.58
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 135.9,
+   "method": "deepdock",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 34.52,
+   "A": [
+    29,
+    85
+   ],
+   "B": [
+    29,
+    85
+   ],
+   "D": [
+    29,
+    84
+   ],
+   "bar": 34.52,
+   "diff_A": 0.402,
+   "diff_B": 0.402,
+   "diff_D": -0.004,
+   "bar_as_count_of_n_D": 29.0,
+   "bar_as_count_of_n_A": 29.34
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 135.9,
+   "method": "deepdock",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 10.71,
+   "A": [
+    9,
+    85
+   ],
+   "B": [
+    9,
+    85
+   ],
+   "D": [
+    9,
+    84
+   ],
+   "bar": 10.71,
+   "diff_A": 0.122,
+   "diff_B": 0.122,
+   "diff_D": -0.004,
+   "bar_as_count_of_n_D": 9.0,
+   "bar_as_count_of_n_A": 9.1
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 149.0,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 19.55,
+   "A": [
+    60,
+    308
+   ],
+   "B": [
+    60,
+    308
+   ],
+   "D": [
+    60,
+    308
+   ],
+   "bar": 19.55,
+   "diff_A": 0.069,
+   "diff_B": 0.069,
+   "diff_D": 0.069,
+   "bar_as_count_of_n_D": 60.21,
+   "bar_as_count_of_n_A": 60.21
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 149.0,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 5.21,
+   "A": [
+    16,
+    308
+   ],
+   "B": [
+    16,
+    308
+   ],
+   "D": [
+    16,
+    308
+   ],
+   "bar": 5.21,
+   "diff_A": 0.015,
+   "diff_B": 0.015,
+   "diff_D": 0.015,
+   "bar_as_count_of_n_D": 16.05,
+   "bar_as_count_of_n_A": 16.05
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 168.7,
+   "method": "unimol",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 44.7,
+   "A": [
+    38,
+    85
+   ],
+   "B": [
+    38,
+    85
+   ],
+   "D": [
+    38,
+    85
+   ],
+   "bar": 44.7,
+   "diff_A": -0.006,
+   "diff_B": -0.006,
+   "diff_D": -0.006,
+   "bar_as_count_of_n_D": 38.0,
+   "bar_as_count_of_n_A": 38.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 168.7,
+   "method": "unimol",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 11.76,
+   "A": [
+    10,
+    85
+   ],
+   "B": [
+    10,
+    85
+   ],
+   "D": [
+    10,
+    85
+   ],
+   "bar": 11.76,
+   "diff_A": -0.005,
+   "diff_B": -0.005,
+   "diff_D": -0.005,
+   "bar_as_count_of_n_D": 10.0,
+   "bar_as_count_of_n_A": 10.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 181.9,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 21.82,
+   "A": [
+    67,
+    308
+   ],
+   "B": [
+    67,
+    308
+   ],
+   "D": [
+    67,
+    308
+   ],
+   "bar": 21.82,
+   "diff_A": 0.067,
+   "diff_B": 0.067,
+   "diff_D": 0.067,
+   "bar_as_count_of_n_D": 67.21,
+   "bar_as_count_of_n_A": 67.21
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 181.9,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 1.95,
+   "A": [
+    6,
+    308
+   ],
+   "B": [
+    6,
+    308
+   ],
+   "D": [
+    6,
+    308
+   ],
+   "bar": 1.95,
+   "diff_A": 0.002,
+   "diff_B": 0.002,
+   "diff_D": 0.002,
+   "bar_as_count_of_n_D": 6.01,
+   "bar_as_count_of_n_A": 6.01
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 201.6,
+   "method": "diffdock",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 71.76,
+   "A": [
+    61,
+    85
+   ],
+   "B": [
+    61,
+    85
+   ],
+   "D": [
+    61,
+    85
+   ],
+   "bar": 71.76,
+   "diff_A": -0.005,
+   "diff_B": -0.005,
+   "diff_D": -0.005,
+   "bar_as_count_of_n_D": 61.0,
+   "bar_as_count_of_n_A": 61.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 201.6,
+   "method": "diffdock",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 47.06,
+   "A": [
+    40,
+    85
+   ],
+   "B": [
+    40,
+    85
+   ],
+   "D": [
+    40,
+    85
+   ],
+   "bar": 47.06,
+   "diff_A": 0.001,
+   "diff_B": 0.001,
+   "diff_D": 0.001,
+   "bar_as_count_of_n_D": 40.0,
+   "bar_as_count_of_n_A": 40.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 214.8,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 37.91,
+   "A": [
+    117,
+    308
+   ],
+   "B": [
+    117,
+    308
+   ],
+   "D": [
+    117,
+    307
+   ],
+   "bar": 37.91,
+   "diff_A": -0.077,
+   "diff_B": -0.077,
+   "diff_D": -0.201,
+   "bar_as_count_of_n_D": 116.38,
+   "bar_as_count_of_n_A": 116.76
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 214.8,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 12.42,
+   "A": [
+    39,
+    308
+   ],
+   "B": [
+    39,
+    308
+   ],
+   "D": [
+    39,
+    307
+   ],
+   "bar": 12.42,
+   "diff_A": -0.242,
+   "diff_B": -0.242,
+   "diff_D": -0.284,
+   "bar_as_count_of_n_D": 38.13,
+   "bar_as_count_of_n_A": 38.25
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 234.5,
+   "method": "equibind",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 7.06,
+   "A": [
+    6,
+    85
+   ],
+   "B": [
+    6,
+    85
+   ],
+   "D": [
+    6,
+    85
+   ],
+   "bar": 7.06,
+   "diff_A": 0.001,
+   "diff_B": 0.001,
+   "diff_D": 0.001,
+   "bar_as_count_of_n_D": 6.0,
+   "bar_as_count_of_n_A": 6.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 234.5,
+   "method": "equibind",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 1.18,
+   "A": [
+    1,
+    85
+   ],
+   "B": [
+    1,
+    85
+   ],
+   "D": [
+    1,
+    85
+   ],
+   "bar": 1.18,
+   "diff_A": 0.004,
+   "diff_B": 0.004,
+   "diff_D": 0.004,
+   "bar_as_count_of_n_D": 1.0,
+   "bar_as_count_of_n_A": 1.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 247.7,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 1.96,
+   "A": [
+    6,
+    308
+   ],
+   "B": [
+    6,
+    308
+   ],
+   "D": [
+    6,
+    307
+   ],
+   "bar": 1.96,
+   "diff_A": 0.012,
+   "diff_B": 0.012,
+   "diff_D": 0.006,
+   "bar_as_count_of_n_D": 6.02,
+   "bar_as_count_of_n_A": 6.04
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 247.7,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    0,
+    308
+   ],
+   "D": [
+    0,
+    307
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 267.4,
+   "method": "tankbind",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 58.82,
+   "A": [
+    50,
+    85
+   ],
+   "B": [
+    50,
+    85
+   ],
+   "D": [
+    50,
+    85
+   ],
+   "bar": 58.82,
+   "diff_A": -0.004,
+   "diff_B": -0.004,
+   "diff_D": -0.004,
+   "bar_as_count_of_n_D": 50.0,
+   "bar_as_count_of_n_A": 50.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 267.4,
+   "method": "tankbind",
+   "dataset": "astex",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 5.88,
+   "A": [
+    5,
+    85
+   ],
+   "B": [
+    5,
+    85
+   ],
+   "D": [
+    5,
+    85
+   ],
+   "bar": 5.88,
+   "diff_A": -0.002,
+   "diff_B": -0.002,
+   "diff_D": -0.002,
+   "bar_as_count_of_n_D": 5.0,
+   "bar_as_count_of_n_A": 5.0
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 280.6,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 15.96,
+   "A": [
+    49,
+    308
+   ],
+   "B": [
+    49,
+    308
+   ],
+   "D": [
+    49,
+    308
+   ],
+   "bar": 15.96,
+   "diff_A": 0.051,
+   "diff_B": 0.051,
+   "diff_D": 0.051,
+   "bar_as_count_of_n_D": 49.16,
+   "bar_as_count_of_n_A": 49.16
+  },
+  {
+   "figure": "fig1_left",
+   "x0": 280.6,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 3.26,
+   "A": [
+    10,
+    308
+   ],
+   "B": [
+    10,
+    308
+   ],
+   "D": [
+    10,
+    308
+   ],
+   "bar": 3.26,
+   "diff_A": 0.013,
+   "diff_B": 0.013,
+   "diff_D": 0.013,
+   "bar_as_count_of_n_D": 10.04,
+   "bar_as_count_of_n_A": 10.04
+  },
+  {
+   "figure": "fig4",
+   "x0": 69.9,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd",
+   "bar_raw": 53.21,
+   "A": [
+    58,
+    109
+   ],
+   "B": [
+    58,
+    109
+   ],
+   "D": [
+    58,
+    109
+   ],
+   "bar": 53.21,
+   "diff_A": -0.001,
+   "diff_B": -0.001,
+   "diff_D": -0.001,
+   "bar_as_count_of_n_D": 58.0,
+   "bar_as_count_of_n_A": 58.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 69.9,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd_pb",
+   "bar_raw": 48.62,
+   "A": [
+    53,
+    109
+   ],
+   "B": [
+    53,
+    109
+   ],
+   "D": [
+    53,
+    109
+   ],
+   "bar": 48.62,
+   "diff_A": -0.004,
+   "diff_B": -0.004,
+   "diff_D": -0.004,
+   "bar_as_count_of_n_D": 53.0,
+   "bar_as_count_of_n_A": 53.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 78.6,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd",
+   "bar_raw": 63.51,
+   "A": [
+    47,
+    76
+   ],
+   "B": [
+    47,
+    76
+   ],
+   "D": [
+    47,
+    74
+   ],
+   "bar": 63.51,
+   "diff_A": 1.668,
+   "diff_B": 1.668,
+   "diff_D": -0.004,
+   "bar_as_count_of_n_D": 47.0,
+   "bar_as_count_of_n_A": 48.27
+  },
+  {
+   "figure": "fig4",
+   "x0": 78.6,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd_pb",
+   "bar_raw": 58.11,
+   "A": [
+    43,
+    76
+   ],
+   "B": [
+    43,
+    76
+   ],
+   "D": [
+    43,
+    74
+   ],
+   "bar": 58.11,
+   "diff_A": 1.531,
+   "diff_B": 1.531,
+   "diff_D": 0.002,
+   "bar_as_count_of_n_D": 43.0,
+   "bar_as_count_of_n_A": 44.16
+  },
+  {
+   "figure": "fig4",
+   "x0": 87.4,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd",
+   "bar_raw": 59.84,
+   "A": [
+    74,
+    123
+   ],
+   "B": [
+    74,
+    123
+   ],
+   "D": [
+    74,
+    123
+   ],
+   "bar": 59.84,
+   "diff_A": -0.323,
+   "diff_B": -0.323,
+   "diff_D": -0.323,
+   "bar_as_count_of_n_D": 73.6,
+   "bar_as_count_of_n_A": 73.6
+  },
+  {
+   "figure": "fig4",
+   "x0": 87.4,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd_pb",
+   "bar_raw": 58.2,
+   "A": [
+    72,
+    123
+   ],
+   "B": [
+    72,
+    123
+   ],
+   "D": [
+    72,
+    123
+   ],
+   "bar": 58.2,
+   "diff_A": -0.337,
+   "diff_B": -0.337,
+   "diff_D": -0.337,
+   "bar_as_count_of_n_D": 71.59,
+   "bar_as_count_of_n_A": 71.59
+  },
+  {
+   "figure": "fig4",
+   "x0": 102.7,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd",
+   "bar_raw": 55.96,
+   "A": [
+    61,
+    109
+   ],
+   "B": [
+    61,
+    109
+   ],
+   "D": [
+    61,
+    109
+   ],
+   "bar": 55.96,
+   "diff_A": -0.003,
+   "diff_B": -0.003,
+   "diff_D": -0.003,
+   "bar_as_count_of_n_D": 61.0,
+   "bar_as_count_of_n_A": 61.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 102.7,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd_pb",
+   "bar_raw": 54.13,
+   "A": [
+    59,
+    109
+   ],
+   "B": [
+    59,
+    109
+   ],
+   "D": [
+    59,
+    109
+   ],
+   "bar": 54.13,
+   "diff_A": 0.002,
+   "diff_B": 0.002,
+   "diff_D": 0.002,
+   "bar_as_count_of_n_D": 59.0,
+   "bar_as_count_of_n_A": 59.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 111.5,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd",
+   "bar_raw": 56.58,
+   "A": [
+    43,
+    76
+   ],
+   "B": [
+    43,
+    76
+   ],
+   "D": [
+    43,
+    76
+   ],
+   "bar": 56.58,
+   "diff_A": 0.001,
+   "diff_B": 0.001,
+   "diff_D": 0.001,
+   "bar_as_count_of_n_D": 43.0,
+   "bar_as_count_of_n_A": 43.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 111.5,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd_pb",
+   "bar_raw": 52.63,
+   "A": [
+    40,
+    76
+   ],
+   "B": [
+    40,
+    76
+   ],
+   "D": [
+    40,
+    76
+   ],
+   "bar": 52.63,
+   "diff_A": -0.002,
+   "diff_B": -0.002,
+   "diff_D": -0.002,
+   "bar_as_count_of_n_D": 40.0,
+   "bar_as_count_of_n_A": 40.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 120.3,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd",
+   "bar_raw": 64.76,
+   "A": [
+    80,
+    123
+   ],
+   "B": [
+    80,
+    123
+   ],
+   "D": [
+    80,
+    123
+   ],
+   "bar": 64.76,
+   "diff_A": -0.281,
+   "diff_B": -0.281,
+   "diff_D": -0.281,
+   "bar_as_count_of_n_D": 79.65,
+   "bar_as_count_of_n_A": 79.65
+  },
+  {
+   "figure": "fig4",
+   "x0": 120.3,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd_pb",
+   "bar_raw": 64.76,
+   "A": [
+    80,
+    123
+   ],
+   "B": [
+    80,
+    123
+   ],
+   "D": [
+    80,
+    123
+   ],
+   "bar": 64.76,
+   "diff_A": -0.281,
+   "diff_B": -0.281,
+   "diff_D": -0.281,
+   "bar_as_count_of_n_D": 79.65,
+   "bar_as_count_of_n_A": 79.65
+  },
+  {
+   "figure": "fig4",
+   "x0": 135.6,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd",
+   "bar_raw": 12.84,
+   "A": [
+    14,
+    109
+   ],
+   "B": [
+    14,
+    109
+   ],
+   "D": [
+    14,
+    109
+   ],
+   "bar": 12.84,
+   "diff_A": -0.004,
+   "diff_B": -0.004,
+   "diff_D": -0.004,
+   "bar_as_count_of_n_D": 14.0,
+   "bar_as_count_of_n_A": 14.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 135.6,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd_pb",
+   "bar_raw": 1.84,
+   "A": [
+    2,
+    109
+   ],
+   "B": [
+    2,
+    109
+   ],
+   "D": [
+    2,
+    109
+   ],
+   "bar": 1.84,
+   "diff_A": 0.005,
+   "diff_B": 0.005,
+   "diff_D": 0.005,
+   "bar_as_count_of_n_D": 2.01,
+   "bar_as_count_of_n_A": 2.01
+  },
+  {
+   "figure": "fig4",
+   "x0": 144.4,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd",
+   "bar_raw": 21.05,
+   "A": [
+    16,
+    76
+   ],
+   "B": [
+    16,
+    76
+   ],
+   "D": [
+    16,
+    76
+   ],
+   "bar": 21.05,
+   "diff_A": -0.003,
+   "diff_B": -0.003,
+   "diff_D": -0.003,
+   "bar_as_count_of_n_D": 16.0,
+   "bar_as_count_of_n_A": 16.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 144.4,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd_pb",
+   "bar_raw": 7.89,
+   "A": [
+    6,
+    76
+   ],
+   "B": [
+    6,
+    76
+   ],
+   "D": [
+    6,
+    76
+   ],
+   "bar": 7.89,
+   "diff_A": -0.005,
+   "diff_B": -0.005,
+   "diff_D": -0.005,
+   "bar_as_count_of_n_D": 6.0,
+   "bar_as_count_of_n_A": 6.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 153.2,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd",
+   "bar_raw": 24.59,
+   "A": [
+    30,
+    123
+   ],
+   "B": [
+    30,
+    123
+   ],
+   "D": [
+    30,
+    123
+   ],
+   "bar": 24.59,
+   "diff_A": 0.2,
+   "diff_B": 0.2,
+   "diff_D": 0.2,
+   "bar_as_count_of_n_D": 30.25,
+   "bar_as_count_of_n_A": 30.25
+  },
+  {
+   "figure": "fig4",
+   "x0": 153.2,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd_pb",
+   "bar_raw": 6.56,
+   "A": [
+    8,
+    123
+   ],
+   "B": [
+    8,
+    123
+   ],
+   "D": [
+    8,
+    123
+   ],
+   "bar": 6.56,
+   "diff_A": 0.056,
+   "diff_B": 0.056,
+   "diff_D": 0.056,
+   "bar_as_count_of_n_D": 8.07,
+   "bar_as_count_of_n_A": 8.07
+  },
+  {
+   "figure": "fig4",
+   "x0": 168.5,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd",
+   "bar_raw": 21.1,
+   "A": [
+    23,
+    109
+   ],
+   "B": [
+    23,
+    109
+   ],
+   "D": [
+    23,
+    109
+   ],
+   "bar": 21.1,
+   "diff_A": -0.001,
+   "diff_B": -0.001,
+   "diff_D": -0.001,
+   "bar_as_count_of_n_D": 23.0,
+   "bar_as_count_of_n_A": 23.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 168.5,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    109
+   ],
+   "B": [
+    0,
+    109
+   ],
+   "D": [
+    0,
+    109
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 177.3,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd",
+   "bar_raw": 21.05,
+   "A": [
+    16,
+    76
+   ],
+   "B": [
+    16,
+    76
+   ],
+   "D": [
+    16,
+    76
+   ],
+   "bar": 21.05,
+   "diff_A": -0.003,
+   "diff_B": -0.003,
+   "diff_D": -0.003,
+   "bar_as_count_of_n_D": 16.0,
+   "bar_as_count_of_n_A": 16.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 177.3,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd_pb",
+   "bar_raw": 3.95,
+   "A": [
+    3,
+    76
+   ],
+   "B": [
+    3,
+    76
+   ],
+   "D": [
+    3,
+    76
+   ],
+   "bar": 3.95,
+   "diff_A": 0.003,
+   "diff_B": 0.003,
+   "diff_D": 0.003,
+   "bar_as_count_of_n_D": 3.0,
+   "bar_as_count_of_n_A": 3.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 186.1,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd",
+   "bar_raw": 22.95,
+   "A": [
+    28,
+    123
+   ],
+   "B": [
+    28,
+    123
+   ],
+   "D": [
+    28,
+    123
+   ],
+   "bar": 22.95,
+   "diff_A": 0.186,
+   "diff_B": 0.186,
+   "diff_D": 0.186,
+   "bar_as_count_of_n_D": 28.23,
+   "bar_as_count_of_n_A": 28.23
+  },
+  {
+   "figure": "fig4",
+   "x0": 186.1,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd_pb",
+   "bar_raw": 2.46,
+   "A": [
+    3,
+    123
+   ],
+   "B": [
+    3,
+    123
+   ],
+   "D": [
+    3,
+    123
+   ],
+   "bar": 2.46,
+   "diff_A": 0.021,
+   "diff_B": 0.021,
+   "diff_D": 0.021,
+   "bar_as_count_of_n_D": 3.03,
+   "bar_as_count_of_n_A": 3.03
+  },
+  {
+   "figure": "fig4",
+   "x0": 201.4,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd",
+   "bar_raw": 14.68,
+   "A": [
+    16,
+    109
+   ],
+   "B": [
+    16,
+    109
+   ],
+   "D": [
+    16,
+    109
+   ],
+   "bar": 14.68,
+   "diff_A": 0.001,
+   "diff_B": 0.001,
+   "diff_D": 0.001,
+   "bar_as_count_of_n_D": 16.0,
+   "bar_as_count_of_n_A": 16.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 201.4,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.92,
+   "A": [
+    1,
+    109
+   ],
+   "B": [
+    1,
+    109
+   ],
+   "D": [
+    1,
+    109
+   ],
+   "bar": 0.92,
+   "diff_A": 0.003,
+   "diff_B": 0.003,
+   "diff_D": 0.003,
+   "bar_as_count_of_n_D": 1.0,
+   "bar_as_count_of_n_A": 1.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 210.2,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd",
+   "bar_raw": 45.33,
+   "A": [
+    34,
+    76
+   ],
+   "B": [
+    34,
+    76
+   ],
+   "D": [
+    34,
+    75
+   ],
+   "bar": 45.33,
+   "diff_A": 0.593,
+   "diff_B": 0.593,
+   "diff_D": -0.003,
+   "bar_as_count_of_n_D": 34.0,
+   "bar_as_count_of_n_A": 34.45
+  },
+  {
+   "figure": "fig4",
+   "x0": 210.2,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd_pb",
+   "bar_raw": 10.67,
+   "A": [
+    9,
+    76
+   ],
+   "B": [
+    9,
+    76
+   ],
+   "D": [
+    9,
+    75
+   ],
+   "bar": 10.67,
+   "diff_A": -1.172,
+   "diff_B": -1.172,
+   "diff_D": -1.33,
+   "bar_as_count_of_n_D": 8.0,
+   "bar_as_count_of_n_A": 8.11
+  },
+  {
+   "figure": "fig4",
+   "x0": 218.9,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd",
+   "bar_raw": 54.1,
+   "A": [
+    67,
+    123
+   ],
+   "B": [
+    67,
+    123
+   ],
+   "D": [
+    67,
+    123
+   ],
+   "bar": 54.1,
+   "diff_A": -0.372,
+   "diff_B": -0.372,
+   "diff_D": -0.372,
+   "bar_as_count_of_n_D": 66.54,
+   "bar_as_count_of_n_A": 66.54
+  },
+  {
+   "figure": "fig4",
+   "x0": 218.9,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd_pb",
+   "bar_raw": 23.77,
+   "A": [
+    29,
+    123
+   ],
+   "B": [
+    29,
+    123
+   ],
+   "D": [
+    29,
+    123
+   ],
+   "bar": 23.77,
+   "diff_A": 0.193,
+   "diff_B": 0.193,
+   "diff_D": 0.193,
+   "bar_as_count_of_n_D": 29.24,
+   "bar_as_count_of_n_A": 29.24
+  },
+  {
+   "figure": "fig4",
+   "x0": 234.3,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    109
+   ],
+   "B": [
+    0,
+    109
+   ],
+   "D": [
+    0,
+    108
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 234.3,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    109
+   ],
+   "B": [
+    0,
+    109
+   ],
+   "D": [
+    0,
+    108
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 243.1,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd",
+   "bar_raw": 1.31,
+   "A": [
+    1,
+    76
+   ],
+   "B": [
+    1,
+    76
+   ],
+   "D": [
+    1,
+    76
+   ],
+   "bar": 1.31,
+   "diff_A": -0.006,
+   "diff_B": -0.006,
+   "diff_D": -0.006,
+   "bar_as_count_of_n_D": 1.0,
+   "bar_as_count_of_n_A": 1.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 243.1,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    76
+   ],
+   "B": [
+    0,
+    76
+   ],
+   "D": [
+    0,
+    76
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 251.8,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd",
+   "bar_raw": 4.1,
+   "A": [
+    5,
+    123
+   ],
+   "B": [
+    5,
+    123
+   ],
+   "D": [
+    5,
+    123
+   ],
+   "bar": 4.1,
+   "diff_A": 0.035,
+   "diff_B": 0.035,
+   "diff_D": 0.035,
+   "bar_as_count_of_n_D": 5.04,
+   "bar_as_count_of_n_A": 5.04
+  },
+  {
+   "figure": "fig4",
+   "x0": 251.8,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd_pb",
+   "bar_raw": null,
+   "A": [
+    0,
+    123
+   ],
+   "B": [
+    0,
+    123
+   ],
+   "D": [
+    0,
+    123
+   ],
+   "bar": null
+  },
+  {
+   "figure": "fig4",
+   "x0": 267.2,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd",
+   "bar_raw": 1.84,
+   "A": [
+    2,
+    109
+   ],
+   "B": [
+    2,
+    109
+   ],
+   "D": [
+    2,
+    109
+   ],
+   "bar": 1.84,
+   "diff_A": 0.005,
+   "diff_B": 0.005,
+   "diff_D": 0.005,
+   "bar_as_count_of_n_D": 2.01,
+   "bar_as_count_of_n_A": 2.01
+  },
+  {
+   "figure": "fig4",
+   "x0": 267.2,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_low",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    109
+   ],
+   "B": [
+    0,
+    109
+   ],
+   "D": [
+    0,
+    109
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 276.0,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd",
+   "bar_raw": 13.16,
+   "A": [
+    10,
+    76
+   ],
+   "B": [
+    10,
+    76
+   ],
+   "D": [
+    10,
+    76
+   ],
+   "bar": 13.16,
+   "diff_A": 0.002,
+   "diff_B": 0.002,
+   "diff_D": 0.002,
+   "bar_as_count_of_n_D": 10.0,
+   "bar_as_count_of_n_A": 10.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 276.0,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_mid",
+   "metric": "rmsd_pb",
+   "bar_raw": 1.31,
+   "A": [
+    1,
+    76
+   ],
+   "B": [
+    1,
+    76
+   ],
+   "D": [
+    1,
+    76
+   ],
+   "bar": 1.31,
+   "diff_A": -0.006,
+   "diff_B": -0.006,
+   "diff_D": -0.006,
+   "bar_as_count_of_n_D": 1.0,
+   "bar_as_count_of_n_A": 1.0
+  },
+  {
+   "figure": "fig4",
+   "x0": 284.7,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd",
+   "bar_raw": 30.33,
+   "A": [
+    37,
+    123
+   ],
+   "B": [
+    37,
+    123
+   ],
+   "D": [
+    37,
+    123
+   ],
+   "bar": 30.33,
+   "diff_A": 0.249,
+   "diff_B": 0.249,
+   "diff_D": 0.249,
+   "bar_as_count_of_n_D": 37.31,
+   "bar_as_count_of_n_A": 37.31
+  },
+  {
+   "figure": "fig4",
+   "x0": 284.7,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "id_high",
+   "metric": "rmsd_pb",
+   "bar_raw": 7.38,
+   "A": [
+    9,
+    123
+   ],
+   "B": [
+    9,
+    123
+   ],
+   "D": [
+    9,
+    123
+   ],
+   "bar": 7.38,
+   "diff_A": 0.063,
+   "diff_B": 0.063,
+   "diff_D": 0.063,
+   "bar_as_count_of_n_D": 9.08,
+   "bar_as_count_of_n_A": 9.08
+  },
+  {
+   "figure": "fig5",
+   "x0": 342.9,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 58.36,
+   "A": [
+    179,
+    308
+   ],
+   "B": [
+    179,
+    308
+   ],
+   "D": [
+    179,
+    306
+   ],
+   "bar": 58.36,
+   "diff_A": 0.243,
+   "diff_B": 0.243,
+   "diff_D": -0.137,
+   "bar_as_count_of_n_D": 178.58,
+   "bar_as_count_of_n_A": 179.75
+  },
+  {
+   "figure": "fig5",
+   "x0": 342.9,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 54.75,
+   "A": [
+    168,
+    308
+   ],
+   "B": [
+    168,
+    308
+   ],
+   "D": [
+    168,
+    306
+   ],
+   "bar": 54.75,
+   "diff_A": 0.205,
+   "diff_B": 0.205,
+   "diff_D": -0.152,
+   "bar_as_count_of_n_D": 167.53,
+   "bar_as_count_of_n_A": 168.63
+  },
+  {
+   "figure": "fig5",
+   "x0": 356.1,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 55.7,
+   "A": [
+    167,
+    308
+   ],
+   "B": [
+    167,
+    308
+   ],
+   "D": [
+    167,
+    299
+   ],
+   "bar": 55.7,
+   "diff_A": 1.479,
+   "diff_B": 1.479,
+   "diff_D": -0.153,
+   "bar_as_count_of_n_D": 166.54,
+   "bar_as_count_of_n_A": 171.56
+  },
+  {
+   "figure": "fig5",
+   "x0": 356.1,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 48.66,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    146,
+    308
+   ],
+   "D": [
+    146,
+    299
+   ],
+   "bar": 48.66,
+   "diff_A": 48.66,
+   "diff_B": 1.257,
+   "diff_D": -0.169,
+   "bar_as_count_of_n_D": 145.49,
+   "bar_as_count_of_n_A": 149.87
+  },
+  {
+   "figure": "fig5",
+   "x0": 375.8,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 59.61,
+   "A": [
+    184,
+    308
+   ],
+   "B": [
+    184,
+    308
+   ],
+   "D": [
+    184,
+    308
+   ],
+   "bar": 59.61,
+   "diff_A": -0.13,
+   "diff_B": -0.13,
+   "diff_D": -0.13,
+   "bar_as_count_of_n_D": 183.6,
+   "bar_as_count_of_n_A": 183.6
+  },
+  {
+   "figure": "fig5",
+   "x0": 375.8,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 57.98,
+   "A": [
+    179,
+    308
+   ],
+   "B": [
+    179,
+    308
+   ],
+   "D": [
+    179,
+    308
+   ],
+   "bar": 57.98,
+   "diff_A": -0.137,
+   "diff_B": -0.137,
+   "diff_D": -0.137,
+   "bar_as_count_of_n_D": 178.58,
+   "bar_as_count_of_n_A": 178.58
+  },
+  {
+   "figure": "fig5",
+   "x0": 388.9,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 56.0,
+   "A": [
+    169,
+    308
+   ],
+   "B": [
+    169,
+    308
+   ],
+   "D": [
+    169,
+    301
+   ],
+   "bar": 56.0,
+   "diff_A": 1.13,
+   "diff_B": 1.13,
+   "diff_D": -0.146,
+   "bar_as_count_of_n_D": 168.56,
+   "bar_as_count_of_n_A": 172.48
+  },
+  {
+   "figure": "fig5",
+   "x0": 388.9,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 49.33,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    149,
+    308
+   ],
+   "D": [
+    149,
+    301
+   ],
+   "bar": 49.33,
+   "diff_A": 49.33,
+   "diff_B": 0.953,
+   "diff_D": -0.172,
+   "bar_as_count_of_n_D": 148.48,
+   "bar_as_count_of_n_A": 151.94
+  },
+  {
+   "figure": "fig5",
+   "x0": 408.7,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 19.55,
+   "A": [
+    60,
+    308
+   ],
+   "B": [
+    60,
+    308
+   ],
+   "D": [
+    60,
+    308
+   ],
+   "bar": 19.55,
+   "diff_A": 0.069,
+   "diff_B": 0.069,
+   "diff_D": 0.069,
+   "bar_as_count_of_n_D": 60.21,
+   "bar_as_count_of_n_A": 60.21
+  },
+  {
+   "figure": "fig5",
+   "x0": 408.7,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 5.21,
+   "A": [
+    16,
+    308
+   ],
+   "B": [
+    16,
+    308
+   ],
+   "D": [
+    16,
+    308
+   ],
+   "bar": 5.21,
+   "diff_A": 0.015,
+   "diff_B": 0.015,
+   "diff_D": 0.015,
+   "bar_as_count_of_n_D": 16.05,
+   "bar_as_count_of_n_A": 16.05
+  },
+  {
+   "figure": "fig5",
+   "x0": 421.8,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 21.33,
+   "A": [
+    64,
+    308
+   ],
+   "B": [
+    64,
+    308
+   ],
+   "D": [
+    64,
+    301
+   ],
+   "bar": 21.33,
+   "diff_A": 0.551,
+   "diff_B": 0.551,
+   "diff_D": 0.068,
+   "bar_as_count_of_n_D": 64.2,
+   "bar_as_count_of_n_A": 65.7
+  },
+  {
+   "figure": "fig5",
+   "x0": 421.8,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 14.0,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    42,
+    308
+   ],
+   "D": [
+    42,
+    301
+   ],
+   "bar": 14.0,
+   "diff_A": 14.0,
+   "diff_B": 0.364,
+   "diff_D": 0.047,
+   "bar_as_count_of_n_D": 42.14,
+   "bar_as_count_of_n_A": 43.12
+  },
+  {
+   "figure": "fig5",
+   "x0": 441.6,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 21.82,
+   "A": [
+    67,
+    308
+   ],
+   "B": [
+    67,
+    308
+   ],
+   "D": [
+    67,
+    308
+   ],
+   "bar": 21.82,
+   "diff_A": 0.067,
+   "diff_B": 0.067,
+   "diff_D": 0.067,
+   "bar_as_count_of_n_D": 67.21,
+   "bar_as_count_of_n_A": 67.21
+  },
+  {
+   "figure": "fig5",
+   "x0": 441.6,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 1.95,
+   "A": [
+    6,
+    308
+   ],
+   "B": [
+    6,
+    308
+   ],
+   "D": [
+    6,
+    308
+   ],
+   "bar": 1.95,
+   "diff_A": 0.002,
+   "diff_B": 0.002,
+   "diff_D": 0.002,
+   "bar_as_count_of_n_D": 6.01,
+   "bar_as_count_of_n_A": 6.01
+  },
+  {
+   "figure": "fig5",
+   "x0": 454.7,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 29.0,
+   "A": [
+    87,
+    308
+   ],
+   "B": [
+    87,
+    308
+   ],
+   "D": [
+    87,
+    301
+   ],
+   "bar": 29.0,
+   "diff_A": 0.753,
+   "diff_B": 0.753,
+   "diff_D": 0.096,
+   "bar_as_count_of_n_D": 87.29,
+   "bar_as_count_of_n_A": 89.32
+  },
+  {
+   "figure": "fig5",
+   "x0": 454.7,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 17.67,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    53,
+    308
+   ],
+   "D": [
+    53,
+    301
+   ],
+   "bar": 17.67,
+   "diff_A": 17.67,
+   "diff_B": 0.462,
+   "diff_D": 0.062,
+   "bar_as_count_of_n_D": 53.19,
+   "bar_as_count_of_n_A": 54.42
+  },
+  {
+   "figure": "fig5",
+   "x0": 474.4,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 37.91,
+   "A": [
+    117,
+    308
+   ],
+   "B": [
+    117,
+    308
+   ],
+   "D": [
+    117,
+    307
+   ],
+   "bar": 37.91,
+   "diff_A": -0.077,
+   "diff_B": -0.077,
+   "diff_D": -0.201,
+   "bar_as_count_of_n_D": 116.38,
+   "bar_as_count_of_n_A": 116.76
+  },
+  {
+   "figure": "fig5",
+   "x0": 474.4,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 12.42,
+   "A": [
+    39,
+    308
+   ],
+   "B": [
+    39,
+    308
+   ],
+   "D": [
+    39,
+    307
+   ],
+   "bar": 12.42,
+   "diff_A": -0.242,
+   "diff_B": -0.242,
+   "diff_D": -0.284,
+   "bar_as_count_of_n_D": 38.13,
+   "bar_as_count_of_n_A": 38.25
+  },
+  {
+   "figure": "fig5",
+   "x0": 487.6,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 40.47,
+   "A": [
+    122,
+    308
+   ],
+   "B": [
+    122,
+    308
+   ],
+   "D": [
+    122,
+    300
+   ],
+   "bar": 40.47,
+   "diff_A": 0.86,
+   "diff_B": 0.86,
+   "diff_D": -0.197,
+   "bar_as_count_of_n_D": 121.41,
+   "bar_as_count_of_n_A": 124.65
+  },
+  {
+   "figure": "fig5",
+   "x0": 487.6,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 35.45,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    107,
+    308
+   ],
+   "D": [
+    107,
+    300
+   ],
+   "bar": 35.45,
+   "diff_A": 35.45,
+   "diff_B": 0.71,
+   "diff_D": -0.217,
+   "bar_as_count_of_n_D": 106.35,
+   "bar_as_count_of_n_A": 109.19
+  },
+  {
+   "figure": "fig5",
+   "x0": 507.3,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 1.96,
+   "A": [
+    6,
+    308
+   ],
+   "B": [
+    6,
+    308
+   ],
+   "D": [
+    6,
+    307
+   ],
+   "bar": 1.96,
+   "diff_A": 0.012,
+   "diff_B": 0.012,
+   "diff_D": 0.006,
+   "bar_as_count_of_n_D": 6.02,
+   "bar_as_count_of_n_A": 6.04
+  },
+  {
+   "figure": "fig5",
+   "x0": 507.3,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    0,
+    308
+   ],
+   "D": [
+    0,
+    307
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "fig5",
+   "x0": 520.5,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 5.37,
+   "A": [
+    17,
+    308
+   ],
+   "B": [
+    17,
+    308
+   ],
+   "D": [
+    17,
+    299
+   ],
+   "bar": 5.37,
+   "diff_A": -0.149,
+   "diff_B": -0.149,
+   "diff_D": -0.316,
+   "bar_as_count_of_n_D": 16.06,
+   "bar_as_count_of_n_A": 16.54
+  },
+  {
+   "figure": "fig5",
+   "x0": 520.5,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 4.7,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    15,
+    308
+   ],
+   "D": [
+    15,
+    299
+   ],
+   "bar": 4.7,
+   "diff_A": 4.7,
+   "diff_B": -0.17,
+   "diff_D": -0.317,
+   "bar_as_count_of_n_D": 14.05,
+   "bar_as_count_of_n_A": 14.48
+  },
+  {
+   "figure": "fig5",
+   "x0": 540.2,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 15.96,
+   "A": [
+    49,
+    308
+   ],
+   "B": [
+    49,
+    308
+   ],
+   "D": [
+    49,
+    308
+   ],
+   "bar": 15.96,
+   "diff_A": 0.051,
+   "diff_B": 0.051,
+   "diff_D": 0.051,
+   "bar_as_count_of_n_D": 49.16,
+   "bar_as_count_of_n_A": 49.16
+  },
+  {
+   "figure": "fig5",
+   "x0": 540.2,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 3.26,
+   "A": [
+    10,
+    308
+   ],
+   "B": [
+    10,
+    308
+   ],
+   "D": [
+    10,
+    308
+   ],
+   "bar": 3.26,
+   "diff_A": 0.013,
+   "diff_B": 0.013,
+   "diff_D": 0.013,
+   "bar_as_count_of_n_D": 10.04,
+   "bar_as_count_of_n_A": 10.04
+  },
+  {
+   "figure": "fig5",
+   "x0": 553.4,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd",
+   "bar_raw": 22.07,
+   "A": [
+    66,
+    308
+   ],
+   "B": [
+    66,
+    308
+   ],
+   "D": [
+    66,
+    300
+   ],
+   "bar": 22.07,
+   "diff_A": 0.641,
+   "diff_B": 0.641,
+   "diff_D": 0.07,
+   "bar_as_count_of_n_D": 66.21,
+   "bar_as_count_of_n_A": 67.98
+  },
+  {
+   "figure": "fig5",
+   "x0": 553.4,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "energy minimization",
+   "subset": "all",
+   "metric": "rmsd_pb",
+   "bar_raw": 12.71,
+   "A": [
+    0,
+    308
+   ],
+   "B": [
+    38,
+    308
+   ],
+   "D": [
+    38,
+    300
+   ],
+   "bar": 12.71,
+   "diff_A": 12.71,
+   "diff_B": 0.372,
+   "diff_D": 0.043,
+   "bar_as_count_of_n_D": 38.13,
+   "bar_as_count_of_n_A": 39.15
+  },
+  {
+   "figure": "figS4",
+   "x0": 181.9,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 57.86,
+   "A": [
+    93,
+    161
+   ],
+   "B": [
+    93,
+    161
+   ],
+   "D": [
+    93,
+    160
+   ],
+   "bar": 57.86,
+   "diff_A": 0.096,
+   "diff_B": 0.096,
+   "diff_D": -0.265,
+   "bar_as_count_of_n_D": 92.58,
+   "bar_as_count_of_n_A": 93.15
+  },
+  {
+   "figure": "figS4",
+   "x0": 181.9,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 55.97,
+   "A": [
+    90,
+    161
+   ],
+   "B": [
+    90,
+    161
+   ],
+   "D": [
+    90,
+    160
+   ],
+   "bar": 55.97,
+   "diff_A": 0.069,
+   "diff_B": 0.069,
+   "diff_D": -0.28,
+   "bar_as_count_of_n_D": 89.55,
+   "bar_as_count_of_n_A": 90.11
+  },
+  {
+   "figure": "figS4",
+   "x0": 198.3,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 58.9,
+   "A": [
+    86,
+    147
+   ],
+   "B": [
+    86,
+    147
+   ],
+   "D": [
+    86,
+    146
+   ],
+   "bar": 58.9,
+   "diff_A": 0.397,
+   "diff_B": 0.397,
+   "diff_D": -0.004,
+   "bar_as_count_of_n_D": 85.99,
+   "bar_as_count_of_n_A": 86.58
+  },
+  {
+   "figure": "figS4",
+   "x0": 198.3,
+   "method": "gold",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 53.43,
+   "A": [
+    78,
+    147
+   ],
+   "B": [
+    78,
+    147
+   ],
+   "D": [
+    78,
+    146
+   ],
+   "bar": 53.43,
+   "diff_A": 0.369,
+   "diff_B": 0.369,
+   "diff_D": 0.005,
+   "bar_as_count_of_n_D": 78.01,
+   "bar_as_count_of_n_A": 78.54
+  },
+  {
+   "figure": "figS4",
+   "x0": 222.9,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 55.0,
+   "A": [
+    89,
+    161
+   ],
+   "B": [
+    89,
+    161
+   ],
+   "D": [
+    89,
+    161
+   ],
+   "bar": 55.0,
+   "diff_A": -0.28,
+   "diff_B": -0.28,
+   "diff_D": -0.28,
+   "bar_as_count_of_n_D": 88.55,
+   "bar_as_count_of_n_A": 88.55
+  },
+  {
+   "figure": "figS4",
+   "x0": 222.9,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 53.75,
+   "A": [
+    87,
+    161
+   ],
+   "B": [
+    87,
+    161
+   ],
+   "D": [
+    87,
+    161
+   ],
+   "bar": 53.75,
+   "diff_A": -0.287,
+   "diff_B": -0.287,
+   "diff_D": -0.287,
+   "bar_as_count_of_n_D": 86.54,
+   "bar_as_count_of_n_A": 86.54
+  },
+  {
+   "figure": "figS4",
+   "x0": 239.3,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 64.62,
+   "A": [
+    95,
+    147
+   ],
+   "B": [
+    95,
+    147
+   ],
+   "D": [
+    95,
+    147
+   ],
+   "bar": 64.62,
+   "diff_A": -0.006,
+   "diff_B": -0.006,
+   "diff_D": -0.006,
+   "bar_as_count_of_n_D": 94.99,
+   "bar_as_count_of_n_A": 94.99
+  },
+  {
+   "figure": "figS4",
+   "x0": 239.3,
+   "method": "vina",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 62.58,
+   "A": [
+    92,
+    147
+   ],
+   "B": [
+    92,
+    147
+   ],
+   "D": [
+    92,
+    147
+   ],
+   "bar": 62.58,
+   "diff_A": -0.005,
+   "diff_B": -0.005,
+   "diff_D": -0.005,
+   "bar_as_count_of_n_D": 91.99,
+   "bar_as_count_of_n_A": 91.99
+  },
+  {
+   "figure": "figS4",
+   "x0": 263.9,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 20.0,
+   "A": [
+    32,
+    161
+   ],
+   "B": [
+    32,
+    161
+   ],
+   "D": [
+    32,
+    161
+   ],
+   "bar": 20.0,
+   "diff_A": 0.124,
+   "diff_B": 0.124,
+   "diff_D": 0.124,
+   "bar_as_count_of_n_D": 32.2,
+   "bar_as_count_of_n_A": 32.2
+  },
+  {
+   "figure": "figS4",
+   "x0": 263.9,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 7.5,
+   "A": [
+    12,
+    161
+   ],
+   "B": [
+    12,
+    161
+   ],
+   "D": [
+    12,
+    161
+   ],
+   "bar": 7.5,
+   "diff_A": 0.047,
+   "diff_B": 0.047,
+   "diff_D": 0.047,
+   "bar_as_count_of_n_D": 12.07,
+   "bar_as_count_of_n_A": 12.07
+  },
+  {
+   "figure": "figS4",
+   "x0": 280.3,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 19.05,
+   "A": [
+    28,
+    147
+   ],
+   "B": [
+    28,
+    147
+   ],
+   "D": [
+    28,
+    147
+   ],
+   "bar": 19.05,
+   "diff_A": 0.002,
+   "diff_B": 0.002,
+   "diff_D": 0.002,
+   "bar_as_count_of_n_D": 28.0,
+   "bar_as_count_of_n_A": 28.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 280.3,
+   "method": "deepdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 2.72,
+   "A": [
+    4,
+    147
+   ],
+   "B": [
+    4,
+    147
+   ],
+   "D": [
+    4,
+    147
+   ],
+   "bar": 2.72,
+   "diff_A": -0.001,
+   "diff_B": -0.001,
+   "diff_D": -0.001,
+   "bar_as_count_of_n_D": 4.0,
+   "bar_as_count_of_n_A": 4.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 305.0,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 25.62,
+   "A": [
+    41,
+    161
+   ],
+   "B": [
+    41,
+    161
+   ],
+   "D": [
+    41,
+    161
+   ],
+   "bar": 25.62,
+   "diff_A": 0.154,
+   "diff_B": 0.154,
+   "diff_D": 0.154,
+   "bar_as_count_of_n_D": 41.25,
+   "bar_as_count_of_n_A": 41.25
+  },
+  {
+   "figure": "figS4",
+   "x0": 305.0,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 2.5,
+   "A": [
+    4,
+    161
+   ],
+   "B": [
+    4,
+    161
+   ],
+   "D": [
+    4,
+    161
+   ],
+   "bar": 2.5,
+   "diff_A": 0.016,
+   "diff_B": 0.016,
+   "diff_D": 0.016,
+   "bar_as_count_of_n_D": 4.03,
+   "bar_as_count_of_n_A": 4.03
+  },
+  {
+   "figure": "figS4",
+   "x0": 321.4,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 17.69,
+   "A": [
+    26,
+    147
+   ],
+   "B": [
+    26,
+    147
+   ],
+   "D": [
+    26,
+    147
+   ],
+   "bar": 17.69,
+   "diff_A": 0.003,
+   "diff_B": 0.003,
+   "diff_D": 0.003,
+   "bar_as_count_of_n_D": 26.0,
+   "bar_as_count_of_n_A": 26.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 321.4,
+   "method": "unimol",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 1.36,
+   "A": [
+    2,
+    147
+   ],
+   "B": [
+    2,
+    147
+   ],
+   "D": [
+    2,
+    147
+   ],
+   "bar": 1.36,
+   "diff_A": -0.001,
+   "diff_B": -0.001,
+   "diff_D": -0.001,
+   "bar_as_count_of_n_D": 2.0,
+   "bar_as_count_of_n_A": 2.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 346.0,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 45.91,
+   "A": [
+    74,
+    161
+   ],
+   "B": [
+    74,
+    161
+   ],
+   "D": [
+    74,
+    160
+   ],
+   "bar": 45.91,
+   "diff_A": -0.053,
+   "diff_B": -0.053,
+   "diff_D": -0.34,
+   "bar_as_count_of_n_D": 73.46,
+   "bar_as_count_of_n_A": 73.92
+  },
+  {
+   "figure": "figS4",
+   "x0": 346.0,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 16.98,
+   "A": [
+    27,
+    161
+   ],
+   "B": [
+    27,
+    161
+   ],
+   "D": [
+    27,
+    160
+   ],
+   "bar": 16.98,
+   "diff_A": 0.21,
+   "diff_B": 0.21,
+   "diff_D": 0.105,
+   "bar_as_count_of_n_D": 27.17,
+   "bar_as_count_of_n_A": 27.34
+  },
+  {
+   "figure": "figS4",
+   "x0": 362.4,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 29.25,
+   "A": [
+    43,
+    147
+   ],
+   "B": [
+    43,
+    147
+   ],
+   "D": [
+    43,
+    147
+   ],
+   "bar": 29.25,
+   "diff_A": -0.002,
+   "diff_B": -0.002,
+   "diff_D": -0.002,
+   "bar_as_count_of_n_D": 43.0,
+   "bar_as_count_of_n_A": 43.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 362.4,
+   "method": "diffdock",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 7.48,
+   "A": [
+    12,
+    147
+   ],
+   "B": [
+    12,
+    147
+   ],
+   "D": [
+    12,
+    147
+   ],
+   "bar": 7.48,
+   "diff_A": -0.683,
+   "diff_B": -0.683,
+   "diff_D": -0.683,
+   "bar_as_count_of_n_D": 11.0,
+   "bar_as_count_of_n_A": 11.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 387.0,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 2.5,
+   "A": [
+    4,
+    161
+   ],
+   "B": [
+    4,
+    161
+   ],
+   "D": [
+    4,
+    161
+   ],
+   "bar": 2.5,
+   "diff_A": 0.016,
+   "diff_B": 0.016,
+   "diff_D": 0.016,
+   "bar_as_count_of_n_D": 4.03,
+   "bar_as_count_of_n_A": 4.03
+  },
+  {
+   "figure": "figS4",
+   "x0": 387.0,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    161
+   ],
+   "B": [
+    0,
+    161
+   ],
+   "D": [
+    0,
+    161
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 403.4,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 1.37,
+   "A": [
+    2,
+    147
+   ],
+   "B": [
+    2,
+    147
+   ],
+   "D": [
+    2,
+    146
+   ],
+   "bar": 1.37,
+   "diff_A": 0.009,
+   "diff_B": 0.009,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 2.0,
+   "bar_as_count_of_n_A": 2.01
+  },
+  {
+   "figure": "figS4",
+   "x0": 403.4,
+   "method": "equibind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 0.0,
+   "A": [
+    0,
+    147
+   ],
+   "B": [
+    0,
+    147
+   ],
+   "D": [
+    0,
+    146
+   ],
+   "bar": 0.0,
+   "diff_A": 0.0,
+   "diff_B": 0.0,
+   "diff_D": 0.0,
+   "bar_as_count_of_n_D": 0.0,
+   "bar_as_count_of_n_A": 0.0
+  },
+  {
+   "figure": "figS4",
+   "x0": 428.0,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 20.0,
+   "A": [
+    32,
+    161
+   ],
+   "B": [
+    32,
+    161
+   ],
+   "D": [
+    32,
+    161
+   ],
+   "bar": 20.0,
+   "diff_A": 0.124,
+   "diff_B": 0.124,
+   "diff_D": 0.124,
+   "bar_as_count_of_n_D": 32.2,
+   "bar_as_count_of_n_A": 32.2
+  },
+  {
+   "figure": "figS4",
+   "x0": 428.0,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "no_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 5.0,
+   "A": [
+    8,
+    161
+   ],
+   "B": [
+    8,
+    161
+   ],
+   "D": [
+    8,
+    161
+   ],
+   "bar": 5.0,
+   "diff_A": 0.031,
+   "diff_B": 0.031,
+   "diff_D": 0.031,
+   "bar_as_count_of_n_D": 8.05,
+   "bar_as_count_of_n_A": 8.05
+  },
+  {
+   "figure": "figS4",
+   "x0": 444.5,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd",
+   "bar_raw": 11.56,
+   "A": [
+    17,
+    147
+   ],
+   "B": [
+    17,
+    147
+   ],
+   "D": [
+    17,
+    147
+   ],
+   "bar": 11.56,
+   "diff_A": -0.005,
+   "diff_B": -0.005,
+   "diff_D": -0.005,
+   "bar_as_count_of_n_D": 16.99,
+   "bar_as_count_of_n_A": 16.99
+  },
+  {
+   "figure": "figS4",
+   "x0": 444.5,
+   "method": "tankbind",
+   "dataset": "posebuster",
+   "post": "none",
+   "subset": "has_cofactor",
+   "metric": "rmsd_pb",
+   "bar_raw": 1.36,
+   "A": [
+    2,
+    147
+   ],
+   "B": [
+    2,
+    147
+   ],
+   "D": [
+    2,
+    147
+   ],
+   "bar": 1.36,
+   "diff_A": -0.001,
+   "diff_B": -0.001,
+   "diff_D": -0.001,
+   "bar_as_count_of_n_D": 2.0,
+   "bar_as_count_of_n_A": 2.0
+  }
+ ]
+}

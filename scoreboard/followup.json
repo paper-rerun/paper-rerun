@@ -43,6 +43,13 @@
  },
  {
   "kind": "Issue",
+  "paper": "PoseBusters",
+  "repository": "maabuu/posebusters",
+  "ask": "Whether the planarity tests were run on the energy-minimised poses, since both columns are empty for every minimised run in the deposited CSV and Fig. 5's solid bars cannot be checked against it; which denominator the figures use for ligands that failed to load; whether the CSV came from the same run as the figures, since several printed labels are not reachable from 308 cases; and whether the list of the 308 benchmark cases could go into the Zenodo record instead of an issue attachment. Smaller: the supplementary caption whose arithmetic needs the 428-case set, and the Astex set called 81 cases in two places and 85 in three.",
+  "status": "ready"
+ },
+ {
+  "kind": "Issue",
   "paper": "DES-SN5YR",
   "repository": "des-science/DES-SN5YR",
   "ask": "Whether a longer chain than lcdm_SN+planck_emcee.txt (600 steps plus a 100-step resume, not converged) was used for the LCDM + Planck row of Table 2; which burn-in the table used, since about 40% reproduces it; which count N_samples/tau > 50 refers to. Smaller: the opposite Delta signs in Table 3, the 1828 supernovae in the SN + BAO + 3x2pt runs, and the README describing the BAO rows as emcee.",

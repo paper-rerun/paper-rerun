@@ -1,0 +1,44 @@
+<p>The protein-ligand complexes of the Astex Diverse set and the&nbsp;PoseBusters Benchmark set&nbsp;as described in the paper&nbsp;"PoseBusters: AI-based docking methods fail to generate&nbsp;physically valid poses or generalise to novel sequences" [1] with associated code at&nbsp;https://github.com/maabuu/posebusters</p>
+<p>All protein-ligand complexes were originally submitted to the&nbsp;Protein Data Bank (PDB)&nbsp;[2]. The Astex Diverse set was curated&nbsp;by Hartshorn et al. [3]&nbsp;and contains 85 cases. The PoseBusters&nbsp;Benchmark set was curated by us using the PDB and contains 428&nbsp;cases.&nbsp;All complexes were downloaded from the PDB as MMTF [4]&nbsp;files and processed with PyMOL [5].&nbsp;</p>
+<p><strong>Note:&nbsp;</strong>During peer review we learned that some of the 428 structures contain crystal contacts (e.g. 5S8I_2LY). For the journal paper the results are reported on a subset containing 308 structures. The IDs for this subset can be downloaded here:&nbsp;<a href="https://github.com/maabuu/posebusters/files/14516485/posebusters_pdb_ccd_ids.txt">PoseBusters 308 identifiers</a></p>
+<p><br><strong>Paper Abstract:</strong><br>The last few years have seen the development of numerous deep learning-based protein-ligand docking methods. They offer huge promise in terms of speed and accuracy. However, despite claims of state-of the-art performance in terms of crystallographic root-mean-square deviation (RMSD), upon closer inspection, it has become apparent that they often produce physically implausible molecular structures. It is therefore not sufficient to evaluate these methods solely by RMSD to a native binding mode. It is vital, particularly for deep learning-based methods, that they are also evaluated on steric and energetic criteria. We present PoseBusters, a Python package that performs a series of standard quality checks using the well-established cheminformatics toolkit RDKit. The PoseBusters test suite validates chemical and geometric consistency of a ligand including its stereochemistry, and the physical plausibility of intra- and intermolecular measurements such as the planarity of aromatic rings, standard bond lengths, and protein ligand clashes. Only methods that both pass these checks and predict native-like binding modes should be classed as having &ldquo;state-of-the-art&rdquo; performance. We use PoseBusters to compare five deep learning based docking methods (DeepDock, DiffDock, EquiBind, TankBind, and Uni-Mol) and two well-established standard docking methods (AutoDock Vina and CCDC Gold) with and without an additional post-prediction energy minimisation step using a molecular mechanics force field. We show that both in terms of physical plausibility and the ability to generalise to examples that are distinct from the training data, no deep learning-based method yet outperforms classical docking tools. In addition, we find that molecular mechanics force fields contain docking-relevant physics missing from deep-learning methods. PoseBusters allows practitioners to assess docking and molecular generation methods and may inspire new inductive biases still required to improve deep learning-based methods, which will help drive the development of more accurate and more realistic predictions.</p>
+<p><strong>References</strong></p>
+<p>[1] Buttenschoen M, Morris GM, Deane CM. PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences. Chemical Science, 2024 Jan;15(9):3130&ndash;3139. http://dx.doi.org/10.1039/D3SC04185A</p>
+<p>[2] H.M. Berman, J. Westbrook, Z. Feng, G. Gilliland, T.N. Bhat, H. Weissig, I.N. Shindyalov, P.E. Bourne, The Protein Data Bank (2000) Nucleic Acids Research 28: 235-242 https://doi.org/10.1093/nar/28.1.235.</p>
+<p>[3] Hartshorn MJ, Verdonk ML, Chessari G, Brewerton SC, Mooij WTM, Mortenson PN, et al. Diverse, high-quality test set for the validation of protein-ligand docking performance. J Med Chem. 2007 Feb 1;50(4):726&ndash;41.&nbsp;</p>
+<p>[4] Bradley AR, Rose AS, Pavelka A, Valasatava Y, Duarte JM, Prlić A, et al. MMTF&mdash;an efficient file format for the transmission, visualization, and analysis of macromolecular structures. Schneidman D, editor. PLoS Comput Biol. 2017 Jun 2;13(6):e1005575.&nbsp;</p>
+<p>[5] Schr&ouml;dinger, LLC. The PyMOL molecular graphics system. 2015. Available from: https://github.com/schrodinger/pymol-open-source</p>
+
+created 2023-08-24T11:23:40.682364+00:00 updated 2025-09-18T14:20:07.766903+00:00
+
+data rows 7695, header cols 27
+astex	crystal_structures	none	85
+astex	deepdock	energy minimization	85
+astex	deepdock	none	85
+astex	diffdock	energy minimization	85
+astex	diffdock	none	85
+astex	equibind	energy minimization	85
+astex	equibind	none	85
+astex	gold	energy minimization	85
+astex	gold	none	85
+astex	tankbind	energy minimization	85
+astex	tankbind	none	85
+astex	unimol	energy minimization	85
+astex	unimol	none	85
+astex	vina	energy minimization	85
+astex	vina	none	85
+posebuster	crystal_structures	none	428
+posebuster	deepdock	energy minimization	428
+posebuster	deepdock	none	428
+posebuster	diffdock	energy minimization	428
+posebuster	diffdock	none	428
+posebuster	equibind	energy minimization	428
+posebuster	equibind	none	428
+posebuster	gold	energy minimization	428
+posebuster	gold	none	428
+posebuster	tankbind	energy minimization	428
+posebuster	tankbind	none	428
+posebuster	unimol	energy minimization	428
+posebuster	unimol	none	428
+posebuster	vina	energy minimization	428
+posebuster	vina	none	428

@@ -1,5 +1,18 @@
 [
  {
+  "paper": "PoseBusters",
+  "report": "2024-posebusters",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2024-posebusters/REPORT.md",
+  "venue": "Chem. Sci.",
+  "year": 2024,
+  "field": "chemistry",
+  "area": "Materials and chemistry",
+  "verdict": "Partially reproduced",
+  "main_issue": "Two tests missing from every minimised run in the deposit",
+  "finding": "Recount of the figure bar labels from the per-case results the authors deposited on Zenodo, not a re-run of the docking. 65 of 92 labels and counts reproduce under the rule we froze, 17 are one case away and 10 are not reproduced, and the Fig. 2 waterfall matches at 17 of its 19 steps. AutoDock Vina was out of scope throughout, because our own triage had seen Vina counts in an issue before the targets were frozen. Most of the misses come from one gap in the deposit. In all 14 energy-minimisation runs, for both test sets and every method, the two planarity columns aromatic_ring_flatness_passes and double_bond_flatness_passes are empty in every row, while the runs without post-processing fill them. Read as the paper defines PB-valid, passing all tests, every solid bar of Fig. 5 is then 0 percent against the printed 4.7 to 49 percent, and the printed values come back only when those two tests are counted as passed. So the deposited results cannot check Fig. 5, and read from the deposit alone its solid bars are upper bounds. They do not show how the figure was made: it may rest on planarity results the CSV export lost, and a version of the code without the tests is ruled out, since the flatness module is in the first commit of the repository, 2023-06-02, months before the deposit. The effect is bounded by the runs without minimisation. Among the poses that pass the other 16 tests after minimisation, 7 of 53 Uni-Mol and 4 of 38 TankBind had failed planarity before it, and none of the other five methods had, so in the worst case Uni-Mol falls from 17.2 to 14.9 percent and the paper's conclusion that minimisation lifts the deep-learning methods still holds. Two smaller things. The figures appear to drop the ligands that failed to load, which the paper does not state: Gold after minimisation is 167 of 308 at 54.2 percent against a printed 56, and 167 of 299 is 55.9. And parts of the figures were not computed over exactly the 308 cases deposited today, which is visible from the printed labels alone: no whole number out of 308 gives 2.0 or 3.3 percent, and the 13 labels of the Fig. 1 benchmark panel are jointly reachable only with 305 to 307 cases. A blind recount with its own pre-registration reached the same verdicts bar by bar, found the planarity gap on its own, and added four numbers that disagree inside the paper, among them a supplementary caption whose arithmetic, 308 minus 200 minus 3 minus 1 leaving 224, only works for the 428-case set that peer review cut down. Our adversarial review was cut short by a tool failure before it wrote its findings, so this report carries no review document; what it had computed was recomputed here before use.",
+  "rerun_date": "2026-12-13"
+ },
+ {
   "paper": "DES-SN5YR",
   "report": "2024-des-sn5yr",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2024-des-sn5yr/REPORT.md",
