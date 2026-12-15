@@ -43,6 +43,13 @@
  },
  {
   "kind": "Issue",
+  "paper": "Indicators of Global Climate Change 2024",
+  "repository": "ClimateIndicator/data",
+  "ask": "Whether a unit field could go into the three *_GMST_rates.metadata.yml: the files are in degC per year, Table 7 of the paper is per decade, and their data_description is a copy of the headlines one, which describes levels in degC, so the factor of 10 has to be inferred from the magnitude. And whether the rate assessment is the median across the three methods rather than the mean of the 50th percentiles that Section 8.2 gives for Table 6, since the median reproduces both cells exactly and the mean gives 0.32 against 0.27 degC per decade for 2015-2024; the paper names \"the median approach\" only in a footnote whose subject is column (i). Smaller: the emissions file is named greehouse_gas_emissions_co2eq.csv, missing the n, and its metadata repeats it; Gillett_GMST_headlines.metadata.yml still says \"based on obs to Feb 2023\" for a file that holds 2024 rows; and of the three rate files only Walsh carries a long series, though Fig. 10 plots the rate over time.",
+  "status": "ready"
+ },
+ {
+  "kind": "Issue",
   "paper": "PoseBusters",
   "repository": "maabuu/posebusters",
   "ask": "Whether the planarity tests were run on the energy-minimised poses, since both columns are empty for every minimised run in the deposited CSV and Fig. 5's solid bars cannot be checked against it; which denominator the figures use for ligands that failed to load; whether the CSV came from the same run as the figures, since several printed labels are not reachable from 308 cases; and whether the list of the 308 benchmark cases could go into the Zenodo record instead of an issue attachment. Smaller: the supplementary caption whose arithmetic needs the 428-case set, and the Astex set called 81 cases in two places and 85 in three.",

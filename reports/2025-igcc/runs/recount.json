@@ -1,0 +1,963 @@
+{
+ "tally": {
+  "centre": {
+   "match": 25,
+   "near": 0,
+   "miss": 2
+  },
+  "range": {
+   "match": 16,
+   "miss": 2
+  }
+ },
+ "secondary_centres": {
+  "match": 21,
+  "near": 2,
+  "miss": 4
+ },
+ "results": [
+  {
+   "id": "t6_anthropogenic_decade_2010_2019",
+   "group": "table6",
+   "component": "anthropogenic",
+   "column": "decade_2010_2019",
+   "row_kind": "decade",
+   "row_label": 2015,
+   "centre": 1.09,
+   "range_low": 0.9,
+   "range_high": 1.3,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(ii), repeat calculation for 2010-2019",
+   "centre_got": 1.09,
+   "range_got": [
+    0.9,
+    1.3
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.0667,
+    1.065,
+    1.13
+   ],
+   "envelope": [
+    0.928,
+    1.25
+   ],
+   "centre_got_first_row": 1.09,
+   "range_got_first_row": [
+    0.9,
+    1.3
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    1.0667,
+    1.065,
+    1.13
+   ],
+   "envelope_first_row": [
+    0.928,
+    1.25
+   ]
+  },
+  {
+   "id": "t6_anthropogenic_decade_2015_2024",
+   "group": "table6",
+   "component": "anthropogenic",
+   "column": "decade_2015_2024",
+   "row_kind": "decade",
+   "row_label": 2020,
+   "centre": 1.22,
+   "range_low": 1.0,
+   "range_high": 1.5,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(iii), updated value for 2015-2024",
+   "centre_got": 1.22,
+   "range_got": [
+    1.0,
+    1.5
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.1949,
+    1.198,
+    1.28
+   ],
+   "envelope": [
+    1.048,
+    1.43
+   ],
+   "centre_got_first_row": 1.22,
+   "range_got_first_row": [
+    1.0,
+    1.5
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    1.1949,
+    1.198,
+    1.28
+   ],
+   "envelope_first_row": [
+    1.048,
+    1.43
+   ]
+  },
+  {
+   "id": "t6_anthropogenic_single_2017",
+   "group": "table6",
+   "component": "anthropogenic",
+   "column": "single_2017",
+   "row_kind": "single_year",
+   "row_label": 2017.5,
+   "centre": 1.13,
+   "range_low": 0.9,
+   "range_high": 1.3,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(ii), repeat calculation for 2017",
+   "centre_got": 1.13,
+   "range_got": [
+    0.9,
+    1.3
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.1153,
+    1.125,
+    1.16
+   ],
+   "envelope": [
+    0.983,
+    1.3
+   ],
+   "centre_got_first_row": 1.15,
+   "range_got_first_row": [
+    0.9,
+    1.4
+   ],
+   "centre_score_first_row": "miss",
+   "range_score_first_row": "miss",
+   "medians_first_row": [
+    1.1328,
+    1.13,
+    1.2
+   ],
+   "envelope_first_row": [
+    0.989,
+    1.35
+   ]
+  },
+  {
+   "id": "t6_anthropogenic_single_2024",
+   "group": "table6",
+   "component": "anthropogenic",
+   "column": "single_2024",
+   "row_kind": "single_year",
+   "row_label": 2024.5,
+   "centre": 1.36,
+   "range_low": 1.1,
+   "range_high": 1.7,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(iii), updated value for 2024",
+   "centre_got": 1.36,
+   "range_got": [
+    1.1,
+    1.7
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.3093,
+    1.317,
+    1.44
+   ],
+   "envelope": [
+    1.156,
+    1.61
+   ],
+   "centre_got_first_row": 1.37,
+   "range_got_first_row": [
+    1.1,
+    1.8
+   ],
+   "centre_score_first_row": "near",
+   "range_score_first_row": "miss",
+   "medians_first_row": [
+    1.3017,
+    1.321,
+    1.5
+   ],
+   "envelope_first_row": [
+    1.1474,
+    1.8
+   ]
+  },
+  {
+   "id": "t6_ghg_decade_2010_2019",
+   "group": "table6",
+   "component": "ghg",
+   "column": "decade_2010_2019",
+   "row_kind": "decade",
+   "row_label": 2015,
+   "centre": 1.4,
+   "range_low": 1.0,
+   "range_high": 1.9,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(ii), repeat calculation for 2010-2019",
+   "centre_got": 1.4,
+   "range_got": [
+    1.0,
+    1.9
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.2928,
+    1.497,
+    1.41
+   ],
+   "envelope": [
+    1.0012,
+    1.805
+   ],
+   "centre_got_first_row": 1.4,
+   "range_got_first_row": [
+    1.0,
+    1.9
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    1.2928,
+    1.497,
+    1.41
+   ],
+   "envelope_first_row": [
+    1.0012,
+    1.805
+   ]
+  },
+  {
+   "id": "t6_ghg_decade_2015_2024",
+   "group": "table6",
+   "component": "ghg",
+   "column": "decade_2015_2024",
+   "row_kind": "decade",
+   "row_label": 2020,
+   "centre": 1.51,
+   "range_low": 1.0,
+   "range_high": 2.0,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(iii), updated value for 2015-2024",
+   "centre_got": 1.51,
+   "range_got": [
+    1.0,
+    2.0
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.3944,
+    1.615,
+    1.53
+   ],
+   "envelope": [
+    1.0795,
+    1.948
+   ],
+   "centre_got_first_row": 1.51,
+   "range_got_first_row": [
+    1.0,
+    2.0
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    1.3944,
+    1.615,
+    1.53
+   ],
+   "envelope_first_row": [
+    1.0795,
+    1.948
+   ]
+  },
+  {
+   "id": "t6_ghg_single_2017",
+   "group": "table6",
+   "component": "ghg",
+   "column": "single_2017",
+   "row_kind": "single_year",
+   "row_label": 2017.5,
+   "centre": 1.45,
+   "range_low": 1.0,
+   "range_high": 1.9,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(ii), repeat calculation for 2017",
+   "centre_got": 1.45,
+   "range_got": [
+    1.0,
+    1.9
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.3372,
+    1.556,
+    1.45
+   ],
+   "envelope": [
+    1.0354,
+    1.877
+   ],
+   "centre_got_first_row": 1.46,
+   "range_got_first_row": [
+    1.0,
+    1.9
+   ],
+   "centre_score_first_row": "near",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    1.3423,
+    1.556,
+    1.47
+   ],
+   "envelope_first_row": [
+    1.0394,
+    1.877
+   ]
+  },
+  {
+   "id": "t6_ghg_single_2024",
+   "group": "table6",
+   "component": "ghg",
+   "column": "single_2024",
+   "row_kind": "single_year",
+   "row_label": 2024.5,
+   "centre": 1.62,
+   "range_low": 1.1,
+   "range_high": 2.1,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(iii), updated value for 2024",
+   "centre_got": 1.62,
+   "range_got": [
+    1.1,
+    2.1
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    1.4855,
+    1.721,
+    1.65
+   ],
+   "envelope": [
+    1.1496,
+    2.081
+   ],
+   "centre_got_first_row": 1.62,
+   "range_got_first_row": [
+    1.1,
+    2.1
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    1.4892,
+    1.721,
+    1.66
+   ],
+   "envelope_first_row": [
+    1.1525,
+    2.081
+   ]
+  },
+  {
+   "id": "t6_other_human_forcing_decade_2010_2019",
+   "group": "table6",
+   "component": "other_human_forcing",
+   "column": "decade_2010_2019",
+   "row_kind": "decade",
+   "row_label": 2015,
+   "centre": -0.3,
+   "range_low": -0.8,
+   "range_high": 0.1,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(ii), repeat calculation for 2010-2019",
+   "centre_got": -0.3,
+   "range_got": [
+    -0.8,
+    0.1
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    -0.2216,
+    -0.432,
+    -0.26
+   ],
+   "envelope": [
+    -0.717,
+    0.0362
+   ],
+   "centre_got_first_row": -0.3,
+   "range_got_first_row": [
+    -0.8,
+    0.1
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    -0.2216,
+    -0.432,
+    -0.26
+   ],
+   "envelope_first_row": [
+    -0.717,
+    0.0362
+   ]
+  },
+  {
+   "id": "t6_other_human_forcing_decade_2015_2024",
+   "group": "table6",
+   "component": "other_human_forcing",
+   "column": "decade_2015_2024",
+   "row_kind": "decade",
+   "row_label": 2020,
+   "centre": -0.28,
+   "range_low": -0.8,
+   "range_high": 0.1,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(iii), updated value for 2015-2024",
+   "centre_got": -0.28,
+   "range_got": [
+    -0.8,
+    0.1
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    -0.1943,
+    -0.417,
+    -0.24
+   ],
+   "envelope": [
+    -0.718,
+    0.0668
+   ],
+   "centre_got_first_row": -0.28,
+   "range_got_first_row": [
+    -0.8,
+    0.1
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    -0.1943,
+    -0.417,
+    -0.24
+   ],
+   "envelope_first_row": [
+    -0.718,
+    0.0668
+   ]
+  },
+  {
+   "id": "t6_other_human_forcing_single_2017",
+   "group": "table6",
+   "component": "other_human_forcing",
+   "column": "single_2017",
+   "row_kind": "single_year",
+   "row_label": 2017.5,
+   "centre": -0.31,
+   "range_low": -0.8,
+   "range_high": 0.1,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(ii), repeat calculation for 2017",
+   "centre_got": -0.31,
+   "range_got": [
+    -0.8,
+    0.1
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    -0.2181,
+    -0.431,
+    -0.27
+   ],
+   "envelope": [
+    -0.724,
+    0.0475
+   ],
+   "centre_got_first_row": -0.29,
+   "range_got_first_row": [
+    -0.8,
+    0.1
+   ],
+   "centre_score_first_row": "miss",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    -0.2058,
+    -0.426,
+    -0.25
+   ],
+   "envelope_first_row": [
+    -0.719,
+    0.0541
+   ]
+  },
+  {
+   "id": "t6_other_human_forcing_single_2024",
+   "group": "table6",
+   "component": "other_human_forcing",
+   "column": "single_2024",
+   "row_kind": "single_year",
+   "row_label": 2024.5,
+   "centre": -0.26,
+   "range_low": -0.8,
+   "range_high": 0.1,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(iii), updated value for 2024",
+   "centre_got": -0.26,
+   "range_got": [
+    -0.8,
+    0.1
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    -0.1708,
+    -0.403,
+    -0.22
+   ],
+   "envelope": [
+    -0.716,
+    0.0957
+   ],
+   "centre_got_first_row": -0.26,
+   "range_got_first_row": [
+    -0.8,
+    0.1
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    -0.1785,
+    -0.4,
+    -0.19
+   ],
+   "envelope_first_row": [
+    -0.713,
+    0.09
+   ]
+  },
+  {
+   "id": "t6_natural_decade_2010_2019",
+   "group": "table6",
+   "component": "natural",
+   "column": "decade_2010_2019",
+   "row_kind": "decade",
+   "row_label": 2015,
+   "centre": 0.05,
+   "range_low": -0.1,
+   "range_high": 0.2,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(ii), repeat calculation for 2010-2019",
+   "centre_got": 0.05,
+   "range_got": [
+    -0.1,
+    0.2
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    0.0753,
+    0.06,
+    0.02
+   ],
+   "envelope": [
+    -0.02,
+    0.1353
+   ],
+   "centre_got_first_row": 0.05,
+   "range_got_first_row": [
+    -0.1,
+    0.2
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    0.0753,
+    0.06,
+    0.02
+   ],
+   "envelope_first_row": [
+    -0.02,
+    0.1353
+   ]
+  },
+  {
+   "id": "t6_natural_decade_2015_2024",
+   "group": "table6",
+   "component": "natural",
+   "column": "decade_2015_2024",
+   "row_kind": "decade",
+   "row_label": 2020,
+   "centre": 0.05,
+   "range_low": -0.1,
+   "range_high": 0.2,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (a)(iii), updated value for 2015-2024",
+   "centre_got": 0.05,
+   "range_got": [
+    -0.1,
+    0.2
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    0.0764,
+    0.051,
+    0.01
+   ],
+   "envelope": [
+    -0.03,
+    0.1385
+   ],
+   "centre_got_first_row": 0.05,
+   "range_got_first_row": [
+    -0.1,
+    0.2
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    0.0764,
+    0.051,
+    0.01
+   ],
+   "envelope_first_row": [
+    -0.03,
+    0.1385
+   ]
+  },
+  {
+   "id": "t6_natural_single_2017",
+   "group": "table6",
+   "component": "natural",
+   "column": "single_2017",
+   "row_kind": "single_year",
+   "row_label": 2017.5,
+   "centre": 0.05,
+   "range_low": -0.1,
+   "range_high": 0.2,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(ii), repeat calculation for 2017",
+   "centre_got": 0.05,
+   "range_got": [
+    -0.1,
+    0.2
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    0.0759,
+    0.06,
+    0.02
+   ],
+   "envelope": [
+    -0.02,
+    0.1379
+   ],
+   "centre_got_first_row": 0.05,
+   "range_got_first_row": [
+    -0.1,
+    0.2
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    0.0769,
+    0.059,
+    0.01
+   ],
+   "envelope_first_row": [
+    -0.03,
+    0.1389
+   ]
+  },
+  {
+   "id": "t6_natural_single_2024",
+   "group": "table6",
+   "component": "natural",
+   "column": "single_2024",
+   "row_kind": "single_year",
+   "row_label": 2024.5,
+   "centre": 0.04,
+   "range_low": -0.1,
+   "range_high": 0.2,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 6 (b)(iii), updated value for 2024",
+   "centre_got": 0.04,
+   "range_got": [
+    -0.1,
+    0.2
+   ],
+   "centre_score": "match",
+   "range_score": "match",
+   "medians": [
+    0.0789,
+    0.043,
+    0.01
+   ],
+   "envelope": [
+    -0.04,
+    0.1437
+   ],
+   "centre_got_first_row": 0.04,
+   "range_got_first_row": [
+    -0.1,
+    0.2
+   ],
+   "centre_score_first_row": "match",
+   "range_score_first_row": "match",
+   "medians_first_row": [
+    0.0888,
+    0.045,
+    0.0
+   ],
+   "envelope_first_row": [
+    -0.04,
+    0.1574
+   ]
+  },
+  {
+   "id": "t7_rate_2010_2019",
+   "group": "table7",
+   "component": "anthropogenic",
+   "column": "decade_2010_2019",
+   "row_kind": "rate",
+   "row_label": 2015,
+   "centre": 0.26,
+   "range_low": 0.2,
+   "range_high": 0.4,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 7 (ii), repeat calculation for 2010-2019",
+   "centre_got": 0.03,
+   "range_got": [
+    0.0,
+    0.1
+   ],
+   "centre_score": "miss",
+   "range_score": "miss",
+   "medians": [
+    0.0254,
+    0.026,
+    0.027
+   ],
+   "envelope": [
+    0.017,
+    0.038
+   ],
+   "centre_got_first_row": 0.03,
+   "range_got_first_row": [
+    0.0,
+    0.1
+   ],
+   "centre_score_first_row": "miss",
+   "range_score_first_row": "miss",
+   "medians_first_row": [
+    0.0254,
+    0.026,
+    0.027
+   ],
+   "envelope_first_row": [
+    0.017,
+    0.038
+   ]
+  },
+  {
+   "id": "t7_rate_2015_2024",
+   "group": "table7",
+   "component": "anthropogenic",
+   "column": "decade_2015_2024",
+   "row_kind": "rate",
+   "row_label": 2020,
+   "centre": 0.27,
+   "range_low": 0.2,
+   "range_high": 0.4,
+   "centre_step": 0.01,
+   "range_step": 0.1,
+   "where": "Table 7 (iii), updated value for 2015-2024",
+   "centre_got": 0.03,
+   "range_got": [
+    0.0,
+    0.1
+   ],
+   "centre_score": "miss",
+   "range_score": "miss",
+   "medians": [
+    0.0258,
+    0.027,
+    0.042
+   ],
+   "envelope": [
+    0.0187,
+    0.059
+   ],
+   "centre_got_first_row": 0.03,
+   "range_got_first_row": [
+    0.0,
+    0.1
+   ],
+   "centre_score_first_row": "miss",
+   "range_score_first_row": "miss",
+   "medians_first_row": [
+    0.0258,
+    0.027,
+    0.042
+   ],
+   "envelope_first_row": [
+    0.0187,
+    0.059
+   ]
+  },
+  {
+   "id": "t5_gmst_10yr",
+   "group": "table5",
+   "series": "GMST",
+   "row_kind": "decade",
+   "row_label": 2020,
+   "centre": 1.24,
+   "centre_step": 0.01,
+   "where": "Table 5, global most recent 10 years, to 2015-2024",
+   "centre_got": 1.244,
+   "centre_score": "match"
+  },
+  {
+   "id": "t5_land_10yr",
+   "group": "table5",
+   "series": "Land",
+   "row_kind": "decade",
+   "row_label": 2020,
+   "centre": 1.79,
+   "centre_step": 0.01,
+   "where": "Table 5, land most recent 10 years, to 2015-2024",
+   "centre_got": 1.785,
+   "centre_score": "match"
+  },
+  {
+   "id": "t5_ocean_10yr",
+   "group": "table5",
+   "series": "Ocean",
+   "row_kind": "decade",
+   "row_label": 2020,
+   "centre": 1.02,
+   "centre_step": 0.01,
+   "where": "Table 5, ocean most recent 10 years, to 2015-2024",
+   "centre_got": 1.019,
+   "centre_score": "match"
+  },
+  {
+   "id": "t5_gmst_20yr",
+   "group": "table5",
+   "series": "GMST",
+   "row_kind": "mean_of_years",
+   "years": [
+    2005,
+    2024
+   ],
+   "centre": 1.09,
+   "centre_step": 0.01,
+   "where": "Table 5, global most recent 20 years, to 2005-2024",
+   "centre_got": 1.0871,
+   "centre_score": "match"
+  },
+  {
+   "id": "text_decade_difference",
+   "group": "text",
+   "series": "GMST",
+   "row_kind": "decade_difference",
+   "centre": 0.31,
+   "centre_step": 0.01,
+   "where": "Section 7.1, the 2015-2024 decade was 0.31 degC warmer than 2005-2014",
+   "centre_got": 0.314,
+   "centre_score": "match"
+  },
+  {
+   "id": "text_2024_annual",
+   "group": "text",
+   "series": "GMST",
+   "row_kind": "annual",
+   "row_label": 2024.5,
+   "centre": 1.52,
+   "centre_step": 0.01,
+   "where": "Section 7.2, 2024 reached 1.52 +- 0.13 degC",
+   "centre_got": 1.523,
+   "centre_score": "match"
+  },
+  {
+   "id": "text_2023_annual",
+   "group": "text",
+   "series": "GMST",
+   "row_kind": "annual",
+   "row_label": 2023.5,
+   "centre": 1.44,
+   "centre_step": 0.01,
+   "where": "Section 7.2, 2023 best estimate 1.44 degC",
+   "centre_got": 1.438,
+   "centre_score": "match"
+  },
+  {
+   "id": "text_2016_gap",
+   "group": "text",
+   "series": "GMST",
+   "row_kind": "annual_difference",
+   "years": [
+    2023.5,
+    2016.5
+   ],
+   "centre": 0.16,
+   "centre_step": 0.01,
+   "where": "Section 7.2, 2023 beat 2016 by 0.16 degC",
+   "centre_got": 0.165,
+   "centre_score": "match"
+  },
+  {
+   "id": "emissions_decade",
+   "group": "emissions",
+   "row_kind": "mean_of_years",
+   "years": [
+    2014,
+    2023
+   ],
+   "centre": 53.6,
+   "centre_step": 0.1,
+   "where": "Abstract and Section 2, 53.6 +- 5.2 Gt CO2e per year for 2014-2023",
+   "centre_got": 53.6491,
+   "centre_score": "match"
+  }
+ ]
+}

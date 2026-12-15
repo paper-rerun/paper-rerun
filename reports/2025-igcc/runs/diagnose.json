@@ -1,0 +1,80 @@
+{
+ "2015": {
+  "printed": [
+   0.26,
+   0.2,
+   0.4
+  ],
+  "per_decade": {
+   "p05": [
+    0.2033,
+    0.21,
+    0.17
+   ],
+   "p50": [
+    0.254,
+    0.26,
+    0.27
+   ],
+   "p95": [
+    0.3053,
+    0.31,
+    0.38
+   ]
+  },
+  "readings": {
+   "A_mean_and_full_envelope": [
+    0.26,
+    0.1,
+    0.4
+   ],
+   "B_median_of_each_percentile": [
+    0.26,
+    0.2,
+    0.4
+   ]
+  },
+  "exact": [
+   "B_median_of_each_percentile"
+  ]
+ },
+ "2020": {
+  "printed": [
+   0.27,
+   0.2,
+   0.4
+  ],
+  "per_decade": {
+   "p05": [
+    0.1865,
+    0.22,
+    0.25
+   ],
+   "p50": [
+    0.2584,
+    0.27,
+    0.42
+   ],
+   "p95": [
+    0.3145,
+    0.32,
+    0.59
+   ]
+  },
+  "readings": {
+   "A_mean_and_full_envelope": [
+    0.32,
+    0.1,
+    0.6
+   ],
+   "B_median_of_each_percentile": [
+    0.27,
+    0.2,
+    0.4
+   ]
+  },
+  "exact": [
+   "B_median_of_each_percentile"
+  ]
+ }
+}

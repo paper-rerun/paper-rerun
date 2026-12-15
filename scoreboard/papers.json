@@ -1,5 +1,18 @@
 [
  {
+  "paper": "Indicators of Global Climate Change 2024",
+  "report": "2025-igcc",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-igcc/REPORT.md",
+  "venue": "Earth Syst. Sci. Data",
+  "year": 2025,
+  "field": "weather and climate",
+  "area": "Earth sciences",
+  "verdict": "Partially reproduced",
+  "main_issue": "Rate files have no unit, and the rate uses a recipe the paper states elsewhere",
+  "finding": "Recount of the attributed-warming and temperature headlines from the ClimateIndicator/data deposit the paper cites, v2025.06.11, not a rerun of the attribution. 41 of 45 numbers reproduce under the rule we froze. Table 6, the hardest part, comes back whole: all 16 centres and all 16 likely ranges, exact, including 1.22 [1.0 to 1.5] degC of decade-average human-induced warming and 1.36 [1.1 to 1.7] for 2024. The estimator is stated outright in Section 8.2, the mean of the three methods' 50th percentiles to 0.01 degC with the smallest 0.1 degC range enveloping every 5th to 95th, and it needs no adjustment. Table 5 and the Section 7 text also reproduce, all nine, among them 1.24, 1.79 and 1.02 degC for the global, land and ocean decade, 1.52 degC for 2024 and 53.6 Gt CO2e per year of emissions. The four misses are the two rate cells of Table 7, and two separate things cause them. The deposited rate files are in degC per year where the table is per decade, and none of the three metadata.yml files carries a unit field: their data_description is a copy of the one for the headlines files, which is about levels in degC. And the rate does not use the mean of Section 8.2, it uses the median across methods, which the paper announces only in passing in a footnote whose subject is a different column. The ROF median for 2015-2024 is 0.42 degC per decade against 0.26 and 0.27 for the other two, and the text says that method suffers most from residual internal variability, so the mean would be pulled by exactly that outlier. With the unit corrected and the median taken, both cells come back exactly, 0.26 [0.2 to 0.4] and 0.27 [0.2 to 0.4], centres and all four range edges, and all 45 numbers reproduce. One pre-registration risk mattered: the labels 2017.5 and 2024.5 each appear twice in the three headlines files with identical time bounds, separated only by a notes column reading SR15 definition, which the Ribes file leaves empty. We froze the SR15 row as primary and had to fall back to position for Ribes; the other reading loses four cells, so the two rows are not interchangeable. Smaller things in the deposit: the emissions file name is misspelled greehouse, and its metadata repeats it; the Gillett headlines description still says based on obs to Feb 2023 in a file that carries 2024; and of the three rate files only Walsh holds a long series, while Fig. 10 plots the rate over time.",
+  "rerun_date": ""
+ },
+ {
   "paper": "PoseBusters",
   "report": "2024-posebusters",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2024-posebusters/REPORT.md",
