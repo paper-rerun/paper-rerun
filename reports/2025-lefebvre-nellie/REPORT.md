@@ -250,7 +250,14 @@ Published F1 at σ = 32768 is 0.1300. We get 0.3624 and 0.3980 on the two draws.
 reproduction normally cannot reach the published number; we are overshooting by 0.23.
 
 The unseeded noise is the obvious suspect and does not cover it: two draws move the number
-by 0.025, and the gap to print is nine times that. The measurement is the authors' own
+by 0.025, and the gap to print is nine times that.
+
+**Added 2026-12-15.** A third draw, generated and segmented a month later from the same
+pins, gives 0.4400 over the whole grid. Three draws now span 0.078, still three times the
+spread two draws showed and still a quarter of the distance to print. The direction holds
+too: every draw overshoots, none approaches 0.1300. That run also re-measured the label
+counts behind finding 2 on its own noise draw and found the guard firing in all 1000
+Triangle cells at σ = 8192, up to 1164 labels, against the 1113 recorded below. The measurement is the authors' own
 `check_IoU`, called as `analysis.py` calls it, and findings 2 and 3 both run against
 Nellie's favour here rather than for it. That leaves the segmenter, and finding 5 is why we
 cannot say which version or which parameters.
