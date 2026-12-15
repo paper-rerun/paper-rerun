@@ -142,6 +142,26 @@ both the paper and we go through the same code. But it is worth stating plainly:
 metrics are computed against 33,374 stable materials, not the 32,942 the text reports. Rounding the frame
 after classifying, or before computing the prevalence, would make the two agree.
 
+## What the code looks like today
+
+Checked 2026-12-15, after the recount, so none of it touched the frozen rule. The repository has moved a
+long way past v1.3.1, and **both of the code points above are already fixed on `main`**.
+
+`preds.py` is gone; the metrics now live in `matbench_discovery/metrics/discovery.py`. The blanket
+`.round(3)` is gone with it, replaced by a comment that names the exact problem and an integer-scaled
+computation to avoid it:
+
+> WBM reference energies are stored to 1e-6 eV/atom (...). Predicted hull distances are computed on this
+> grid in exact arithmetic so stability calls at the threshold are decided by the data.
+
+The mixed convention is gone too: `prevalence` is now `n_total_pos / n_total` from the same counts that
+produce precision, rather than from a separately loaded unrounded frame. And `Accuracy` is
+`_safe_div(n_true_pos + n_true_neg, n_total)`, so it no longer divides by the length of a NaN-dropped
+array. Nothing in this report asks for a change there.
+
+What does not age away is the provenance question. The paper cites v1.3.1, and two rows of its Table 1
+cannot be produced from it.
+
 ## How to rerun
 
 ```
