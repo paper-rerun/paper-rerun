@@ -46,7 +46,7 @@
   "paper": "Nellie",
   "repository": "aelefebv/nellie-supplemental",
   "ask": "That the < 100 cost guard in check_IoU cap the matching loop instead of skipping it. As written it scores a cell zero whatever the overlap, and it fires only against methods that over-segment: Nellie never reaches it at any level we ran, at most 63 labels in a cell, while Triangle reaches it in all 1000 cells at sigma=8192, up to 1113 labels, and the published Triangle row there is exactly 0.0000. We also ask about fp going negative when one label fills a crop, which scores a correct match F1 = 0; about the N = 10 on every Source Data row, which three F1 rows exceed the arithmetic ceiling for; about regenerating the figure, since no runner for Nellie ships and the two pin sets are mutually unsatisfiable; and about two axis descriptions, the noise clip and the length level called intensity.",
-  "status": "ready"
+  "status": "posted"
  },
  {
   "kind": "Issue",
