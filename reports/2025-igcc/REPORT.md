@@ -123,6 +123,25 @@ Sect. S8.5 would close the gap.
    Gillett have the two assessment rows only. Fine for Table 7, but Fig. 10 shows the rate over time, and
    only one of the three methods is deposited at that resolution.
 
+## What the repository looks like today
+
+Checked 2026-12-15, after the recount, so none of it touched the frozen rule. The repository has moved on
+since v2025.06.11: issue [#28](https://github.com/ClimateIndicator/data/issues/28) added a CF-1.9 NetCDF
+distribution for IGCC-2025a and [#29](https://github.com/ClimateIndicator/data/issues/29) moved the CSVs
+under `data/base/`. Three things follow.
+
+The unit question is answered in the new format, and it confirms the reading above. The CDS file
+`temperature-attribution_global_input-datasets_method-gwi_10yr-rate-timeseries_IGCC-2025a.nc` carries
+`units = "degC yr-1"`, per year, with `units_metadata = "temperature: difference"`. The "10yr" in the name
+is the trailing window, not the unit.
+
+The CSVs lost what metadata they had. There is no `.metadata.yml` anywhere in the tree now, so the files we
+read the descriptions from are gone, stale Gillett line and all, and the per-year rates under `data/base/`
+state their unit nowhere at all. The NetCDF distribution has it, the CSV one does not.
+
+Two things are unchanged. `greehouse_gas_emissions_co2eq.csv` still carries the misspelling, and the rate
+series are still lopsided: Walsh has 76 data rows, Ribes and Gillett two each.
+
 ## How to rerun
 
 ```
