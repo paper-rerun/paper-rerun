@@ -1,0 +1,99 @@
+{
+ "A_stable_count": {
+  "printed": 32942,
+  "unrounded": 32942,
+  "rounded_to_3": 33374,
+  "prevalence_unrounded": 0.15287162162162163,
+  "note": "preds.py takes the prevalence that feeds DAF from the unrounded df_wbm, but classifies from the frame it has already rounded to 3 decimals. The two disagree by the materials whose hull distance sits in (0, 0.0005]",
+  "gap": 432
+ },
+ "B_dates": {
+  "rows": [
+   {
+    "model": "M3GNet",
+    "date_added_yaml": "2022-09-20",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "MEGNet",
+    "date_added_yaml": "2022-11-14",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "BOWSR",
+    "date_added_yaml": "2022-11-17",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "Wrenformer",
+    "date_added_yaml": "2022-11-26",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "Voronoi RF",
+    "date_added_yaml": "2022-11-26",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "CGCNN",
+    "date_added_yaml": "2022-12-28",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "CGCNN+P",
+    "date_added_yaml": "2023-02-03",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "CHGNet",
+    "date_added_yaml": "2023-03-03",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "ALIGNN",
+    "date_added_yaml": "2023-06-02",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "SevenNet",
+    "date_added_yaml": "2024-07-13",
+    "match": 9,
+    "near": 0,
+    "miss": 0
+   },
+   {
+    "model": "ORB MPtrj",
+    "date_added_yaml": "2024-09-02",
+    "match": 1,
+    "near": 3,
+    "miss": 5
+   }
+  ],
+  "zenodo_published": "2024-09, v1.3.1",
+  "table1_date_added": {
+   "eqV2 S DeNS": "2024-10-18",
+   "ORB MPtrj": "2024-10-14",
+   "SevenNet": "2024-07-13"
+  },
+  "orb_file_in_deposit": "models/orb/orbff-mptrj-only-v1-20240827.csv.gz, dated 2024-08-27",
+  "note": "Table 1 gives ORB MPtrj a Date Added of 2024-10-14 and eqV2 one of 2024-10-18, both after the deposit. eqV2 has no file in it at all, and the ORB MPtrj file it does hold is from 2024-08-27"
+ }
+}

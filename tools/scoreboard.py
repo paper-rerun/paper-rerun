@@ -36,6 +36,7 @@ AREAS = {
 
 # The main thing each rerun found, in one category, read from the report
 MAIN_ISSUE = {
+	"2025-matbench": "Two newest table rows are not in the cited deposit",
 	"2025-igcc": "Rate files have no unit, and the rate uses a recipe the paper states elsewhere",
 	"2024-posebusters": "Two tests missing from every minimised run in the deposit",
 	"2024-des-sn5yr": "A deposited chain behind one row has not converged",

@@ -1,5 +1,18 @@
 [
  {
+  "paper": "Matbench Discovery",
+  "report": "2025-matbench",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-matbench/REPORT.md",
+  "venue": "Nat. Mach. Intell.",
+  "year": 2025,
+  "field": "materials",
+  "area": "Materials and chemistry",
+  "verdict": "Partially reproduced",
+  "main_issue": "Two newest table rows are not in the cited deposit",
+  "finding": "Recount of Table 1 from the v1.3.1 deposit the paper cites, not a retraining of any model. 92 of 101 claims reproduce, and the bare count undersells it: ten of the eleven models in scope reproduce all nine of their metrics exactly, 90 of 90, from F1 and DAF down to R2, on the third decimal the paper prints. That holds through the awkward parts, since the 5 eV/atom filter removes 1 to 7 rows per model, BOWSR is missing 6,184 predictions outright and M3GNet 353, and the figures still land. The 215,488 unique prototypes reproduce exactly too. Every miss sits in one model and one count. ORB MPtrj is off on eight of its nine metrics, small but systematic, and the dates separate the cases on their own: sorted by the date_added in each model's own YAML inside the deposit, everything from 2022-09 to 2024-07 gives 9 of 9 and the only failure is the newest. Table 1 gives ORB MPtrj a Date Added of 2024-10-14, later than the 2024-09-02 in that YAML and later than v1.3.1 itself, while the deposited prediction file is from 2024-08-27; eqV2 S DeNS, dated 2024-10-18, is the other model from that window and has no file in the deposit at all. So the two newest rows of the table are exactly the two the cited archive cannot produce, one absent and one only in an earlier version. Nothing suggests the printed numbers are wrong, only that those two rows came from somewhere else. The second miss is the stable count: the paper says 32,942 of 215,488 and the recount gives 33,374. The 432 are exactly the materials whose hull distance falls in the interval above 0 and up to 0.0005, which the 3-decimal rounding in preds.py pulls onto the threshold itself. What makes that more than our own artefact is that preds.py does not hold one convention throughout: it classifies from the rounded frame but takes the prevalence feeding every DAF from the unrounded summary, and that prevalence of 0.152872 times 215,488 is 32,942.0, the printed number. So Table 1's classification metrics are computed against 33,374 positives while the text reports 32,942, and each DAF divides a precision measured on the first by a prevalence measured on the second. The effect is 1.3 percent of the positives and it cancels out of this comparison, since both the paper and the recount go through the same code. MACE was out of scope throughout, because our own triage had read MACE results before the targets were frozen.",
+  "rerun_date": ""
+ },
+ {
   "paper": "Indicators of Global Climate Change 2024",
   "report": "2025-igcc",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-igcc/REPORT.md",
