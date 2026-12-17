@@ -1,0 +1,60 @@
+{
+ "sequences": 1000,
+ "mp_pipeline_count_matches_file": true,
+ "mp_pipeline": {
+  "one_pair": 948,
+  "one_pair_primers": [
+   "GACCTCAAYHACACATTG",
+   "ACAWWGMTGCAGTCACTT"
+  ],
+  "two_pairs": 985,
+  "two_pairs_primers": [
+   [
+    "YCCWRGAATGGCGTATTT",
+    "ACAWWGMTGCAGTCACTT"
+   ],
+   [
+    "CCGACCTCAAYHACACAT",
+    "TCCCRYTCWTCTAGCGTT"
+   ]
+  ]
+ },
+ "mp_pairs": 16,
+ "mp_exact": {
+  "one_pair": 667,
+  "one_pair_primers": [
+   "CCGACCTCAAYHACACAT",
+   "TCCCRYTCWTCTAGCGTT"
+  ],
+  "two_pairs": 856,
+  "two_pairs_primers": [
+   [
+    "WAAGYTTRCCGACCTCAA",
+    "ACAWWGMTGCAGTCACTT"
+   ],
+   [
+    "YCCWRGAATGGCGTATTT",
+    "TCCCRYTCWTCTAGCGTT"
+   ]
+  ]
+ },
+ "dp_pairs": 52,
+ "dp_exact": {
+  "one_pair": 780,
+  "one_pair_primers": [
+   "CYGACCTCAAYTAYACAT",
+   "ACATNGMTGCAGTCACTT"
+  ],
+  "two_pairs": 904,
+  "two_pairs_primers": [
+   [
+    "CYGACCTCAAYTAYACAT",
+    "ACATNGMTGCAGTCACTT"
+   ],
+   [
+    "ARATTGARCARCAGATGG",
+    "TYCCAYTCWTCTAGCGTT"
+   ]
+  ]
+ }
+}

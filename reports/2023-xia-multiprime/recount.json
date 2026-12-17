@@ -1,0 +1,533 @@
+[
+ {
+  "id": "s8_ratios",
+  "ours": {
+   "sensitivity": 0.873015873015873,
+   "specificity": 0.9411764705882353,
+   "accuracy": 0.8875
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "abstract_sens_spec",
+  "ours": {
+   "sensitivity": 0.87,
+   "specificity": 0.94
+  },
+  "verdict": "not reproduced"
+ },
+ {
+  "id": "text_sens_spec_acc",
+  "ours": {
+   "sensitivity": 0.87,
+   "specificity": 0.94,
+   "accuracy": 0.89
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_enterovirus_a",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_enterovirus_b",
+  "ours": {
+   "accuracy": 0.9682539682539683,
+   "sensitivity": 1.0,
+   "specificity": 0.9672131147540983
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_enterovirus_d",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 1.0,
+   "specificity": 0.9838709677419355
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_coronavirus_229e",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_coronavirus_nl63",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 1.0,
+   "specificity": 0.9827586206896551
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_coronavirus_oc43",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 1.0,
+   "specificity": 0.9838709677419355
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_respiratory_syncytial_virus_a",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_orthorubulavirus_4",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_respiratory_syncytial_virus_b",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_influenza_a_virus_h3n2",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 1.0,
+   "specificity": 0.9833333333333333
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_influenza_b_virus",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_influenza_c_virus",
+  "ours": {
+   "accuracy": 0.9682539682539683,
+   "sensitivity": 1.0,
+   "specificity": 0.9672131147540983
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_japanese_encephalitis_virus",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_measles_morbillivirus",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_mumps_orthorubulavirus",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_norwalk_virus",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 1.0,
+   "specificity": 0.9838709677419355
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_parechovirus_a",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 1.0,
+   "specificity": 0.9833333333333333
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_rhinovirus_a",
+  "ours": {
+   "accuracy": 0.9682539682539683,
+   "sensitivity": 1.0,
+   "specificity": 0.9655172413793104
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_seoul_orthohantavirus",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_severe_acute_respiratory_syndrome_coronavirus_2",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_sfts_phlebovirus",
+  "ours": {
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_rhinovirus_b",
+  "ours": {
+   "accuracy": 0.9523809523809523,
+   "sensitivity": 0.8571428571428571,
+   "specificity": 0.9642857142857143
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_rhinovirus_c",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 0.8,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_coronavirus_hku1",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 0.75,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_respirovirus_1",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 0.75,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_respirovirus_3",
+  "ours": {
+   "accuracy": 0.9682539682539683,
+   "sensitivity": 0.6666666666666666,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_metapneumovirus",
+  "ours": {
+   "accuracy": 0.9682539682539683,
+   "sensitivity": 0.6,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_human_orthorubulavirus_2",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 0.5,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_hantaan_orthohantavirus",
+  "ours": {
+   "accuracy": 0.9841269841269841,
+   "sensitivity": 0.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s9_rabies_lyssavirus",
+  "ours": {
+   "accuracy": 0.9682539682539683,
+   "sensitivity": 0.0,
+   "specificity": 1.0
+  },
+  "row_total": 63,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "text_unidentified",
+  "ours": {
+   "unidentified": [
+    "s9_hantaan_orthohantavirus",
+    "s9_rabies_lyssavirus"
+   ],
+   "others_at_or_below_95": [],
+   "infected_in_s8": 63
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_34",
+  "ours": {
+   "percent_of_43016": 70.181,
+   "percent_of_42975": 70.248,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_35",
+  "ours": {
+   "percent_of_43016": 89.876,
+   "percent_of_42975": 89.962,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_36",
+  "ours": {
+   "percent_of_43016": 75.886,
+   "percent_of_42975": 75.958,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_37",
+  "ours": {
+   "percent_of_43016": 89.183,
+   "percent_of_42975": 89.268,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_38",
+  "ours": {
+   "percent_of_43016": 69.9,
+   "percent_of_42975": 69.966,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_39",
+  "ours": {
+   "percent_of_43016": 90.085,
+   "percent_of_42975": 90.171,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_40",
+  "ours": {
+   "percent_of_43016": 98.405,
+   "percent_of_42975": 98.499,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_41",
+  "ours": {
+   "percent_of_43016": 95.688,
+   "percent_of_42975": 95.779,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_42",
+  "ours": {
+   "percent_of_43016": 81.888,
+   "percent_of_42975": 81.966,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_43",
+  "ours": {
+   "percent_of_43016": 92.677,
+   "percent_of_42975": 92.766,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_44",
+  "ours": {
+   "percent_of_43016": 68.574,
+   "percent_of_42975": 68.64,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_45",
+  "ours": {
+   "percent_of_43016": 88.632,
+   "percent_of_42975": 88.717,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_46",
+  "ours": {
+   "percent_of_43016": 97.066,
+   "percent_of_42975": 97.159,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_47",
+  "ours": {
+   "percent_of_43016": 95.206,
+   "percent_of_42975": 95.297,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_48",
+  "ours": {
+   "percent_of_43016": 78.403,
+   "percent_of_42975": 78.478,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_49",
+  "ours": {
+   "percent_of_43016": 92.219,
+   "percent_of_42975": 92.307,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_50",
+  "ours": {
+   "percent_of_43016": 68.514,
+   "percent_of_42975": 68.579,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_51",
+  "ours": {
+   "percent_of_43016": 88.588,
+   "percent_of_42975": 88.672,
+   "floor_matches": false
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "s3_52",
+  "ours": {
+   "percent_of_43016": 96.687,
+   "percent_of_42975": 96.78,
+   "floor_matches": true
+  },
+  "verdict": "not reproduced"
+ },
+ {
+  "id": "s3_53",
+  "ours": {
+   "percent_of_43016": 95.144,
+   "percent_of_42975": 95.234,
+   "floor_matches": true
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "rotavirus_1000",
+  "ours": {
+   "one_pair": 0.948,
+   "two_pairs": 0.985
+  },
+  "verdict": "not reproduced"
+ },
+ {
+  "id": "headline_43016",
+  "ours": null,
+  "verdict": "not tested"
+ }
+]

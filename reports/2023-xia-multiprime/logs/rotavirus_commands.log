@@ -1,0 +1,215 @@
+sha256 419e2f914e14b6e4c223940822f0337e7f693ebdfe8b7aa7e116dbcfe5d5db72 test_data/1000.fasta
+sha256 afec045e35fedde210bbeb4d064fbb82d02002991a68d254b773c3be1d0502f4 test_data/1000_fasta.msa
+$ venv/Scripts/python.exe repo/scripts/seq_format.py -i repo/test_data/1000.fasta -o out/1000.tfa
+
+[exit 0, 0.2 s]
+$ venv/Scripts/python.exe repo/scripts/multiPrime-core_V20.py -i repo/test_data/1000_fasta.msa -n 4 -d 10 -v 1 -c 2,3,-1 -g 0.2,0.7 -s 150 -l 18 -e 3.6 -o out/mp.top.primer.out -f 0.7 -p 4
+INFO 2026-12-17 16:35:14 Total times: 23.92
+./repo\scripts\multiPrime-core_V20.py:629: DeprecationWarning: the `interpolation=` argument to quantile was renamed to `method=`, which has additional options.
+Users of the modes 'nearest', 'lower', 'higher', or 'midpoint' are encouraged to review the method they used. (Deprecated NumPy 1.22)
+  start = np.quantile(np.array(list(start_dict.values())).reshape(1, -1), self.coverage, interpolation="higher")
+./repo\scripts\multiPrime-core_V20.py:633: DeprecationWarning: the `interpolation=` argument to quantile was renamed to `method=`, which has additional options.
+Users of the modes 'nearest', 'lower', 'higher', or 'midpoint' are encouraged to review the method they used. (Deprecated NumPy 1.22)
+  stop = np.quantile(np.array(list(stop_dict.values())).reshape(1, -1), self.coverage, interpolation="lower")
+
+[exit 0, 25.6 s]
+$ venv/Scripts/python.exe repo/scripts/get_multiPrime.py -i out/mp.top.primer.out -r out/1000.tfa -f 0.7 -s 150,1200 -g 0.2,0.7 -e 4 -d 4 -a TCTTTCCCTACACGACGCTCTTCCGATCT,TGGAGTTCAGACGTGTGCTCTTCCGATCT -m 0 -o out/mp.candidate.primers.txt -p 1
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Dimer detection between Primer-F and Primer-R!
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+INFO 2026-12-17 16:35:16 Total times: 1.4
+
+[exit 0, 1.8 s]
+$ perl repo/scripts/DEGEPRIME-1.1.0/TrimAlignment.pl -i repo/test_data/1000_fasta.msa -o out/dp.trim.msa
+-------------------------------------------------------------
+>KP753188.1
+----------------------------------GCGTGCGGAAAGATGGATAAGCTTGCCGACCTCAACAGCACATTGAGCATGATCACTTTAATAAATGATACACTACATTCTATAATTCCAAACTCAGGAATGGCGTATTTTCCATATATAGCATCTGTTTTGACAATTATTTTCACTCTACATAAAGCATTAATTCCGACAATGAAAATAGCACTTAAAACGTCAAAATGTTCATATAAAGTAATCAAATATTGCATAGTCACTATTATTAATGCTTTGTTGAAGCTAGCTGGTTTTAAAGGACAGGTTACTACTAATGATGAGATTGAAAAACAGATGGACAGAGTCGTCAAGGAAATGCAGCGTCAGCTTGAAATGATTGATAAATTGACTACTCGTGAAATTGAACAAGTTGAATTACTTAAACGTATATATGATAAATTAATGGTCAAG-AATGTTGACGCTATTGACATGTCAAAAGAATTTAATCAAAAGAATGTTAAAACGCTGGACGAATGGGAAAACGGAAGAAATCCATATGAACCTTCAGAAGTGACTGCATCTATGTGAGAGGTTGAGTTGCCGTCGTCTGTCTTCGGAAGCGGCGGAACTCTTCACCGCAAGCCCCATTGGACCTGAT-GGTTGACTG--AGAAGCCACAG-TCAATCA-TATCGCGTGTGGCTC-----AGCCTTAATCCC--GTTTAA-CCAATCC----GGCGAGTGCTGG-ACGTTAATGGAA--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+>MH238162.1
+----------------------------------------------ATGGATAAGCTTGCCGACCTCAACAACACATTGAGTGTAATCACTCTAGTAAATGACACATTACATTCTATAATTCAAAATCCAGGAATGGCGTATTTTCCATATATAGCATCTGCTTTAACAATTATTTTCACTCTACATAAAGCATCAATTCCGACGATGAAAATAGCACTCAAAACATCAAAATGCTCATATAAAGTAATCAAATATTGTATGATCACGATTATTAATGCTTTGTTGAAACTAGCTGGTTTTAAGGGACAGGTTACTATTAATGATGAAATTGAAAAGCAGATGGATAGAGTTGTCAAAGAAATGAGACGTCACTTGGAAATGATTGATAAGTTAACTACTCGTGAAATTGAACAGGTTGAACTACTTAAACGTATATATGACAAATTGGTGACAAGA-ATAGTTGACGTTGTTGACATGTCAAAAGAATTTAATCAAAAGAATATTAGAACGCTGGATGAATGGGAAAATGGAAGAAATCCATATGAACCTTCAGAAGTGACTGCATCTATGTGA-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+>MK936391.1
+----------------------------------------------ATGGATAAGCTTGCCGACCTCAACAGCACATTGAGTATGATCACTTTAGTAAATGATACACTACATTCTATAATTCCAAATTCAGGAATAGCGTACTTTCCATATATAGCATCTGTTTTAACAATTATTTTCACTCTACATAAAGCATCAATTCCGACGATGAAAATAGCACTTAAAACATCAAAATGTTCCTACAAAGTTGTCAAATATTGCATGATCACTATTATTAATGCTTTGCTGAAACTAGTTGGTTTTAAAGGACAGGTTACCATTAATGATGAAATTGAAAAACAGATGGACAGAGTTGTCAAAGAAATGAGACGTCACTTAGAAATGATTGATAAATTAACTACTCGTGAGATCGAACAGGTTGAACTACTTAAACGTATATACGACAAATTGGTTAGAAGA-ATAGCTGACACTATTGACATGTCAAAGGAATTTAATCAGAAGAATATTAGAACGTTAGACGAATGGGAAAACGGAAAAAATCCATATGAACCTTCAGAAGTGACTGCCTCTATGTGA-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Finnished TrimAlignment succesfully
+
+
+[exit 0, 1.0 s]
+$ venv/Scripts/python.exe repo/scripts/run_dege.py -i out/dp.trim.msa -s repo/scripts/ -d 10 -l 18 -o out/dp.top.primer.out
+osition 846
+	finding primer in position 847
+	finding primer in position 848
+	finding primer in position 849
+	finding primer in position 850
+	finding primer in position 851
+	finding primer in position 852
+	finding primer in position 853
+	finding primer in position 854
+	finding primer in position 855
+	finding primer in position 856
+	finding primer in position 857
+	finding primer in position 858
+	finding primer in position 859
+	finding primer in position 860
+	finding primer in position 861
+	finding primer in position 862
+	finding primer in position 863
+	finding primer in position 864
+	finding primer in position 865
+	finding primer in position 866
+	finding primer in position 867
+	finding primer in position 868
+	finding primer in position 869
+	finding primer in position 870
+	finding primer in position 871
+	finding primer in position 872
+	finding primer in position 873
+	finding primer in position 874
+	finding primer in position 875
+	finding primer in position 876
+	finding primer in position 877
+	finding primer in position 878
+	finding primer in position 879
+	finding primer in position 880
+	finding primer in position 881
+	finding primer in position 882
+	finding primer in position 883
+	finding primer in position 884
+	finding primer in position 885
+	finding primer in position 886
+	finding primer in position 887
+	finding primer in position 888
+	finding primer in position 889
+	finding primer in position 890
+	finding primer in position 891
+	finding primer in position 892
+	finding primer in position 893
+	finding primer in position 894
+	finding primer in position 895
+	finding primer in position 896
+	finding primer in position 897
+	finding primer in position 898
+	finding primer in position 899
+	finding primer in position 900
+	finding primer in position 901
+	finding primer in position 902
+	finding primer in position 903
+	finding primer in position 904
+	finding primer in position 905
+	finding primer in position 906
+	finding primer in position 907
+	finding primer in position 908
+	finding primer in position 909
+	finding primer in position 910
+	finding primer in position 911
+	finding primer in position 912
+	finding primer in position 913
+	finding primer in position 914
+	finding primer in position 915
+	finding primer in position 916
+	finding primer in position 917
+	finding primer in position 918
+	finding primer in position 919
+	finding primer in position 920
+	finding primer in position 921
+	finding primer in position 922
+	finding primer in position 923
+	finding primer in position 924
+	finding primer in position 925
+	finding primer in position 926
+	finding primer in position 927
+	finding primer in position 928
+	finding primer in position 929
+	finding primer in position 930
+	finding primer in position 931
+	finding primer in position 932
+	finding primer in position 933
+	finding primer in position 934
+	finding primer in position 935
+	finding primer in position 936
+Finnished DegePrime run succesfully
+
+Run time:	153.633188962936
+INFO 2026-12-17 16:37:51 Total times: 153.8
+
+[exit 0, 154.0 s]
+$ venv/Scripts/python.exe repo/scripts/get_degePrimer_V6.py -i out/dp.top.primer.out -r out/1000.tfa -f 0.5 -s 150,1200 -g 0.2,0.7 -e 4 -d 4 -a TCTTTCCCTACACGACGCTCTTCCGATCT,TGGAGTTCAGACGTGTGCTCTTCCGATCT -m 500 -o out/dp.candidate.primers.txt
+1000 500
+INFO 2026-12-17 16:37:53 Total times: 1.43
+
+[exit 0, 1.8 s]

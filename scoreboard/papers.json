@@ -1,5 +1,18 @@
 [
  {
+  "paper": "multiPrime",
+  "report": "2023-xia-multiprime",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2023-xia-multiprime/REPORT.md",
+  "venue": "iMeta",
+  "year": 2023,
+  "field": "genomics",
+  "area": "Biology",
+  "verdict": "Partially reproduced",
+  "main_issue": "Abstract swaps sensitivity and specificity, and the main input set has no accessions",
+  "finding": "A recount of the supporting tables from their own counts, plus the one primer test whose input ships in the repo. 52 of 55 claims reproduce. All 90 per-virus ratios in Table S9 and the three in Table S8 come back exactly from the counts beside them, and the results text quotes S8 correctly: sensitivity 87%, specificity 94%, accuracy 89%. The abstract gives the sensitivity as 94% and the specificity as 89%, so the labels are shifted; the PMC version still says so and no correction is registered. Each S9 row adds up to the 63 infected specimens, not the 80 of S8, so the per-virus specificity leaves the 17 negative specimens out. On the 1000 rotavirus A sequences in test_data, the repo's own pipeline settings give 94.8% coverage for the best primer pair and 98.5% for the best two, against 98.7% and 100% in the paper. The ordering holds, multiPrime's best pair covers 948 sequences and DegePrime's 710, but the settings behind Figure 1D are not given. The headline comparison, over 96% coverage on 43,016 NCBI sequences against 78% for DegePrime, cannot be rerun: no accession list, query or date is given for that set.",
+  "rerun_date": ""
+ },
+ {
   "paper": "PyWGCNA",
   "report": "2023-rezaie-pywgcna",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2023-rezaie-pywgcna/REPORT.md",
