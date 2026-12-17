@@ -1,5 +1,18 @@
 [
  {
+  "paper": "PyWGCNA",
+  "report": "2023-rezaie-pywgcna",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2023-rezaie-pywgcna/REPORT.md",
+  "venue": "Bioinformatics",
+  "year": 2023,
+  "field": "genomics",
+  "area": "Biology",
+  "verdict": "Partially reproduced",
+  "main_issue": "Deposited gene list has older symbols, which hides the cilium enrichment",
+  "finding": "The 5xFAD analysis from the data the paper deposits in its repo, run with PyWGCNA 1.2.4 and the defaults of its Quick_Start notebook. 7 of the 8 claims we could test reproduce exactly: 17 modules, coral 1335 genes, white 435, Cst7, Tyrobp and Trem2 in coral, coral against age inside 5xFAD (r = 0.44, p = 1.8e-5), white against hippocampus in both genotypes, and the immune and neutrophil GO terms of coral. Two runs put every one of the 23,844 genes in the same module. The miss is the cilium enrichment of white, and it comes from gene names, not from the analysis. The authors' own Enrichr report in the repo has cilium movement at 11/52 genes; from the deposited geneList we get 4/52, adjusted p 0.48. The seven missing genes are in our white module under older symbols (Dnaic2 for DNAI2, Ccdc114 for ODAD1 and so on), because the notebook fetches names live from BioMart while the file the paper points to is older. Renamed with current BioMart symbols, white matches the authors' report term for term, 20 of its top 20 with the same overlap. The 3xTg-AD claims and the two cross-model overlaps were not tested: the data need an AD Knowledge Portal account, and the alternative the authors offer is a pickle, which we do not load.",
+  "rerun_date": ""
+ },
+ {
   "paper": "Matbench Discovery",
   "report": "2025-matbench",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-matbench/REPORT.md",

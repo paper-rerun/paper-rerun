@@ -1,0 +1,85 @@
+{
+ "biomart_ids": 78348,
+ "white": {
+  "genes": 435,
+  "symbols_changed": 26,
+  "significant_terms": 14,
+  "cilium_terms_significant": [
+   [
+    "cilium movement (GO:0003341)",
+    "11/52",
+    1.638079783643333e-05
+   ],
+   [
+    "cilium organization (GO:0044782)",
+    "17/228",
+    0.0022471925427331
+   ],
+   [
+    "cilium assembly (GO:0060271)",
+    "20/314",
+    0.0035944411792363
+   ]
+  ],
+  "top5": [
+   [
+    "cilium movement (GO:0003341)",
+    "11/52",
+    1.638079783643333e-05
+   ],
+   [
+    "axonemal dynein complex assembly (GO:0070286)",
+    "9/32",
+    1.638079783643333e-05
+   ],
+   [
+    "outer dynein arm assembly (GO:0036158)",
+    "6/18",
+    0.0009201970227076824
+   ],
+   [
+    "extracellular matrix organization (GO:0030198)",
+    "21/300",
+    0.0013031612005838
+   ],
+   [
+    "collagen fibril organization (GO:0030199)",
+    "11/89",
+    0.0013115904779165
+   ]
+  ]
+ },
+ "coral": {
+  "genes": 1335,
+  "symbols_changed": 45,
+  "significant_terms": 571,
+  "cilium_terms_significant": [],
+  "top5": [
+   [
+    "neutrophil mediated immunity (GO:0002446)",
+    "115/488",
+    1.5505228520949832e-30
+   ],
+   [
+    "cytokine-mediated signaling pathway (GO:0019221)",
+    "132/621",
+    1.5505228520949832e-30
+   ],
+   [
+    "neutrophil activation involved in immune response (GO:0002283)",
+    "114/485",
+    2.3200560694935133e-30
+   ],
+   [
+    "neutrophil degranulation (GO:0043312)",
+    "113/481",
+    3.566251330492492e-30
+   ],
+   [
+    "cellular response to cytokine stimulus (GO:0071345)",
+    "105/482",
+    4.806851696580041e-25
+   ]
+  ]
+ }
+}

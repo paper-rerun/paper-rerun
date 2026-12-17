@@ -1,0 +1,117 @@
+[
+ {
+  "id": "5x_modules",
+  "paper": 17,
+  "ours": 17,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "5x_coral_size",
+  "paper": 1335,
+  "ours": 1335,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "5x_white_size",
+  "paper": 435,
+  "ours": 435,
+  "verdict": "reproduced"
+ },
+ {
+  "id": "5x_coral_genes",
+  "paper": [
+   "Cst7",
+   "Tyrobp",
+   "Trem2"
+  ],
+  "ours": [
+   "Cst7",
+   "Tyrobp",
+   "Trem2"
+  ],
+  "verdict": "reproduced"
+ },
+ {
+  "id": "5x_coral_age",
+  "paper": "p < 0.05",
+  "ours": {
+   "r": 0.4372,
+   "p": 1.8388573249661347e-05
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "5x_white_hippocampus",
+  "paper": "significant",
+  "ours": {
+   "5xFADHEMI": {
+    "r": 0.5148,
+    "p": 2.4583792487452353e-07
+   },
+   "5xFADWT": {
+    "r": 0.4417,
+    "p": 3.0070084668438225e-06
+   }
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "5x_coral_go",
+  "paper": "immune response, neutrophil activation",
+  "ours": {
+   "significant_terms": 568,
+   "matching": {
+    "immune": 26,
+    "neutrophil": 11
+   }
+  },
+  "verdict": "reproduced"
+ },
+ {
+  "id": "5x_white_go",
+  "paper": "cilium movement, organization, assembly",
+  "ours": {
+   "significant_terms": 4,
+   "matching": {
+    "cilium": 0
+   }
+  },
+  "verdict": "not reproduced"
+ },
+ {
+  "id": "3x_modules",
+  "paper": 17,
+  "ours": null,
+  "verdict": "not tested"
+ },
+ {
+  "id": "3x_darkgray_size",
+  "paper": 380,
+  "ours": null,
+  "verdict": "not tested"
+ },
+ {
+  "id": "3x_white_size",
+  "paper": 434,
+  "ours": null,
+  "verdict": "not tested"
+ },
+ {
+  "id": "runtime",
+  "paper": "2x faster above 16 000 genes",
+  "ours": null,
+  "verdict": "not tested"
+ },
+ {
+  "id": "overlap_coral_darkgray",
+  "paper": "significant",
+  "ours": null,
+  "verdict": "not tested"
+ },
+ {
+  "id": "overlap_white_white",
+  "paper": "significant",
+  "ours": null,
+  "verdict": "not tested"
+ }
+]

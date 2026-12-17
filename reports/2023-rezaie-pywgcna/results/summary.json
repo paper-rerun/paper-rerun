@@ -1,0 +1,24 @@
+{
+ "n_samples": 192,
+ "n_genes": 23844,
+ "power": 9,
+ "module_sizes": {
+  "darkred": 9053,
+  "darkgrey": 4242,
+  "gainsboro": 3010,
+  "brown": 2166,
+  "coral": 1335,
+  "rosybrown": 1151,
+  "silver": 995,
+  "indianred": 548,
+  "white": 435,
+  "black": 318,
+  "dimgrey": 156,
+  "salmon": 121,
+  "red": 81,
+  "tomato": 65,
+  "darksalmon": 61,
+  "maroon": 57,
+  "mistyrose": 50
+ }
+}
