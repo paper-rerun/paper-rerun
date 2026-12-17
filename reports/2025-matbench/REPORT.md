@@ -173,3 +173,11 @@ python -P scripts/03_diagnose.py  # the two readings above
 `data/dl/mbd.zip` has to be fetched first; `data/README.txt` says where from. Needs pandas and numpy, not
 scikit-learn. About a minute of CPU, no GPU. Nothing from the authors or the publisher is redistributed
 here.
+
+## Answered
+
+The maintainer replied on 2026-12-16 and closed the issue. Our reading of the dates was right: both rows were added after v1.3.1 was archived, and the Zenodo reference in the paper was never updated, because the benchmark kept growing while the manuscript was under review. The prediction files do exist in the repository at `3b10be1c`.
+
+That pins the ORB mismatch exactly. The file there is `orbff-mptrj-only-v2-20241014.csv.gz`, added in PR #147, and its date is Table 1's Date Added of 2024-10-14 to the day, while the v1.3.1 deposit we recounted from holds `orbff-mptrj-only-v1-20240827.csv.gz`. So the nine metrics we could not reproduce for that row were computed from a later version of the model than the deposit carries, which is why ten of eleven models reproduced exactly and this one did not. eqV2 S DeNS, absent from the deposit altogether, is in the same commit as `eqV2-s-dens-mp.csv.gz` from PR #146.
+
+We did not re-run either row against those files. The recount stands as a recount of the cited deposit, which is what the paper points a reader at.
