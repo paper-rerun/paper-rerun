@@ -1,5 +1,18 @@
 [
  {
+  "paper": "ACT DR6 ΛCDM",
+  "report": "2025-louis-act-dr6-lcdm",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-louis-act-dr6-lcdm/REPORT.md",
+  "venue": "JCAP",
+  "year": 2025,
+  "field": "cosmology",
+  "area": "Physics",
+  "verdict": "Partially reproduced",
+  "main_issue": "The P-ACT-LB chain on LAMBDA needs burn-in 0.5 to give the abstract's H0, and the release does not say so",
+  "finding": "A recount of the ΛCDM parameter table (Table 2) from the cobaya chains the collaboration put on LAMBDA, five columns (ACT, Planck, W-ACT, P-ACT, P-ACT-LB). 50 of 67 testable values reproduce under the rule we froze (burn-in 0.3, half the 68% width); 33 have no column in the chains. The misses sit mostly in P-ACT-LB, the column quoted in the abstract: at burn-in 0.3 its CAMB run has not converged (Gelman-Rubin R-1 = 0.05, the four chains 0.4σ apart) and gives H0 = 68.18 ± 0.33 against the printed 68.22 ± 0.36. Discarding half of each chain gives 68.22 ± 0.36, and the CLASS run of the same combination gives it already at 0.3. With burn-in 0.5 and the posterior std as the error, 65 of 67 values come back. The release does not state the burn-in.",
+  "rerun_date": ""
+ },
+ {
   "paper": "multiPrime",
   "report": "2023-xia-multiprime",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2023-xia-multiprime/REPORT.md",

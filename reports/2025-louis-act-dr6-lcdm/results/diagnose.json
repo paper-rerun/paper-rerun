@@ -1,0 +1,130 @@
+{
+ "ACT:H0": {
+  "printed": "66.11 ± 0.79",
+  "actbase_lcdm_camb burn 0.0": "66.113 std 0.791 half68 0.781",
+  "actbase_lcdm_camb burn 0.3": "66.116 std 0.784 half68 0.777",
+  "actbase_lcdm_camb per-chain means": "66.129 66.137 66.105 66.092",
+  "actbase_lcdm_camb burn 0.5": "66.115 std 0.787 half68 0.777"
+ },
+ "P-ACT-LB:omegabh2": {
+  "printed": "2.256 ± 0.011",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "2.2624 std 0.0291 half68 0.0115",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "2.2548 std 0.0102 half68 0.0102",
+  "p-actbase-l-b_lcdm_camb per-chain means": "2.2543 2.2533 2.2549 2.2567",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "2.2559 std 0.0107 half68 0.0108",
+  "p-actbase-l-b_lcdm_class burn 0.3": "2.2557 half68 0.0106"
+ },
+ "P-ACT-LB:ns": {
+  "printed": "0.9743 ± 0.0034",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "0.97476 std 0.00466 half68 0.00376",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "0.97389 std 0.00341 half68 0.00346",
+  "p-actbase-l-b_lcdm_camb per-chain means": "0.97419 0.97325 0.97415 0.97375",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "0.97426 std 0.00338 half68 0.00334",
+  "p-actbase-l-b_lcdm_class burn 0.3": "0.97382 half68 0.0033"
+ },
+ "P-ACT-LB:H0": {
+  "printed": "68.22 ± 0.36",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "68.375 std 0.743 half68 0.376",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "68.18 std 0.341 half68 0.333",
+  "p-actbase-l-b_lcdm_camb per-chain means": "68.179 68.117 68.172 68.253",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "68.222 std 0.357 half68 0.355",
+  "p-actbase-l-b_lcdm_class burn 0.3": "68.217 half68 0.36"
+ },
+ "P-ACT-LB:Omega_m": {
+  "printed": "30.32 ± 0.48",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "30.155 std 0.863 half68 0.512",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "30.375 std 0.469 half68 0.459",
+  "p-actbase-l-b_lcdm_camb per-chain means": "30.371 30.46 30.38 30.287",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "30.321 std 0.483 half68 0.481",
+  "p-actbase-l-b_lcdm_class burn 0.3": "30.329 half68 0.485"
+ },
+ "P-ACT-LB:Omega_Lambda": {
+  "printed": "69.67 ± 0.48",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "69.837 std 0.863 half68 0.512",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "69.618 std 0.469 half68 0.459",
+  "p-actbase-l-b_lcdm_camb per-chain means": "69.622 69.533 69.612 69.705",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "69.671 std 0.483 half68 0.481"
+ },
+ "P-ACT-LB:sigma8": {
+  "printed": "0.8126 ± 0.0046",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "0.81322 std 0.00491 half68 0.00465",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "0.81271 std 0.00435 half68 0.00437",
+  "p-actbase-l-b_lcdm_camb per-chain means": "0.81332 0.81281 0.81267 0.8119",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "0.81257 std 0.00462 half68 0.00465",
+  "p-actbase-l-b_lcdm_class burn 0.3": "0.81234 half68 0.00454"
+ },
+ "P-ACT-LB:YHe": {
+  "printed": "2459.37 ± 0.46",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "2459.6 std 1.21 half68 0.493",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "2459.3 std 0.436 half68 0.438",
+  "p-actbase-l-b_lcdm_camb per-chain means": "2459.3 2459.3 2459.3 2459.4",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "2459.4 std 0.457 half68 0.469",
+  "p-actbase-l-b_lcdm_class burn 0.3": "2459.4 half68 0.45"
+ },
+ "P-ACT-LB:z_star": {
+  "printed": "1089.47 ± 0.18",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "1089.4 std 0.461 half68 0.182",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "1089.5 std 0.163 half68 0.159",
+  "p-actbase-l-b_lcdm_camb per-chain means": "1089.5 1089.5 1089.5 1089.5",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "1089.5 std 0.175 half68 0.176"
+ },
+ "P-ACT-LB:r_star": {
+  "printed": "144.85 ± 0.22",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "144.86 std 0.245 half68 0.227",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "144.83 std 0.22 half68 0.216",
+  "p-actbase-l-b_lcdm_camb per-chain means": "144.84 144.8 144.83 144.85",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "144.85 std 0.215 half68 0.214"
+ },
+ "P-ACT-LB:z_drag": {
+  "printed": "1060.21 ± 0.23",
+  "p-actbase-l-b_lcdm_camb burn 0.0": "1060.3 std 0.568 half68 0.261",
+  "p-actbase-l-b_lcdm_camb burn 0.3": "1060.2 std 0.228 half68 0.232",
+  "p-actbase-l-b_lcdm_camb per-chain means": "1060.2 1060.2 1060.2 1060.2",
+  "p-actbase-l-b_lcdm_camb burn 0.5": "1060.2 std 0.232 half68 0.235"
+ },
+ "P-ACT:100*theta_MC": {
+  "printed": "104.073 ± 0.025",
+  "p-actbase_lcdm_camb burn 0.0": "104.07 std 0.0261 half68 0.0262",
+  "p-actbase_lcdm_camb burn 0.3": "104.07 std 0.0258 half68 0.026",
+  "p-actbase_lcdm_camb per-chain means": "104.07 104.07 104.07 104.07",
+  "p-actbase_lcdm_camb burn 0.5": "104.07 std 0.0255 half68 0.0256"
+ },
+ "P-ACT:Omega_m": {
+  "printed": "31.16 ± 0.71",
+  "p-actbase_lcdm_camb burn 0.0": "31.172 std 0.713 half68 0.698",
+  "p-actbase_lcdm_camb burn 0.3": "31.17 std 0.709 half68 0.693",
+  "p-actbase_lcdm_camb per-chain means": "31.19 31.157 31.194 31.125",
+  "p-actbase_lcdm_camb burn 0.5": "31.161 std 0.712 half68 0.694",
+  "p-actbase_lcdm_class burn 0.3": "31.153 half68 0.719"
+ },
+ "P-ACT:Omega_Lambda": {
+  "printed": "68.83 ± 0.71",
+  "p-actbase_lcdm_camb burn 0.0": "68.82 std 0.713 half68 0.698",
+  "p-actbase_lcdm_camb burn 0.3": "68.822 std 0.71 half68 0.693",
+  "p-actbase_lcdm_camb per-chain means": "68.802 68.835 68.798 68.867",
+  "p-actbase_lcdm_camb burn 0.5": "68.832 std 0.712 half68 0.694"
+ },
+ "P-ACT:sigma8": {
+  "printed": "0.8149 ± 0.0063",
+  "p-actbase_lcdm_camb burn 0.0": "0.81517 std 0.0065 half68 0.00629",
+  "p-actbase_lcdm_camb burn 0.3": "0.81505 std 0.00627 half68 0.00622",
+  "p-actbase_lcdm_camb per-chain means": "0.81541 0.81484 0.81521 0.81462",
+  "p-actbase_lcdm_camb burn 0.5": "0.81489 std 0.00629 half68 0.00621",
+  "p-actbase_lcdm_class burn 0.3": "0.81454 half68 0.00617"
+ },
+ "P-ACT:YHe": {
+  "printed": "2459.10 ± 0.48",
+  "p-actbase_lcdm_camb burn 0.0": "2459.1 std 0.487 half68 0.475",
+  "p-actbase_lcdm_camb burn 0.3": "2459.1 std 0.476 half68 0.469",
+  "p-actbase_lcdm_camb per-chain means": "2459.1 2459.1 2459.1 2459.1",
+  "p-actbase_lcdm_camb burn 0.5": "2459.1 std 0.475 half68 0.47",
+  "p-actbase_lcdm_class burn 0.3": "2459.1 half68 0.474"
+ },
+ "Planck:sigma8": {
+  "printed": "0.8151 ± 0.0066",
+  "planck_lcdm_camb burn 0.0": "0.81549 std 0.00867 half68 0.00674",
+  "planck_lcdm_camb burn 0.3": "0.81537 std 0.00677 half68 0.00672",
+  "planck_lcdm_camb per-chain means": "0.81525 0.81533 0.81553 0.81536",
+  "planck_lcdm_camb burn 0.5": "0.81532 std 0.00685 half68 0.00679"
+ }
+}

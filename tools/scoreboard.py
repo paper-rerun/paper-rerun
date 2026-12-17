@@ -36,6 +36,7 @@ AREAS = {
 
 # The main thing each rerun found, in one category, read from the report
 MAIN_ISSUE = {
+	"2025-louis-act-dr6-lcdm": "The P-ACT-LB chain on LAMBDA needs burn-in 0.5 to give the abstract's H0, and the release does not say so",
 	"2023-xia-multiprime": "Abstract swaps sensitivity and specificity, and the main input set has no accessions",
 	"2023-rezaie-pywgcna": "Deposited gene list has older symbols, which hides the cilium enrichment",
 	"2025-matbench": "Two newest table rows are not in the cited deposit",

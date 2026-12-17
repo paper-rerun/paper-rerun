@@ -1,0 +1,20 @@
+{
+ "actbase_lcdm_camb burn 0.0": 0.0047,
+ "actbase_lcdm_camb burn 0.3": 0.0013,
+ "actbase_lcdm_camb burn 0.5": 0.0031,
+ "planck_lcdm_camb burn 0.0": 0.0063,
+ "planck_lcdm_camb burn 0.3": 0.0035,
+ "planck_lcdm_camb burn 0.5": 0.0041,
+ "w-actbase_lcdm_camb burn 0.0": 0.0066,
+ "w-actbase_lcdm_camb burn 0.3": 0.0044,
+ "w-actbase_lcdm_camb burn 0.5": 0.0044,
+ "p-actbase_lcdm_camb burn 0.0": 0.0028,
+ "p-actbase_lcdm_camb burn 0.3": 0.004,
+ "p-actbase_lcdm_camb burn 0.5": 0.006,
+ "p-actbase-l-b_lcdm_camb burn 0.0": 0.3299,
+ "p-actbase-l-b_lcdm_camb burn 0.3": 0.0504,
+ "p-actbase-l-b_lcdm_camb burn 0.5": 0.0063,
+ "p-actbase-l-b_lcdm_class burn 0.0": 0.0252,
+ "p-actbase-l-b_lcdm_class burn 0.3": 0.002,
+ "p-actbase-l-b_lcdm_class burn 0.5": 0.004
+}
