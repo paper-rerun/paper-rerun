@@ -234,8 +234,8 @@
   "kind": "Issue",
   "paper": "Cellpose3",
   "repository": "MouseLand/cellpose",
-  "ask": "Release the noisy test sets behind Fig. 1, 3 and 4.",
-  "status": "posted"
+  "ask": "Release the nuclei Poisson test set (Fig. 3b) and the blur and downsample sets (Fig. 4b). We first asked for Fig. 1 too, which was already public.",
+  "status": "answered"
  },
  {
   "kind": "Issue",

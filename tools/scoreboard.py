@@ -66,7 +66,7 @@ MAIN_ISSUE = {
 	"2025-dauparas-ligandmpnn": "Code differs from the Methods",
 	"2024-madhavacheril-act-dr6": "New dependency release breaks the code",
 	"2023-deng-chgnet": "Test split not published",
-	"2025-stringer-cellpose3": "Test data not released",
+	"2025-stringer-cellpose3": "Test sets behind two of the figures not found",
 	"2025-zhai-plantcad": "More compute than one home GPU",
 	"2025-fallahpour-codontransformer": "Source Data table corrupt on deposit",
 	"2025-lefebvre-nellie": "Scoring code penalises the baselines",

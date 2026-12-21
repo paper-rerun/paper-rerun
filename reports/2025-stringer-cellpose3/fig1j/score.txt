@@ -1,0 +1,20 @@
+curve   noisy   IoU 0.5  paper 0.427  ours 0.4294  diff +0.0024  ok
+curve   noisy   IoU 0.6  paper 0.370  ours 0.3704  diff +0.0004  ok
+curve   noisy   IoU 0.7  paper 0.287  ours 0.2876  diff +0.0006  ok
+printed noisy   image 2  paper 0.53   ours 0.5263  ok
+curve   rec     IoU 0.5  paper 0.631  ours 0.6348  diff +0.0038  ok
+curve   rec     IoU 0.6  paper 0.548  ours 0.5496  diff +0.0016  ok
+curve   rec     IoU 0.7  paper 0.429  ours 0.4326  diff +0.0036  ok
+curve   rec     IoU 0.8  paper 0.233  ours 0.2370  diff +0.0040  ok
+printed rec     image 2  paper 0.81   ours 0.8000  MISS
+curve   seg     IoU 0.5  paper 0.686  ours 0.6879  diff +0.0019  ok
+curve   seg     IoU 0.6  paper 0.607  ours 0.6124  diff +0.0054  ok
+curve   seg     IoU 0.7  paper 0.494  ours 0.4953  diff +0.0013  ok
+curve   seg     IoU 0.8  paper 0.293  ours 0.3042  diff +0.0112  MISS
+printed seg     image 2  paper 0.85   ours 0.8455  ok
+curve   perseg  IoU 0.5  paper 0.680  ours 0.6870  diff +0.0070  ok
+curve   perseg  IoU 0.6  paper 0.612  ours 0.6137  diff +0.0017  ok
+curve   perseg  IoU 0.7  paper 0.507  ours 0.5102  diff +0.0032  ok
+curve   perseg  IoU 0.8  paper 0.309  ours 0.3144  diff +0.0054  ok
+printed perseg  image 2  paper 0.86   ours 0.8636  ok
+curve 14/15, printed 3/4

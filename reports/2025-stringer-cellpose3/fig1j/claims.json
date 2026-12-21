@@ -1,0 +1,63 @@
+{
+ "figure": "Fig. 1j, mean AP over 68 cyto2 test images with Poisson noise",
+ "rule_curve": "abs(ours - paper) <= 0.01, the reading precision of the figure",
+ "rule_printed": "ours rounds to the printed 2 decimals",
+ "curve_y_pixels": {
+  "noisy": {
+   "0.5": 1134.5,
+   "0.6": 1176,
+   "0.7": 1237.5
+  },
+  "rec": {
+   "0.5": 984,
+   "0.6": 1045,
+   "0.7": 1132.5,
+   "0.8": 1277
+  },
+  "seg": {
+   "0.5": 943.5,
+   "0.6": 1001.5,
+   "0.7": 1085,
+   "0.8": 1233
+  },
+  "perseg": {
+   "0.5": 947.5,
+   "0.6": 998,
+   "0.7": 1075.5,
+   "0.8": 1221.5
+  }
+ },
+ "printed_ap50_image_2": {
+  "noisy": 0.53,
+  "rec": 0.81,
+  "seg": 0.85,
+  "perseg": 0.86
+ },
+ "not_tested": "Noise2Void, Noise2Self (need training), retrained model cyto2_noisy (not on the model server), noisy at 0.8 (hidden under another curve)",
+ "curve": {
+  "noisy": {
+   "0.5": 0.427,
+   "0.6": 0.37,
+   "0.7": 0.287
+  },
+  "rec": {
+   "0.5": 0.631,
+   "0.6": 0.548,
+   "0.7": 0.429,
+   "0.8": 0.233
+  },
+  "seg": {
+   "0.5": 0.686,
+   "0.6": 0.607,
+   "0.7": 0.494,
+   "0.8": 0.293
+  },
+  "perseg": {
+   "0.5": 0.68,
+   "0.6": 0.612,
+   "0.7": 0.507,
+   "0.8": 0.309
+  }
+ },
+ "frozen_at": "2026-12-21T15:44:10-03:00"
+}

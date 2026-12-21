@@ -5,10 +5,12 @@
 - Data:
   - CARE test data (Drosophila wing `Projection_Flywing`, `Denoising_Tribolium`), CC0, Edmond doi:10.17617/3.FDFZOF (the old publications.mpi-cbg.de links return 404)
   - Two-photon ribo-jGCaMP8s dataset from this paper, CC BY-NC 4.0, figshare doi:10.25378/janelia.27854442 (files 1, 3, 4, 5, 6, which are the ones `real_examples_ribo` reads)
+  - Fig. 1j test set: https://www.cellpose.org/static/data/test_poisson.npz (29,352,640 bytes, sha256 `4d60000da8bad2266faf250dd43f378d2c14975b905302d05ab8e45930772f87`)
   - Models: released `denoise_cyto2`, `denoise_nuclei`, `cyto2`, `nuclei` weights, downloaded automatically by cellpose
-- Target: segmentation AP@0.5 on noisy vs Cellpose3-denoised images for the real-data experiments: Fig. 2b,c (Drosophila wing), Fig. 2d,e (two-photon, dense and sparse expression, 1 to 64 averaged frames), Fig. 3c,d (Tribolium). The synthetic-noise benchmarks on the Cellpose test sets (Fig. 1j, 3b, 4b, deblurring and upsampling) were **not** run, see "Scope".
-- Verdict: **Partially reproduced**. Every number we could run matches the paper (all 46 values within figure-reading precision; the 6 values printed on the figures match to 2 decimals). The headline synthetic benchmark could not be run without a human accepting the dataset terms, and its noisy test files were never released.
-- Date: 2026-10-22
+- Target: segmentation AP@0.5 on noisy vs Cellpose3-denoised images for the real-data experiments: Fig. 2b,c (Drosophila wing), Fig. 2d,e (two-photon, dense and sparse expression, 1 to 64 averaged frames), Fig. 3c,d (Tribolium). Added on 2026-12-21: Fig. 1j, the main synthetic benchmark. The other synthetic ones (Fig. 3b, 4b, deblurring and upsampling) were **not** run, see "Scope".
+- Verdict: **Partially reproduced**. All 46 values on real data match within figure-reading precision. On the main synthetic benchmark, Fig. 1j, 17 of the 19 values we froze reproduce and the other two miss by 0.01. We could not find the test sets behind Fig. 3b and 4b.
+- Date: 2026-10-22, Fig. 1j added 2026-12-21
+- Correction, 2026-12-21: this report used to say that the noisy test files behind the main benchmark were never released. That was wrong. The Poisson set for the 68 cyto2 images has been at https://www.cellpose.org/static/data/test_poisson.npz since February 2024, and the repository's own `notebooks/run_cellpose3.ipynb` links to it. We missed it, and Carsen Stringer pointed us to it in [#1499](https://github.com/MouseLand/cellpose/issues/1499).
 - Hardware: Ryzen 9 3900X, 64 GB RAM, RTX 2070 SUPER 8 GB, WSL2 Ubuntu 24.04
 
 ## Results
@@ -61,12 +63,31 @@ The 4-frame dense row is also the IoU=0.5 point of the Fig. 2e left curve (paper
 
 The paper's claim holds on real data. Cellpose3 denoising roughly doubles to triples AP@0.5 at the lowest signal levels (wing 0.28 to 0.76, Tribolium 0.05 to 0.31, two-photon single frame 0.17 to 0.30), and the gap closes as signal increases.
 
+### Fig. 1j, added 2026-12-21
+
+Mean AP over the 68 cyto2 test images with Poisson noise. We froze 19 values from the figure before computing any AP (`fig1j/claims.json`): 15 points read off the curves, which count as matching within 0.01, and the 4 AP@0.5 values printed under the example image, which have to round to the same 2 decimals. **17 of 19 match.**
+
+| Images | IoU 0.5, paper / ours | IoU 0.6 | IoU 0.7 | IoU 0.8 | Example image, printed / ours |
+|---|---|---|---|---|---|
+| Noisy | 0.427 / 0.429 | 0.370 / 0.370 | 0.287 / 0.288 | not read | 0.53 / 0.526 |
+| Reconstruction loss | 0.631 / 0.635 | 0.548 / 0.550 | 0.429 / 0.433 | 0.233 / 0.237 | 0.81 / 0.800 (**miss**) |
+| Segmentation loss | 0.686 / 0.688 | 0.607 / 0.612 | 0.494 / 0.495 | 0.293 / 0.304 (**miss**) | 0.85 / 0.845 |
+| Perceptual + segmentation loss (Cellpose3) | 0.680 / 0.687 | 0.612 / 0.614 | 0.507 / 0.510 | 0.309 / 0.314 | 0.86 / 0.864 |
+
+The noisy row scores the masks the authors stored in the file. The other three rows are our own runs of the released models on the noisy images, with the calls and settings of `seg_eval_cp3()`. When we also segment the noisy images ourselves, the mean AP@0.5 is 0.432 instead of 0.429, and the example image gets 62 matched cells instead of 60. So their run and ours are not identical cell by cell. Ours was on CPU, and we did not look for the cause.
+
+The two misses, checked after scoring:
+
+- Reconstruction loss, example image: 88 matched cells, 5 false positives and 17 missed cells give 0.800. One more matched cell or one false positive fewer gives a value that rounds to the printed 0.81.
+- Segmentation loss at IoU 0.8: the curve is steep there, about 0.0045 AP per pixel column. Our frozen reading of 0.293 is one column to the right of the axis tick. At the tick the line reads 0.298, which is 0.006 from ours (`fig1j/axes.log`). We keep it as a miss, because the reading was frozen first.
+
+Not tested: Noise2Void and Noise2Self (they need training), the retrained `cyto2_noisy` model (not on the model server), and the noisy curve at IoU 0.8 (hidden under another curve).
+
+The npz holds pickled objects, so `fig1j/02_extract.py` copies the arrays out without unpickling it.
+
 ### Scope: what was not run and why
 
-The main benchmark (Fig. 1j, 3b, 4b and Extended Data Figs. 2 to 5: 68 cyto2 and 111 nuclei test images with synthetic Poisson noise, blur and downsampling) needs two things that are not publicly available without human action:
-
-1. **The clean test images.** The Cellpose dataset at https://www.cellpose.org/dataset is gated behind HHMI "Research Content Terms and Conditions" and an email form. An automated agent should not accept terms or submit personal data, so this needs a human.
-2. **The noisy test files.** `seg_eval_cp3()` loads `noisy_test/test_poisson.npy`, `test_blur.npy` and `test_downsample.npy`. These are not in the repo, in the paper's data availability statement, on figshare, or in any GitHub issue we could find. The Methods say the noise level was set per image "to reduce the segmentation performance of 'cyto2' or 'nuclei' on the image by 50%" (Poisson scale 0.5 to 80, blur s.d. 0.5 to 10, downsampling 2 to 6), but the calibration code and the per-image values are not published. Rebuilding them would give a different test set, so its numbers would not be directly comparable.
+The other synthetic benchmarks (Fig. 3b, 4b and Extended Data Figs. 2 to 5: nuclei images with Poisson noise, blur and downsampling on both sets) need test files we could not find. `seg_eval_cp3()` loads `test_poisson.npy`, `test_blur.npy` and `test_downsample.npy` for cyto2 and for nuclei. Only the cyto2 Poisson file turned up; `test_blur.npz` and `test_downsample.npz` at the same address return 404. The Methods say the noise level was set per image "to reduce the segmentation performance of 'cyto2' or 'nuclei' on the image by 50%", but the calibration code is not published, so a set we built ourselves would not be directly comparable. We asked for them in [#1499](https://github.com/MouseLand/cellpose/issues/1499).
 
 The Noise2Void, Noise2Self, CARE and DenoiSeg baselines were also out of scope: they need training, and the target was noisy vs Cellpose3.
 
@@ -94,14 +115,10 @@ Pitfalls worth knowing:
 
 ## Notes for the authors
 
-Draft issue (not posted):
+Posted as [#1499](https://github.com/MouseLand/cellpose/issues/1499) on 2026-10-23. It asked for the noisy test sets behind Fig. 1j, 3b and 4b. The authors answered on 2026-12-21 with the link to the cyto2 Poisson file, which we had missed. Still open: the nuclei Poisson set (Fig. 3b) and the blur and downsample sets (Fig. 4b).
 
-> **Paper 3.0 scripts: noisy test sets for Fig. 1/3/4 are not downloadable**
->
-> Hi, thanks for releasing the analysis scripts with Cellpose3. We reran the real-data denoising analyses (Fig. 2b-e, 3c-d) with v3.1.1.1 and the released models, and every value matches the figures, including the printed example APs.
->
-> We could not rerun Fig. 1j / 3b / 4b because `seg_eval_cp3()` needs `noisy_test/test_poisson.npy`, `test_blur.npy` and `test_downsample.npy`, which we could not find anywhere. The per-image noise levels were calibrated to halve cyto2/nuclei AP, so they cannot be regenerated exactly from the Methods. Would it be possible to upload these files (or the per-image noise parameters and seeds) next to the cyto2 test set?
->
+The first version of this report also listed:
+
 > Some small things we noticed along the way:
 > - Fig. 3d labels the Tribolium laser powers 0.2 / 0.3 / 0.5 mW, but the test tifs are named `nGFP_0.1_0.2_0.5_20_*.tif` and `real_examples()` uses stacks 0, 1, 2, i.e. 0.1 / 0.2 / 0.5 mW (with 20 mW as ground truth). The CARE paper also lists 0.1 / 0.2 / 0.5 mW.
 > - The CARE download links in the `analysis.py` comment (publications.mpi-cbg.de/publications-sites/7207/) now return 404. The data is at Edmond, doi:10.17617/3.FDFZOF.
@@ -114,6 +131,7 @@ We found none: no ReScience C article, and no GitHub issue in MouseLand/cellpose
 ## Files
 
 - `run_real.py`, `summarize.py`: driver and summary
+- `fig1j/`: frozen values, scripts, logs and score of the Fig. 1j recount
 - `env/requirements.lock.txt`, `env/download_data.sh`, `env/run_all.sh`
 - `logs/care.log`, `logs/ribo.log`, `logs/summary.txt`, `logs/results.json`, `logs/care_ap_curves_*.png` (the authors' own quick AP-vs-IoU plots)
 - `paper_text/`: paper full text from Europe PMC (PMC11903308) and the figure PNGs used to read the paper's values

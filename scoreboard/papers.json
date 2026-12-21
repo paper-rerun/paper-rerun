@@ -476,8 +476,8 @@
   "field": "cell imaging",
   "area": "Biology",
   "verdict": "Partially reproduced",
-  "main_issue": "Test data not released",
-  "finding": "All 46 values on real microscopy data match within 0.01. The noisy test images behind the main benchmark were never released.",
+  "main_issue": "Test sets behind two of the figures not found",
+  "finding": "All 46 values on real microscopy data match within 0.01. On the main synthetic benchmark, Fig. 1j, 17 of 19 frozen values reproduce and the other two miss by 0.01. The nuclei, blur and downsample test sets of Fig. 3b and 4b were not found. Corrected on 2026-12-21: we had said the Fig. 1j test images were never released, but they have been public since February 2024.",
   "rerun_date": "2026-10-22"
  },
  {

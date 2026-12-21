@@ -1,0 +1,3 @@
+noisy, authors' masks tp fp fn 60.0 9.0 45.0 ap 0.5263 | ap with one cell fewer or more: [0.531, 0.5398, 0.5351]
+noisy, our rerun tp fp fn 62.0 9.0 43.0 ap 0.5439 | ap with one cell fewer or more: [0.5487, 0.5575, 0.5526]
+rec tp fp fn 88.0 5.0 17.0 ap 0.8 | ap with one cell fewer or more: [0.8073, 0.8165, 0.8091]
