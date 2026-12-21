@@ -89,7 +89,7 @@ back the printed table with burn-in 0.5 and the std, and that with 0.3 the P-ACT
 
 ## Notes for the authors
 
-Draft, not sent. The natural place is the release contact on LAMBDA, since the chains aren't in a GitHub
+Sent by e-mail on 2026-12-21 to the release contact on LAMBDA, since the chains aren't in a GitHub
 repository:
 
 > **ACT DR6.02 chains: which burn-in reproduces Table 2 of Louis et al. 2025?**
