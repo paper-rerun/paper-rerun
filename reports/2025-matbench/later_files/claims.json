@@ -1,0 +1,144 @@
+{
+ "rule": "as frozen_rule in claims.json (sha256 1118bbec...), v1.3.1 truth and metrics, only the prediction file changes",
+ "commit": "3b10be1c997f43682dba495009b77b3cc68af5ec",
+ "files": {
+  "ORB MPtrj": {
+   "path": "models/orb/orbff-mptrj-only-v2-20241014.csv.gz",
+   "pred_col": "e_form_per_atom_orb",
+   "git_blob": "0180cc0d6e3d9fe1693af31cdda9e33c92cfd99c"
+  },
+  "eqV2 S DeNS": {
+   "path": "models/eqV2/eqV2-s-dens-mp.csv.gz",
+   "pred_col": "e_form_per_atom_eqV2-31M-dens-MP-p5",
+   "git_blob": "ea3a545bc173d1ff4ed3fc6388e0b8595bfd0e4e"
+  }
+ },
+ "claims": [
+  {
+   "id": "ORB_MPtrj_F1",
+   "model": "ORB MPtrj",
+   "metric": "F1",
+   "printed": 0.765,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_DAF",
+   "model": "ORB MPtrj",
+   "metric": "DAF",
+   "printed": 4.702,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_Prec",
+   "model": "ORB MPtrj",
+   "metric": "Prec",
+   "printed": 0.719,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_Acc",
+   "model": "ORB MPtrj",
+   "metric": "Acc",
+   "printed": 0.922,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_TPR",
+   "model": "ORB MPtrj",
+   "metric": "TPR",
+   "printed": 0.817,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_TNR",
+   "model": "ORB MPtrj",
+   "metric": "TNR",
+   "printed": 0.941,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_MAE",
+   "model": "ORB MPtrj",
+   "metric": "MAE",
+   "printed": 0.045,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_RMSE",
+   "model": "ORB MPtrj",
+   "metric": "RMSE",
+   "printed": 0.091,
+   "step": 0.001
+  },
+  {
+   "id": "ORB_MPtrj_R2",
+   "model": "ORB MPtrj",
+   "metric": "R2",
+   "printed": 0.756,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_F1",
+   "model": "eqV2 S DeNS",
+   "metric": "F1",
+   "printed": 0.815,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_DAF",
+   "model": "eqV2 S DeNS",
+   "metric": "DAF",
+   "printed": 5.042,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_Prec",
+   "model": "eqV2 S DeNS",
+   "metric": "Prec",
+   "printed": 0.771,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_Acc",
+   "model": "eqV2 S DeNS",
+   "metric": "Acc",
+   "printed": 0.941,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_TPR",
+   "model": "eqV2 S DeNS",
+   "metric": "TPR",
+   "printed": 0.864,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_TNR",
+   "model": "eqV2 S DeNS",
+   "metric": "TNR",
+   "printed": 0.953,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_MAE",
+   "model": "eqV2 S DeNS",
+   "metric": "MAE",
+   "printed": 0.036,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_RMSE",
+   "model": "eqV2 S DeNS",
+   "metric": "RMSE",
+   "printed": 0.085,
+   "step": 0.001
+  },
+  {
+   "id": "eqV2_S_DeNS_R2",
+   "model": "eqV2 S DeNS",
+   "metric": "R2",
+   "printed": 0.788,
+   "step": 0.001
+  }
+ ]
+}

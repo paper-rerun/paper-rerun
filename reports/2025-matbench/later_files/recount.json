@@ -1,0 +1,219 @@
+{
+ "tally": {
+  "match": 18,
+  "near": 0,
+  "miss": 0
+ },
+ "dropped": {
+  "ORB MPtrj": {
+   "missing": 0,
+   "over_threshold": 2
+  },
+  "eqV2 S DeNS": {
+   "missing": 349,
+   "over_threshold": 2
+  }
+ },
+ "results": [
+  {
+   "id": "ORB_MPtrj_F1",
+   "model": "ORB MPtrj",
+   "metric": "F1",
+   "printed": 0.765,
+   "step": 0.001,
+   "got": 0.765,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_DAF",
+   "model": "ORB MPtrj",
+   "metric": "DAF",
+   "printed": 4.702,
+   "step": 0.001,
+   "got": 4.702,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_Prec",
+   "model": "ORB MPtrj",
+   "metric": "Prec",
+   "printed": 0.719,
+   "step": 0.001,
+   "got": 0.719,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_Acc",
+   "model": "ORB MPtrj",
+   "metric": "Acc",
+   "printed": 0.922,
+   "step": 0.001,
+   "got": 0.922,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_TPR",
+   "model": "ORB MPtrj",
+   "metric": "TPR",
+   "printed": 0.817,
+   "step": 0.001,
+   "got": 0.817,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_TNR",
+   "model": "ORB MPtrj",
+   "metric": "TNR",
+   "printed": 0.941,
+   "step": 0.001,
+   "got": 0.941,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_MAE",
+   "model": "ORB MPtrj",
+   "metric": "MAE",
+   "printed": 0.045,
+   "step": 0.001,
+   "got": 0.045,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_RMSE",
+   "model": "ORB MPtrj",
+   "metric": "RMSE",
+   "printed": 0.091,
+   "step": 0.001,
+   "got": 0.091,
+   "score": "match"
+  },
+  {
+   "id": "ORB_MPtrj_R2",
+   "model": "ORB MPtrj",
+   "metric": "R2",
+   "printed": 0.756,
+   "step": 0.001,
+   "got": 0.756,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_F1",
+   "model": "eqV2 S DeNS",
+   "metric": "F1",
+   "printed": 0.815,
+   "step": 0.001,
+   "got": 0.815,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_DAF",
+   "model": "eqV2 S DeNS",
+   "metric": "DAF",
+   "printed": 5.042,
+   "step": 0.001,
+   "got": 5.042,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_Prec",
+   "model": "eqV2 S DeNS",
+   "metric": "Prec",
+   "printed": 0.771,
+   "step": 0.001,
+   "got": 0.771,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_Acc",
+   "model": "eqV2 S DeNS",
+   "metric": "Acc",
+   "printed": 0.941,
+   "step": 0.001,
+   "got": 0.941,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_TPR",
+   "model": "eqV2 S DeNS",
+   "metric": "TPR",
+   "printed": 0.864,
+   "step": 0.001,
+   "got": 0.864,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_TNR",
+   "model": "eqV2 S DeNS",
+   "metric": "TNR",
+   "printed": 0.953,
+   "step": 0.001,
+   "got": 0.953,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_MAE",
+   "model": "eqV2 S DeNS",
+   "metric": "MAE",
+   "printed": 0.036,
+   "step": 0.001,
+   "got": 0.036,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_RMSE",
+   "model": "eqV2 S DeNS",
+   "metric": "RMSE",
+   "printed": 0.085,
+   "step": 0.001,
+   "got": 0.085,
+   "score": "match"
+  },
+  {
+   "id": "eqV2_S_DeNS_R2",
+   "model": "eqV2 S DeNS",
+   "metric": "R2",
+   "printed": 0.788,
+   "step": 0.001,
+   "got": 0.788,
+   "score": "match"
+  }
+ ],
+ "raw": {
+  "ORB MPtrj": {
+   "F1": 0.7649120839058864,
+   "DAF": 4.70230394777765,
+   "Prec": 0.7188488298545225,
+   "Acc": 0.9221952034452034,
+   "TPR": 0.8172829148438905,
+   "TNR": 0.9414213075326444,
+   "MAE": 0.04455453667953668,
+   "RMSE": 0.09097603543781611,
+   "R2": 0.7559239836157136,
+   "_counts": {
+    "TP": 27276,
+    "FN": 6098,
+    "FP": 10668,
+    "TN": 171446,
+    "n_kept": 215488
+   }
+  },
+  "eqV2 S DeNS": {
+   "F1": 0.8148378347835914,
+   "DAF": 5.042175169630594,
+   "Prec": 0.770805494681704,
+   "Acc": 0.9405192885922883,
+   "TPR": 0.8642056690837179,
+   "TNR": 0.9529086176790362,
+   "MAE": 0.03630879407377114,
+   "RMSE": 0.08483247655081498,
+   "R2": 0.7879500250433782,
+   "_counts": {
+    "TP": 28842,
+    "FN": 4532,
+    "FP": 8576,
+    "TN": 173538,
+    "n_kept": 215179
+   }
+  }
+ }
+}

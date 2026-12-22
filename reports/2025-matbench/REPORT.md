@@ -16,6 +16,9 @@ what happened. **Ten of the eleven models reproduce all nine of their metrics ex
 and DAF down to R², to the third decimal the paper prints. Every miss falls in one model and one count, and
 both have a clean cause.
 
+**Added 2026-12-21:** with the two prediction files the maintainer pointed to after this report, the ORB MPtrj
+row and the eqV2 S DeNS row also reproduce, 18 of 18. See the last section.
+
 ## What was frozen, and when
 
 101 claims, SHA-256 `1118bbec58a1997262dd5bec4a048b0e5dc2d00c9dbe7012fa4fee49a57b36a8`, frozen
@@ -168,6 +171,8 @@ cannot be produced from it.
 python -I scripts/01_claims.py    # refuses to run once claims.sha256 exists
 python -P scripts/02_recount.py   # gates on the zip md5 and the claims hash
 python -P scripts/03_diagnose.py  # the two readings above
+python -I scripts/04_claims_later_files.py    # freezes the 18 values of the two missing rows
+python -P scripts/05_recount_later_files.py   # gates on the zip md5, the claims hash and the git blob hashes
 ```
 
 `data/dl/mbd.zip` has to be fetched first; `data/README.txt` says where from. Needs pandas and numpy, not
@@ -180,4 +185,26 @@ The maintainer replied on 2026-12-16 and closed the issue. Our reading of the da
 
 That pins the ORB mismatch exactly. The file there is `orbff-mptrj-only-v2-20241014.csv.gz`, added in PR #147, and its date is Table 1's Date Added of 2024-10-14 to the day, while the v1.3.1 deposit we recounted from holds `orbff-mptrj-only-v1-20240827.csv.gz`. So the nine metrics we could not reproduce for that row were computed from a later version of the model than the deposit carries, which is why ten of eleven models reproduced exactly and this one did not. eqV2 S DeNS, absent from the deposit altogether, is in the same commit as `eqV2-s-dens-mp.csv.gz` from PR #146.
 
-We did not re-run either row against those files. The recount stands as a recount of the cited deposit, which is what the paper points a reader at.
+He also wrote that with the v1.3.1 metrics code these files give all nine printed metrics for both rows. We ran that check on 2026-12-21, next section.
+
+## The two missing rows, added 2026-12-21
+
+We froze the 18 printed values of the ORB MPtrj and eqV2 S DeNS rows (SHA-256
+`4f7753fb733510e244fae7e34537c8ea1ee87bdf966e92273c69ebf425384b9f`) before downloading the two files, already
+knowing that the maintainer expected them to match. The rule is the frozen one: the truth and the metrics are
+still those of v1.3.1, and only the prediction file changes.
+
+**All 18 match**, on the third decimal:
+
+| Model | F1 | DAF | Prec | Acc | TPR | TNR | MAE | RMSE | R² |
+|---|---|---|---|---|---|---|---|---|---|
+| eqV2 S DeNS | 0.815 | 5.042 | 0.771 | 0.941 | 0.864 | 0.953 | 0.036 | 0.085 | 0.788 |
+| ORB MPtrj (v2) | 0.765 | 4.702 | 0.719 | 0.922 | 0.817 | 0.941 | 0.045 | 0.091 | 0.756 |
+
+As a control, the ORB v1 file of the deposit went through the same script and gave the numbers of 2026-12-15
+again. The text of the paper also names the model as "orb-mptrj-only-v2", which we had missed.
+
+So 12 of the 13 models in Table 1 reproduce in full, and MACE is the one we did not test. The verdict above
+stays as it is, 92 of 101, because it scores the deposit the paper cites. The files are at commit
+[`3b10be1c`](https://github.com/janosh/matbench-discovery/tree/3b10be1c997f43682dba495009b77b3cc68af5ec), and
+`data/README.txt` has the URLs and checksums.
