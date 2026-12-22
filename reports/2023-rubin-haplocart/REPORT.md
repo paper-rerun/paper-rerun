@@ -167,7 +167,7 @@ automatic-mode classifier and were run by hand instead.
 
 ## Notes for the authors
 
-Draft issue, not posted:
+Posted as [grenaud/vgan#13](https://github.com/grenaud/vgan/issues/13):
 
 > **Table in S1 section 2.6: AF346991 repeats the row below, and three neighbouring pairs look transposed**
 >

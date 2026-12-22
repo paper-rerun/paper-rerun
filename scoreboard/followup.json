@@ -46,7 +46,7 @@
   "paper": "HaploCart",
   "repository": "grenaud/vgan",
   "ask": "Whether AF346991 in the S1 section 2.6 table is a copy of the row below it: both columns print B4a1b1a, the same as AF346993, while HaploCart 2.0.2 and HaploGrep2 2.4.0 both call it C4b1. Counting raw string identity over that table gives 269 perfect agreements and that one row is the whole difference from the printed 268. Also whether the table was re-sorted with an unstable tie-break, since three pairs of adjacent accessions (AF346964/65, AF346972/73, AF347004/05) have their predictions exchanged against our run in both programs at once, with the sequences themselves agreeing with our run on the M-defining positions 10400 and 10873. And, if it is easy, where the boundary between minimal label and minimal assignment divergence lies, since the 36 only come out if a parent-plus-mutation call against a subclade call (HV0d vs HV0+195) counts as label.",
-  "status": "not sent yet"
+  "status": "posted"
  },
  {
   "kind": "Issue",
