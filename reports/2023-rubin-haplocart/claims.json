@@ -1,0 +1,136 @@
+{
+  "paper": {
+    "title": "HaploCart: Human mtDNA haplogroup classification using a pangenomic reference graph",
+    "authors": "Rubin, Vogel, Sackett, Gopalakrishnan, Renaud",
+    "journal": "PLoS Computational Biology 19(6): e1011148 (2023)",
+    "doi": "10.1371/journal.pcbi.1011148",
+    "pmcid": "PMC10281577",
+    "fontes": {
+      "paper/pmc.xml": "92e7d88967c285b1350b7a1093c9c57a10f414c2071644910540d037bf6cde4c",
+      "paper/s1.pdf": "d806d63a036e8bbd5e3337b42c831293dd06b04ed10b3250cdedf3233783da6c",
+      "inputs/accessions_311.txt": "1e9136e17eaff94c444968dc24f7bc710d980356c1cb68e7edbaa1f8b7c38e30"
+    }
+  },
+  "congelado_em": "2026-12-22",
+  "congelado_antes_de": "qualquer execucao do vgan ou do HaploGrep2; nenhum valor de resultado nosso foi lido",
+  "software": {
+    "vgan_alvo": "v2.0.2 (2023-04-28), a release mais proxima da publicacao (18/05/2023); binario estatico do GitHub",
+    "vgan_controle": "v4.1.0 (2026-12-12), para ver se a versao atual muda as contagens",
+    "haplogrep": "HaploGrep2 classify com --phylotree 17, como a Tabela A do S1 descreve",
+    "entrada": "311 acessos do NCBI extraidos da secao 2.6 do S1 File em inputs/accessions_311.txt; 25 acessos da Tabela A do S1 (23 depois das duas exclusoes com nota de rodape)"
+  },
+  "regra_de_classificacao": {
+    "congelada": true,
+    "motivo": "o artigo separa as 311 amostras em quatro baldes mas nao define a fronteira entre eles; sem regra congelada antes, da pra escolher a regra que fecha a conta",
+    "concordancia_perfeita": "as duas strings identicas apos tirar espaco",
+    "divergencia_minima_de_rotulo": "iguais a menos de um sufixo de mutacao (+NNNNN) ou de um asterisco final, como U6a x U6a+16189 e S2 x S2*",
+    "divergencia_minima_de_atribuicao": "uma e prefixo estrito da outra na fronteira do nome do haplogrupo e os nomes diferem em no maximo 2 caracteres, como L2a1a x L2a1a2",
+    "divergencia_substancial": "o resto, como T2e1a x T"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "texto": "The two programs concorded perfectly on the majority (268 out of 311) of samples",
+      "valor": 268,
+      "de": 311,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Results, Empirical consensus FASTA"
+    },
+    {
+      "id": "C2",
+      "texto": "There were very minor discrepancies in labeling (e.g. HaploCart: U6a, HaploGrep2: U6a+16189) for 36 samples",
+      "valor": 36,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Results, Empirical consensus FASTA"
+    },
+    {
+      "id": "C3",
+      "texto": "some minor differences in assignments for another 5 samples (e.g. HaploCart: L2a1a, HaploGrep2: L2a1a2)",
+      "valor": 5,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Results, Empirical consensus FASTA"
+    },
+    {
+      "id": "C4",
+      "texto": "more substantial differences for 2 out of 311 (e.g. HaploCart: T2e1a, HaploGrep2: T)",
+      "valor": 2,
+      "de": 311,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Results, Empirical consensus FASTA"
+    },
+    {
+      "id": "C5",
+      "texto": "HaploCart and HaploGrep2 exactly concord on all 23 consensus FASTA sequences",
+      "valor": 23,
+      "de": 23,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Results, Missing data"
+    },
+    {
+      "id": "C6a",
+      "texto": "The resultant graph in GFAv1 format comprises a single connected component with 11821 nodes",
+      "valor": 11821,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Methods, graph construction"
+    },
+    {
+      "id": "C6b",
+      "texto": "16245 edges",
+      "valor": 16245,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Methods, graph construction"
+    },
+    {
+      "id": "C6c",
+      "texto": "5179 embedded paths, one per haplogroup",
+      "valor": 5179,
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Methods, graph construction"
+    },
+    {
+      "id": "C7a",
+      "texto": "Phylotree 17 contains 5437 nodes with 5179 named haplogroups",
+      "valor": [
+        5437,
+        5179
+      ],
+      "tipo": "contagem inteira",
+      "banda": "exato",
+      "fonte": "Discussion/Methods"
+    },
+    {
+      "id": "C7b",
+      "texto": "In 258 (5437 nodes - 5179 named haplogroups) cases a named haplogroup is divided among two nodes in Phylotree",
+      "valor": 258,
+      "tipo": "contagem inteira derivada",
+      "banda": "exato",
+      "fonte": "Discussion"
+    }
+  ],
+  "fora_de_alcance": [
+    {
+      "id": "C8",
+      "texto": "out of 8849 HaploGrep2 predictions with an edit distance over 30 from the ground truth haplogroup, 20.08% of the predictions are H2a2a1",
+      "motivo": "depende do experimento de FASTQ paired-end simulado e subamostrado sobre CRAMs do 1000 Genomes; nao cabe no orcamento de CPU em minutos"
+    },
+    {
+      "id": "Phy-Mer",
+      "texto": "Phy-Mer discorda em 2 das 23 por versao antiga do Phylotree",
+      "motivo": "exige instalar o Phy-Mer com a base antiga; fora do alvo"
+    },
+    {
+      "id": "runtime",
+      "texto": "~30 s em 1 thread e ~9 s em 8 threads",
+      "motivo": "tempo depende da maquina; o projeto nao testa tempo"
+    }
+  ],
+  "veredito_regra": "Reproduced se as 10 claims testaveis batem exato; Partially reproduced se parte bate; Not reproduced se a maioria nao bate. Veredito calculado so depois de rodar, sem mexer na regra."
+}
