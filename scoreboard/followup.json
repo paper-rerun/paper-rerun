@@ -45,8 +45,8 @@
   "kind": "Issue",
   "paper": "ThermoMPNN",
   "repository": "Kuhlman-Lab/ThermoMPNN",
-  "ask": "The fitted coefficients, or the script behind them, for the kcal/mol conversion of the Table 2 ProteinMPNN baseline: ProteinMPNNBaseline.forward returns -log_probs[position, aa] straight as ddG, so we get RMSE 3.87 against the printed 1.30 while PCC and SCC match, and the regression the Methods describes is in neither tree. A note on tag v1.0.0 that inference there adds 0.05 A of coordinate noise on every pass, because get_protein_mpnn does not pass augment_eps and the noise has no self.training guard; this moves one of our verdicts across the second decimal on Ssym and may explain the +- 0.008 on the Table 1 baseline row. And whether the published RMSE was pooled over all mutations or averaged per protein, and whether Table 3's Ssym rows used the published checkpoint or the homologue-free retrain the text mentions.",
-  "status": "ready"
+  "ask": "The fitted coefficients, or the script behind them, for the kcal/mol conversion of the Table 2 ProteinMPNN baseline: ProteinMPNNBaseline.forward returns -log_probs[position, aa] straight as ddG, so we get RMSE 3.87 against the printed 1.30 while PCC and SCC match, and the regression the Methods describes is in neither tree. A note on tag v1.0.0 that inference there adds 0.05 A of coordinate noise on every pass, because get_protein_mpnn does not pass augment_eps and the noise has no self.training guard; this moves one of our verdicts across the second decimal on Ssym and may explain the +- 0.008 on the Table 1 baseline row. And whether Table 3's Ssym rows used the published checkpoint or the homologue-free retrain the text mentions; pooling is already ruled out by the first author in their issue #10.",
+  "status": "posted"
  },
  {
   "kind": "Issue",

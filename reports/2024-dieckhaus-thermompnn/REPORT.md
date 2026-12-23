@@ -63,7 +63,11 @@ Three of our four RMSE came out **lower** than printed and the Megascale one cam
 | Ssym direct | 1.12 | 1.09 | 0.72 | 0.73 |
 | Ssym inverse | 1.53 | 1.51 | 0.60 | 0.60 |
 
-Correlations matching with RMSE displaced is what a change of scale or offset in the prediction looks like: PCC and SCC see neither, RMSE sees both. We did not chase the cause, to keep diagnosis out of the recount. Two competing hypotheses are on the record for whoever wants to: the paper's RMSE may have been computed per protein and then averaged (ours is a single pool, as in their script), or it may come from a checkpoint other than the published one. We cannot separate the two with what we have.
+Correlations matching with RMSE displaced is what a change of scale or offset in the prediction looks like: PCC and SCC see neither, RMSE sees both. We did not chase the cause, to keep diagnosis out of the recount.
+
+One hypothesis is already ruled out by the authors themselves. Averaging per protein instead of pooling would do this, and in issue [#10](https://github.com/Kuhlman-Lab/ThermoMPNN/issues/10) the first author says the statistics were computed "across the entire test set in all cases", which is what we did. What remains on the record is that the numbers may come from a checkpoint other than the published one. We cannot settle that with what we have.
+
+We are not the first to see a gap here. Issue [#28](https://github.com/Kuhlman-Lab/ThermoMPNN/issues/28) reports PCC 0.71 and SCC 0.67 on Megascale test and about 0.60 on Fireprot HF from the default weights, which is further off than ours and in the same direction for the correlations. It is unanswered: the first author asked whether it had been resolved and got no reply.
 
 On Ssym the second hypothesis has a foothold in the paper itself. The text says Ssym and S669 were evaluated with the model retrained without homologues, but the asterisk in Table 3 marks only S669, and that checkpoint is not published. We registered that ambiguity in `claims.json` before running, not after seeing the number. The number itself decides nothing, though: the gap between 1.12 and our 1.09 is 0.03 kcal/mol, and a single noisy pass on that set already spans 0.013, with n = 342. It is compatible with the hypothesis and with several others.
 
@@ -105,9 +109,9 @@ The authors read the Ssym PDBs from a local copy (`protddg-bench-master/SSYM/pdb
 - S669: the ThermoMPNN row carries an asterisk (model retrained without homologues, checkpoint not published) and the paper's S669 is filtered down to 420 of 669 variants.
 - Figures 2 to 4 and the p53 and myoglobin case studies.
 
-## Harmless, and only recorded
+## Harmless, and already fixed
 
-In `protein_mpnn_utils.py:1396`, inside `tied_sample`, there is a `mask_attendE` that is defined nowhere in the file: the function would raise `NameError` if it were called. ThermoMPNN only calls `forward`, so nothing in the paper touches it. It is the same on `main`.
+In `protein_mpnn_utils.py:1396` of `v1.0.0`, inside `tied_sample`, there is a `mask_attendE` that is defined nowhere in the file: the function would raise `NameError` if it were called. ThermoMPNN only calls `forward`, so nothing in the paper touches it. Someone else found this before us and reported it as issue [#18](https://github.com/Kuhlman-Lab/ThermoMPNN/issues/18); the first author patched it, and `main` reads `mask_attend` correctly. Recorded only because anyone running the paper's own tag still has it.
 
 ## Review
 
@@ -143,11 +147,12 @@ Both passes recomputed the metrics independently, in pandas and numpy from the p
 > the `v1.0.0` tag is what the paper points at, a note on that tag would save the next person three runs. It
 > may also explain the ± 0.008 on the Table 1 baseline row, which has no training seed to vary.
 >
-> One question, if it is easy: our RMSE comes out 0.02 to 0.05 below the printed values on Fireprot HF and both
-> Ssym sets, while the correlations match, which looks like a scale or offset difference. Was the published RMSE
-> pooled over all mutations, as in `thermompnn_benchmarking.py`, or averaged per protein? And for Table 3's Ssym
-> rows, was the published checkpoint used, or the homologue-free retrain the text mentions? The asterisk marks
-> only S669.
+> One question, if it is easy. Our RMSE comes out 0.02 to 0.05 below the printed values on Fireprot HF and both
+> Ssym sets, while the correlations match, which looks like a scale or offset difference. Pooling is not the
+> explanation — issue #10 says the statistics were computed across the entire test set, which is what we did — so
+> the question left is the checkpoint: for the Ssym rows of Table 3, was the published `thermoMPNN_default.pt`
+> used, or the homologue-free retrain the text mentions? The asterisk marks only S669. Issue #28 may be the same
+> thing seen from further away: PCC 0.71 and SCC 0.67 on Megascale test from the default weights, still open.
 
 ## How this report was made
 
