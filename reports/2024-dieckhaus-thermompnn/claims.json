@@ -1,0 +1,49 @@
+{
+  "artigo": "Dieckhaus H, Brocidiacono M, Randolph NZ, Kuhlman B. Transfer learning to leverage larger datasets for improved prediction of protein stability changes. PNAS 121(6):e2314853121, 2024.",
+  "doi": "10.1073/pnas.2314853121",
+  "pmcid": "PMC10861915",
+  "codigo": "https://github.com/Kuhlman-Lab/ThermoMPNN, MIT. Tag do artigo v1.0.0 = 6181eb17ffc953493af849037b4a8c07b3d49ee5 (2023-11-30). main em 22/12/2026 = 370f76ec62bd929f7425e311d8df04a0d094990f",
+  "congelado_em": "2026-12-22",
+  "congelado_antes_de": "qualquer inferencia. Nenhum modelo foi rodado ainda. Os CSV de teste do repo foram abertos so para contar linhas e ler cabecalho; nenhuma predicao, nenhuma metrica.",
+  "pesos": "models/thermoMPNN_default.pt do repo (38.894.003 bytes), unico checkpoint publicado, descrito no README como 'best ThermoMPNN model trained on Megascale training dataset'",
+  "dados": {
+    "mega_test": "data_all/testing/mega_test.csv do repo, 28.312 linhas de dados",
+    "fireprot_HF": "data_all/testing/fireprot_HF.csv do repo, 2.578 linhas de dados",
+    "ssym_dir": "data_all/testing/ssym-5fold_clean_dir.csv do repo, 342 linhas de dados",
+    "ssym_inv": "data_all/testing/ssym-5fold_clean_inv.csv do repo, 342 linhas de dados",
+    "estruturas": "Megascale: AlphaFold_model_PDBs.zip do Zenodo 7992926 (14 MB). Fireprot: fireprot_upload.zip do Zenodo 8169289 (5,4 MB). Ssym: PDB do RCSB pelos IDs das colunas PDB dos dois CSV.",
+    "nao_baixado": "Processed_K50_dG_datasets.zip (1 GB) nao e preciso: o repo ja traz o split de teste pronto em mega_test.csv"
+  },
+  "regra_de_comparacao": {
+    "metrica": "RMSE, PCC e SCC sobre o ddG predito contra o ddG experimental, juntando todas as mutacoes do conjunto num pool so, como faz analysis/thermompnn_benchmarking.py (torchmetrics, metric.update por mutacao).",
+    "arredondamento": "arredondar o nosso valor para o mesmo numero de casas que o artigo imprime e comparar com igualdade exata.",
+    "veredito_por_claim": "reproduz = igual depois de arredondar. perto = difere em 1 unidade da ultima casa impressa. nao reproduz = difere em 2 ou mais.",
+    "sinal_do_ddG": "usar a convencao do proprio codigo dos autores, sem inverter sinal; se a correlacao sair negativa, isso e resultado, nao se conserta."
+  },
+  "codigo_que_vamos_rodar": {
+    "principal": "v1.0.0, a tag da epoca do artigo, com uma unica mudanca nossa: trocar 'cuda' por 'cpu' nas metricas e no .cuda() do script de benchmark, porque a maquina e so CPU. Nada mais.",
+    "secundario": "main de 22/12/2026, que passou a construir o ProteinMPNN com augment_eps=0.0.",
+    "por_que_os_dois": "em v1.0.0 o encoder congelado do ProteinMPNN e construido sem passar augment_eps, e o default da classe e 0.05. O ruido e aplicado em ProteinFeatures.forward sem checar self.training, entao a inferencia do artigo soma ruido gaussiano de 0,05 A nas coordenadas a cada passada. Previsao nossa, registrada antes de rodar: com v1.0.0 duas passadas identicas dao numeros diferentes, e com main dao iguais.",
+    "replicatas": "tres passadas com v1.0.0 para medir o espalhamento, uma com main."
+  },
+  "claims": {
+    "C1": {"onde": "Tabela 2, linha ThermoMPNN, Megascale (test)", "metrica": "RMSE kcal/mol", "valor": 0.71},
+    "C2": {"onde": "Tabela 2, linha ThermoMPNN, Megascale (test)", "metrica": "PCC", "valor": 0.75},
+    "C3": {"onde": "Tabela 2, linha ThermoMPNN, Megascale (test)", "metrica": "SCC", "valor": 0.73},
+    "C4": {"onde": "Tabela 2, linha ThermoMPNN, Fireprot (HF)", "metrica": "RMSE kcal/mol", "valor": 1.55},
+    "C5": {"onde": "Tabela 2, linha ThermoMPNN, Fireprot (HF)", "metrica": "PCC", "valor": 0.65},
+    "C6": {"onde": "Tabela 2, linha ThermoMPNN, Fireprot (HF)", "metrica": "SCC", "valor": 0.66},
+    "C7": {"onde": "Tabela 3, linha ThermoMPNN, Ssym (direct)", "metrica": "RMSE kcal/mol", "valor": 1.12},
+    "C8": {"onde": "Tabela 3, linha ThermoMPNN, Ssym (direct)", "metrica": "PCC", "valor": 0.72},
+    "C9": {"onde": "Tabela 3, linha ThermoMPNN, Ssym (inverse)", "metrica": "RMSE kcal/mol", "valor": 1.53},
+    "C10": {"onde": "Tabela 3, linha ThermoMPNN, Ssym (inverse)", "metrica": "PCC", "valor": 0.60},
+    "C11": {"onde": "texto da secao de benchmarks", "metrica": "numero de mutacoes do Ssym", "valor": 342},
+    "C12": {"onde": "Tabela 2, linha ProteinMPNN, Megascale (test)", "metrica": "RMSE kcal/mol", "valor": 1.30, "nota": "linha de base, sai de graca na mesma passada"}
+  },
+  "fora_do_alvo": {
+    "tabela_1": "exige treinar em triplicata, e treino precisa de GPU. A GPU e dos Unreal Editors.",
+    "S669": "a linha ThermoMPNN tem asterisco: foi treinada num Megascale filtrado sem homologos, e esse checkpoint nao esta publicado. Tambem o S669 do artigo e filtrado para 420 das 669 variantes.",
+    "ambiguidade_registrada": "o texto diz que Ssym e S669 foram avaliados com o modelo retreinado sem homologos, mas o asterisco da Tabela 3 so marca o S669. Ou seja, C7 a C10 podem ter vindo de um checkpoint que tambem nao e o publicado. Isso fica registrado aqui antes de rodar, e o veredito de C7 a C10 vai dizer com que checkpoint foi medido.",
+    "figuras": "Fig. 2, 3 e 4 e os estudos de caso p53/mioglobina ficam fora deste lote."
+  }
+}

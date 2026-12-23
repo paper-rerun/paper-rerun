@@ -1,0 +1,17 @@
+{
+  "tag": "smoke",
+  "repo": "repo-v1",
+  "seed": 1,
+  "augment_eps": 0.05,
+  "torch": "2.5.1+cpu",
+  "conjuntos": {
+    "ssym_dir": {
+      "n": 342,
+      "pulados": 0,
+      "rmse": 1.091088,
+      "pcc": 0.730321,
+      "scc": 0.730517,
+      "segundos": 280.8
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "baseline_v1",
+  "repo": "repo-v1",
+  "augment_eps": 0.05,
+  "n": 28172,
+  "rmse": 3.866848,
+  "pcc": 0.432109,
+  "scc": 0.485891,
+  "segundos": 725.9
+}

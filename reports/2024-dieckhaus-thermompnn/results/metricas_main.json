@@ -1,0 +1,41 @@
+{
+  "tag": "main",
+  "repo": "repo",
+  "seed": 1,
+  "augment_eps": 0.0,
+  "torch": "2.5.1+cpu",
+  "conjuntos": {
+    "mega_test": {
+      "n": 28172,
+      "pulados": 0,
+      "rmse": 0.717472,
+      "pcc": 0.753971,
+      "scc": 0.722459,
+      "segundos": 3075.7
+    },
+    "fireprot_HF": {
+      "n": 2578,
+      "pulados": 0,
+      "rmse": 1.501492,
+      "pcc": 0.647112,
+      "scc": 0.649062,
+      "segundos": 5257.3
+    },
+    "ssym_dir": {
+      "n": 342,
+      "pulados": 0,
+      "rmse": 1.092386,
+      "pcc": 0.728014,
+      "scc": 0.727821,
+      "segundos": 141.5
+    },
+    "ssym_inv": {
+      "n": 342,
+      "pulados": 0,
+      "rmse": 1.503436,
+      "pcc": 0.602697,
+      "scc": 0.597779,
+      "segundos": 463.8
+    }
+  }
+}

@@ -43,6 +43,13 @@
  },
  {
   "kind": "Issue",
+  "paper": "ThermoMPNN",
+  "repository": "Kuhlman-Lab/ThermoMPNN",
+  "ask": "The fitted coefficients, or the script behind them, for the kcal/mol conversion of the Table 2 ProteinMPNN baseline: ProteinMPNNBaseline.forward returns -log_probs[position, aa] straight as ddG, so we get RMSE 3.87 against the printed 1.30 while PCC and SCC match, and the regression the Methods describes is in neither tree. A note on tag v1.0.0 that inference there adds 0.05 A of coordinate noise on every pass, because get_protein_mpnn does not pass augment_eps and the noise has no self.training guard; this moves one of our verdicts across the second decimal on Ssym and may explain the +- 0.008 on the Table 1 baseline row. And whether the published RMSE was pooled over all mutations or averaged per protein, and whether Table 3's Ssym rows used the published checkpoint or the homologue-free retrain the text mentions.",
+  "status": "ready"
+ },
+ {
+  "kind": "Issue",
   "paper": "HaploCart",
   "repository": "grenaud/vgan",
   "ask": "Whether AF346991 in the S1 section 2.6 table is a copy of the row below it: both columns print B4a1b1a, the same as AF346993, while HaploCart 2.0.2 and HaploGrep2 2.4.0 both call it C4b1. Counting raw string identity over that table gives 269 perfect agreements and that one row is the whole difference from the printed 268. Also whether the table was re-sorted with an unstable tie-break, since three pairs of adjacent accessions (AF346964/65, AF346972/73, AF347004/05) have their predictions exchanged against our run in both programs at once, with the sequences themselves agreeing with our run on the M-defining positions 10400 and 10873. And, if it is easy, where the boundary between minimal label and minimal assignment divergence lies, since the 36 only come out if a parent-plus-mutation call against a subclade call (HV0d vs HV0+195) counts as label.",

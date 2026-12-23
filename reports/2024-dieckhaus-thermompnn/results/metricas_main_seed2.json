@@ -1,0 +1,17 @@
+{
+  "tag": "main_seed2",
+  "repo": "repo",
+  "seed": 2,
+  "augment_eps": 0.0,
+  "torch": "2.5.1+cpu",
+  "conjuntos": {
+    "ssym_dir": {
+      "n": 342,
+      "pulados": 0,
+      "rmse": 1.092386,
+      "pcc": 0.728014,
+      "scc": 0.727821,
+      "segundos": 35.9
+    }
+  }
+}

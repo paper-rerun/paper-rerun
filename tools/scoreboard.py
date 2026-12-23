@@ -23,7 +23,7 @@ import drift_watch  # noqa: E402
 # Broad area of each field as the README names it
 AREAS = {
 	"protein structure": "Biology", "cell biology": "Biology", "genomics": "Biology",
-	"protein fitness": "Biology", "protein design": "Biology", "cell imaging": "Biology",
+	"protein engineering": "Biology", "protein fitness": "Biology", "protein design": "Biology", "cell imaging": "Biology",
 	"plant genomics": "Biology", "gene design": "Biology",
 	"drug design": "Biology",
 	"cosmology": "Physics", "particle physics": "Physics",
@@ -36,6 +36,7 @@ AREAS = {
 
 # The main thing each rerun found, in one category, read from the report
 MAIN_ISSUE = {
+	"2024-dieckhaus-thermompnn": "Table 2 baseline needs a conversion the repository does not ship",
 	"2023-rubin-haplocart": "One row of the published per-sample table repeats the row below it",
 	"2025-louis-act-dr6-lcdm": "The P-ACT-LB chain on LAMBDA needs burn-in 0.5 to give the abstract's H0, and the release does not say so",
 	"2023-xia-multiprime": "Abstract swaps sensitivity and specificity, and the main input set has no accessions",

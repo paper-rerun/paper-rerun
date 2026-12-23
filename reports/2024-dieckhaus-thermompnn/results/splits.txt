@@ -1,0 +1,6 @@
+megascale: 28 WT_name no CSV de teste, 28 no pkl dos autores
+megascale: os dois conjuntos sao iguais? True
+megascale: treino 239, val 31, teste intersecta treino? False, intersecta val? False
+fireprot HF: 89 pdb no CSV do Zenodo (coluna pdb_id_corrected), 89 no pkl dos autores
+fireprot HF: os dois conjuntos sao iguais? True
+fireprot: chaves do pkl ['homologue-free', 'test', 'train', 'val']

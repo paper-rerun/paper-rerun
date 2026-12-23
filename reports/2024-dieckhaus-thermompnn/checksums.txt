@@ -1,0 +1,22 @@
+# Inputs, all downloaded or read on 2026-12-22 and 2026-12-23.
+# The data files are not redistributed here; these are their checksums as we received them.
+
+498d08dca2616c08328cda061ea06b3ac348de1dcce7f5e267d8d84e0be2f5a6 *claims.json
+
+# Published checkpoint, identical in both worktrees (38,894,003 bytes)
+af449118ccfb4e34971d802321907ed82a8a035ae80f055bf8fc56009a4a838a *models/thermoMPNN_default.pt
+
+# Test sets, as they ship in the repository (data_all/testing/)
+e32bc9a7b2e9bc649212f63d9197c94f336dd8949c92ffeb85eaeccca79fd973 *mega_test.csv
+d3f97927fc8a13faca95ba724648411ba3ef600e683e61abb593cdd0712d3804 *fireprot_HF.csv
+309b4be74fa9804b2cf292eb8fc5dcdb6b1111693ea5db00742feda3f98a0cdc *ssym-5fold_clean_dir.csv
+710111e1cea315c55710d659b8cc5e325954a1f6a9c5c6b9eae7ca7376b7bf21 *ssym-5fold_clean_inv.csv
+
+# Structures from the Zenodo records the repository points to:
+# Megascale AlphaFold models, record 7992926; Fireprot structures, record 8169289
+70c6da80c91493b603d4319a16b1f59be0f261dfd2079f0c8710ccb49829575d *AlphaFold_model_PDBs.zip
+b1403d86b43307f3a7dfc95ff6b72386c64068e8be1191bc7685d37bc8d654b2 *fireprot_upload.zip
+
+# Ssym structures: 357 PDB entries fetched from files.rcsb.org on 2026-12-22 by the
+# PDB IDs in the two ssym CSVs, because the authors read them from a local copy
+# (protddg-bench-master/SSYM/pdbs) that the repository does not ship.
