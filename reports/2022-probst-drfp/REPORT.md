@@ -60,6 +60,8 @@ Two rows round correctly but fall outside the printed `+-`: C10 (0.711432 agains
 
 This one did not go through the training pipeline: it is a row count, and it is hardcoded in `05_compara.py`. We checked it from outside, two ways. The 16 sheets of the xlsx declare `dimension ref="A1:E3956"`, that is a header plus 3,955 rows. And each Buchwald-Hartwig pkl is 32,431,201 bytes, which is 3,955 x 2,048 float32 plus 3,955 float64 plus 201 of header. The number is right, but anyone reading the table above should know it was asserted and checked, not measured by the same ruler as the other thirteen.
 
+What the paper does not say is where 3,955 comes from. Two paragraphs earlier it gives the source set as "the yields of 4608 palladium-catalysed Buchwald-Hartwig reactions" from Ahneman et al., and then "the data set used is a collection of 3955" of them, with nothing in between about the 653 that are gone or why. The repository ships only the 3,955 version, so there is no way to derive the filter from what is published here. Somebody asked exactly this in [issue #5](https://github.com/reymond-group/drfp/issues/5) in September 2022, with a screenshot of both numbers; the issue was closed with no reply.
+
 ## The three findings
 
 Detail and numbers in `results/previsoes.md`. The three predictions were written into the frozen `claims.json` on 2026-12-23, before any fit, and all three came true.
@@ -96,6 +98,16 @@ All of these numbers are wall clock, not CPU time: the `/usr/bin/time -f "%e"` i
 - The third-party columns of the table (the DFT descriptors and Yield-BERT) and the figures were out from the freeze, for not being DRFP numbers.
 - The Rand fractions of Table 2 come from the 10 FullCV files, which are the authors' splits, and we did not check the overlap between them. In the ten Suzuki splits we did, and it is in the body above.
 
+## What the authors' repository already knows
+
+Their open and closed issues were read before this report was written, and two of them touch what we ran.
+
+[Issue #5](https://github.com/reymond-group/drfp/issues/5), closed without an answer, is the 4,608 against 3,955 question above.
+
+[Issue #4](https://github.com/reymond-group/drfp/issues/4) (2022, closed) and [issue #10](https://github.com/reymond-group/drfp/issues/10) (2025, open) are the same line: `hash` builds `np.array(hash_values, dtype=np.int32)` from blake2b digests that run up to 2^32. That is the line the whole encoding goes through, so it is worth saying what it did in our run. On numpy 1.26.4 it wraps, with a DeprecationWarning: `scripts/08_int32.py` turns the shingle `CCO` into the raw hash 3041552297 and `hash` returns -1253414999, its two's complement. The reporter of #4 saw the same wrap on Linux and an OverflowError on Windows, and #10 is the same overflow on numpy 2.2.3, where the deprecation has become an error. HEAD does the conversion explicitly now (`h -= 0x100000000` above the cast), which produces that same number, so the fingerprints agree across the two trees and with whatever the authors ran. The practical consequence is for anyone redoing the paper today: the `manuscript` scripts cannot encode at all under numpy 2, and that is already on the record in #10.
+
+[Issue #14](https://github.com/reymond-group/drfp/issues/14) (dative bonds splitting a reaction SMILES at the wrong `>`) and the rest — xgboost pulling in CUDA, the `rdkit-pypi` rename, encoder parallelism, how to store fingerprints — do not touch either table. Nobody has raised the Methods hyperparameters.
+
 ## Notes for the authors
 
 > **The hyperparameters in the Methods are not the ones in the code, and the code's are what produce the table**
@@ -115,12 +127,20 @@ All of these numbers are wall clock, not CPU time: the `/usr/bin/time -f "%e"` i
 > those five rows wrong, and has no way to tell which description is the one behind the table.
 > Could the README (or an erratum note) say that the committed values are the ones used?
 >
+> A second, smaller ask, since it already cost somebody a question. The text gives 4608 reactions for
+> the Ahneman set and then 3955 for the data set used, two paragraphs apart, without saying how one
+> becomes the other, and the repository only ships the 3955. Issue #5 asked exactly that in 2022 and
+> was closed without an answer. One sentence naming the filter would settle it for good.
+>
 > Two smaller things, for anyone cloning the repository today. At HEAD,
 > `encode_buchwald_hartwig_reactions.py` has `for name in ["FullCV_01"]` where it used to iterate
 > `NAMES`, so a fresh run encodes 1 of the 14 sheets and the training then fails on a missing file.
 > And at `manuscript` the cache branch of that script unpacks four values from a pickle the writing
 > branch dumps with two, so running the encoder a second time raises `ValueError`; at HEAD that
-> branch is disabled with `if False:`, so it looks like this one is already known.
+> branch is disabled with `if False:`, so it looks like this one is already known. We are not
+> re-reporting the `np.int32` cast in `hash`, since #10 has it open: for the record, it wraps on numpy
+> 1.26 with a DeprecationWarning and gives the same values HEAD now computes explicitly, so our
+> fingerprints match yours, but the `manuscript` scripts cannot encode at all under numpy 2.
 >
 > For the record, since the paper does not give it: on a Ryzen 9 3900X, CPU only, the whole of
 > Table 2 took about 4 h 43 min of wall clock (2,079 s encoding, 15,179 s for 86 fits) and the
