@@ -36,6 +36,7 @@ AREAS = {
 
 # The main thing each rerun found, in one category, read from the report
 MAIN_ISSUE = {
+	"2022-probst-drfp": "Methods hyperparameters differ from the code, and the code's are what produce the table",
 	"2024-dieckhaus-thermompnn": "Table 2 baseline needs a conversion the repository does not ship",
 	"2023-rubin-haplocart": "One row of the published per-sample table repeats the row below it",
 	"2025-louis-act-dr6-lcdm": "The P-ACT-LB chain on LAMBDA needs burn-in 0.5 to give the abstract's H0, and the release does not say so",

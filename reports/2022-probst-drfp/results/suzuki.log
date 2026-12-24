@@ -1,0 +1,14 @@
+/root/venv-drfp/lib/python3.9/site-packages/xgboost/compat.py:31: FutureWarning: pandas.Int64Index is deprecated and will be removed from pandas in a future version. Use pandas.Index with the appropriate dtype instead.
+  from pandas import MultiIndex, Int64Index
+Test 1 0.8407785494030489
+Test 2 0.8593963091368707
+Test 3 0.8731020936624221
+Test 4 0.8529127208904734
+Test 5 0.8641417990999877
+Test 6 0.8585134617955925
+Test 7 0.8449757305956683
+Test 8 0.8568073533655942
+Test 9 0.8546748410167694
+Test 10 0.8429657831531486
+Test average: 0.8548268642119575 0.009988423696545456
+total 3122.85 s

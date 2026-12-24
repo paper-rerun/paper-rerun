@@ -1,0 +1,128 @@
+{
+  "artigo": "Probst D, Schwaller P, Reymond J-L. Reaction classification and yield prediction using the differential reaction fingerprint DRFP. Digital Discovery 1(2):91-97, 2022.",
+  "doi": "10.1039/d1dd00006c",
+  "pmcid": "PMC8996827",
+  "texto_lido_em": "Europe PMC fullTextXML, baixado 23/12/2026, sha256 3d38247c0ed01141d4fa44cada536a57433ebb96c03ca97b5355ca7fbcc95de2",
+  "codigo": {
+    "repo": "https://github.com/reymond-group/drfp, MIT, dos proprios autores",
+    "manuscript": "tag manuscript = manuscript_release = bf6c24f61ced17bdc6901e947af51d64ff791924 (07/07/2021), e o codigo da epoca do artigo",
+    "head": "f3b713446a3c869d56d1f40ae4884e5ade796c83 (01/06/2025)"
+  },
+  "congelado_em": "2026-12-23",
+  "congelado_antes_de": "qualquer treino ou medida de R2. Nesta altura so lemos o artigo, o codigo e o tamanho dos arquivos de dados; nenhum modelo rodou.",
+  "ambiente": "python 3.9.25, xgboost 1.3.3 (o pin do environment.yml do manuscript), numpy 1.26.4, sklearn 1.3.2, pandas 1.5.3, rdkit 2021.09.4, drfp do proprio worktree manuscript",
+  "dados": {
+    "buchwald_hartwig": "data/Dreher_and_Doyle_input_data.xlsx do repo, 14 abas (FullCV_01..10, Test1..4). O artigo diz 3955 reacoes.",
+    "suzuki_miyaura": "data/Suzuki-Miyaura/random_splits/random_split_0..9.tsv do repo",
+    "nao_usado": "uspto_yields_above.csv (197.619 reacoes) e uspto_yields_below.csv (302.040) - ver fora_do_alvo"
+  },
+  "regra_de_comparacao": "Arredondar o nosso valor para as casas que o artigo imprime e comparar com igualdade exata. reproduz = bate; perto = difere em 1 unidade da ultima casa impressa; nao reproduz = 2 ou mais. O nosso valor e a media das passadas que o proprio script dos autores faz (10 splits FullCV para as linhas Rand, 4 seeds para cada Test, 10 random splits para o Suzuki), sem media de medias nossa por fora. Registrar tambem, a parte e sem valer veredito, se o nosso valor cai dentro do +- impresso.",
+  "codigo_que_vamos_rodar": {
+    "principal": "repo-m/scripts/encoding/encode_buchwald_hartwig_reactions.py e encode_suzuki_miyaura_reactions.py, depois repo-m/scripts/training/yield_prediction.py, tudo sem modificar",
+    "P1_previsto": "O Methods do artigo diz n_estimators=999999, learning_rate=0.01, max_depth=15, min_child_weight=8, colsample_bytree=0.2125, subsample=1. O codigo, nas duas arvores (manuscript e HEAD), usa max_depth=12, min_child_weight=6, colsample_bytree=0.6, subsample=0.8. So os dois primeiros batem. Previsao escrita antes de rodar: rodar o codigo como publicado reproduz a tabela melhor do que rodar os hiperparametros que o Methods descreve. Vamos medir os dois na linha Rand 70/30 e nos quatro Test.",
+    "P2_previsto": "O HEAD acrescentou y_pred[y_pred < 0] = 0, que o manuscript nao tem. Como todo yield verdadeiro e >= 0, cortar predicao negativa so pode subir o R2. Previsao: HEAD da R2 igual ou maior que manuscript, com diferenca pequena.",
+    "P3_previsto": "load_data corta o conjunto por indice fixo (split=2766 para 70/30 etc) e sorteia 10% do treino como validacao com np.random.seed(42), entao a mesma passada repetida da o mesmo numero. Previsao: duas passadas identicas dao R2 identico, sem espalhamento.",
+    "observado_no_codigo_antes_de_rodar": "No HEAD, encode_buchwald_hartwig_reactions.py tem 'for name in [\"FullCV_01\"]' em vez de 'for name in NAMES', entao o script publicado hoje codifica so 1 das 14 abas e o treino nao acha os outros 13 arquivos. No manuscript o laco e sobre NAMES. Nao e claim do artigo; vai no relatorio."
+  },
+  "claims": {
+    "C1": {
+      "onde": "Tabela 2, coluna DRFP (xgboost), linha Rand 70/30",
+      "valor": 0.95,
+      "erro": 0.005,
+      "casas": 2
+    },
+    "C2": {
+      "onde": "Tabela 2, DRFP, Rand 50/50",
+      "valor": 0.93,
+      "erro": 0.01,
+      "casas": 2
+    },
+    "C3": {
+      "onde": "Tabela 2, DRFP, Rand 30/70",
+      "valor": 0.89,
+      "erro": 0.01,
+      "casas": 2
+    },
+    "C4": {
+      "onde": "Tabela 2, DRFP, Rand 20/80",
+      "valor": 0.87,
+      "erro": 0.01,
+      "casas": 2
+    },
+    "C5": {
+      "onde": "Tabela 2, DRFP, Rand 10/90",
+      "valor": 0.81,
+      "erro": 0.01,
+      "casas": 2
+    },
+    "C6": {
+      "onde": "Tabela 2, DRFP, Rand 5/95",
+      "valor": 0.73,
+      "erro": 0.02,
+      "casas": 2
+    },
+    "C7": {
+      "onde": "Tabela 2, DRFP, Rand 2.5/97.5",
+      "valor": 0.62,
+      "erro": 0.04,
+      "casas": 2
+    },
+    "C8": {
+      "onde": "Tabela 2, DRFP, Test 1",
+      "valor": 0.81,
+      "erro": 0.01,
+      "casas": 2
+    },
+    "C9": {
+      "onde": "Tabela 2, DRFP, Test 2",
+      "valor": 0.83,
+      "erro": 0.003,
+      "casas": 2
+    },
+    "C10": {
+      "onde": "Tabela 2, DRFP, Test 3",
+      "valor": 0.71,
+      "erro": 0.001,
+      "casas": 2
+    },
+    "C11": {
+      "onde": "Tabela 2, DRFP, Test 4",
+      "valor": 0.49,
+      "erro": 0.004,
+      "casas": 2
+    },
+    "C12": {
+      "onde": "Tabela 2, DRFP, Avg. 1-4",
+      "valor": 0.71,
+      "erro": 0.16,
+      "casas": 2,
+      "nota": "media dos quatro Test; o artigo nao diz se o +- e o desvio entre os quatro ou outra coisa"
+    },
+    "C13": {
+      "onde": "Tabela 2, DRFP, Avg. overall",
+      "valor": 0.786,
+      "erro": 0.14,
+      "casas": 3,
+      "nota": "media das 11 linhas; unica celula da coluna com tres casas"
+    },
+    "C14": {
+      "onde": "Tabela 3, coluna DRFP (gradient boost), linha Suzuki Miyaura",
+      "valor": 0.85,
+      "erro": 0.01,
+      "casas": 2
+    },
+    "C15": {
+      "onde": "Methods: 'a collection of 3955 Pd-catalysed Buchwald-Hartwig C-N cross-coupling reactions'",
+      "valor": 3955,
+      "erro": 0,
+      "casas": 0,
+      "nota": "contagem de linhas por aba do xlsx; o conjunto bruto de Ahneman tem 4608"
+    }
+  },
+  "fora_do_alvo": {
+    "uspto_yield": "Tabela 3, linhas USPTO gram scale (0,13) e sub-gram scale (0,197): 197.619 + 302.040 reacoes para codificar e treinar. Nao cabe em CPU nesta maquina em tempo razoavel.",
+    "classificacao": "Tabela 1 inteira (5-NN e MLP sobre USPTO 1k TPL, ~400 mil reacoes) e a acuracia 0,956 no Schneider 50k.",
+    "colunas_de_terceiros": "DFT, Yield-BERT e Yield-BERT (aug.) nas Tabelas 2 e 3: nao sao codigo destes autores.",
+    "figuras": "Fig. 1 a 4, o TMAP e a matriz de confusao."
+  }
+}
