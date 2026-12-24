@@ -46,7 +46,7 @@
   "paper": "Alpha diversity metrics",
   "repository": "mauroibz/alpha-diversities",
   "ask": "Ask which subset of the shipped tables the paper's 4,596 samples is, since the aggregated table has 5,217 rows and the rarefied one 4,831 and no filter we tried lands on 4,596. Ask for the cell that actually produced corr_lin.tsv, since the committed cells 18 and 19 group by folder and give 15 fits against the file's 34. Point out that the metrics list in cell 1 is missing dominance, and that requirements.txt omits statsmodels.",
-  "status": "ready"
+  "status": "posted"
  },
  {
   "kind": "Issue",
