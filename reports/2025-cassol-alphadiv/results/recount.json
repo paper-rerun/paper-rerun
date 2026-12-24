@@ -1,0 +1,774 @@
+{
+  "rows_in_table": 5217,
+  "unique_sample_ids": 2439,
+  "n_folders": 15,
+  "n_datasets": 38,
+  "faith_non_null": 5142,
+  "gini_mean": 0.9911189554703619,
+  "gini_std": 0.008368857359317194,
+  "rare_rows": 4831,
+  "rare_unique_sample_ids": 2441,
+  "notebook_metric_list_length": 18,
+  "dominance_column_present": true,
+  "by_folder": [
+    {
+      "trace_group": "147_volunteers",
+      "r_squared": 0.6448493622608309,
+      "pval1": 0.7800709464596571,
+      "pval2": 8.962746734957106e-57,
+      "label_the_notebook_would_give": "147_volunteers"
+    },
+    {
+      "trace_group": "153_italian",
+      "r_squared": 0.31890000414684805,
+      "pval1": 0.032641220924055865,
+      "pval2": 5.198436225131556e-14,
+      "label_the_notebook_would_give": "153_italian"
+    },
+    {
+      "trace_group": "161_LCarb_and_LFat",
+      "r_squared": 0.535833823287039,
+      "pval1": 0.5967086789509777,
+      "pval2": 1.4919837771197287e-20,
+      "label_the_notebook_would_give": "161_LCarb_and_LFat"
+    },
+    {
+      "trace_group": "18_mixed",
+      "r_squared": 0.3353330843149188,
+      "pval1": 0.05038472939114373,
+      "pval2": 5.64489963535608e-29,
+      "label_the_notebook_would_give": "18_mixed"
+    },
+    {
+      "trace_group": "23_obese",
+      "r_squared": 0.38520684412640716,
+      "pval1": 0.34107826502592575,
+      "pval2": 4.19711667677752e-06,
+      "label_the_notebook_would_give": "23_obese"
+    },
+    {
+      "trace_group": "248_citizen",
+      "r_squared": 0.7432066597701925,
+      "pval1": 5.2476798183001415e-43,
+      "pval2": 2.129607367818695e-123,
+      "label_the_notebook_would_give": "248_citizen"
+    },
+    {
+      "trace_group": "29_children_EU_Africa",
+      "r_squared": 0.5550699366700138,
+      "pval1": 0.6185051667037782,
+      "pval2": 3.5537401412956198e-06,
+      "label_the_notebook_would_give": "29_children_EU_Africa"
+    },
+    {
+      "trace_group": "29_children_EU_Africa_dada",
+      "r_squared": NaN,
+      "pval1": NaN,
+      "pval2": NaN,
+      "label_the_notebook_would_give": "29_children_EU_Africa_dada"
+    },
+    {
+      "trace_group": "346_asian",
+      "r_squared": 0.6483952813093196,
+      "pval1": 0.008126887148174734,
+      "pval2": 4.447897732849194e-80,
+      "label_the_notebook_would_give": "346_asian"
+    },
+    {
+      "trace_group": "34_L_H_Fibre",
+      "r_squared": 0.19710837012019689,
+      "pval1": 0.5161911863113622,
+      "pval2": 0.0001492217008449665,
+      "label_the_notebook_would_give": "34_L_H_Fibre"
+    },
+    {
+      "trace_group": "34_L_H_Fibre_dada",
+      "r_squared": 0.19710837012019689,
+      "pval1": 0.5161911863113622,
+      "pval2": 0.0001492217008449665,
+      "label_the_notebook_would_give": "34_L_H_Fibre_dada"
+    },
+    {
+      "trace_group": "471_swedish",
+      "r_squared": 0.6958006320881245,
+      "pval1": 0.5731311296352364,
+      "pval2": 2.4895508775388717e-139,
+      "label_the_notebook_would_give": "471_swedish"
+    },
+    {
+      "trace_group": "514_imp_project",
+      "r_squared": 0.5809790294087978,
+      "pval1": 0.10889882461866687,
+      "pval2": 2.7877491145853692e-46,
+      "label_the_notebook_would_give": "514_imp_project"
+    },
+    {
+      "trace_group": "888_AGP",
+      "r_squared": 0.6825566788566966,
+      "pval1": 0.21563656667300338,
+      "pval2": 0.0,
+      "label_the_notebook_would_give": "888_AGP"
+    },
+    {
+      "trace_group": "95_obese",
+      "r_squared": 0.3823466854229398,
+      "pval1": 0.5724382951793447,
+      "pval2": 1.992718512539322e-21,
+      "label_the_notebook_would_give": "95_obese"
+    }
+  ],
+  "by_dataset": [
+    {
+      "trace_group": "147_volunteers_rural",
+      "r_squared": 0.6401006709374262,
+      "pval1": 0.712824976327326,
+      "pval2": 5.040066465262147e-42,
+      "label_the_notebook_would_give": "147_volunteers_rural"
+    },
+    {
+      "trace_group": "147_volunteers_not_rural",
+      "r_squared": 0.6874772155547828,
+      "pval1": 0.029358969489155236,
+      "pval2": 4.782737120244334e-17,
+      "label_the_notebook_would_give": "147_volunteers_not_rural"
+    },
+    {
+      "trace_group": "153_italian_O",
+      "r_squared": 0.5705981124850528,
+      "pval1": 0.3458995875305291,
+      "pval2": 8.462301853698967e-10,
+      "label_the_notebook_would_give": "153_italian_O"
+    },
+    {
+      "trace_group": "153_italian_VG",
+      "r_squared": 0.3277242446554066,
+      "pval1": 0.34949292715711655,
+      "pval2": 7.50337072217187e-06,
+      "label_the_notebook_would_give": "153_italian_VG"
+    },
+    {
+      "trace_group": "153_italian_V",
+      "r_squared": 0.17207198185610917,
+      "pval1": 0.007865859735296814,
+      "pval2": 0.00274244101669229,
+      "label_the_notebook_would_give": "153_italian_V"
+    },
+    {
+      "trace_group": "161_LCarb_and_LFat_10 Week",
+      "r_squared": 0.6710634838666661,
+      "pval1": 0.6596613326332734,
+      "pval2": 3.7112749531581087e-14,
+      "label_the_notebook_would_give": "161_LCarb_and_LFat_10 Week"
+    },
+    {
+      "trace_group": "161_LCarb_and_LFat_Baseline",
+      "r_squared": 0.4470407799685516,
+      "pval1": 0.7738103979947096,
+      "pval2": 3.895241426873636e-09,
+      "label_the_notebook_would_give": "161_LCarb_and_LFat_Baseline"
+    },
+    {
+      "trace_group": "18_mixed_Fiber",
+      "r_squared": 0.21127569975339366,
+      "pval1": 0.01768535874943928,
+      "pval2": 1.579249442181189e-09,
+      "label_the_notebook_would_give": "18_mixed_Fiber"
+    },
+    {
+      "trace_group": "18_mixed_Fermented",
+      "r_squared": 0.4467373028456537,
+      "pval1": 0.5041216070604286,
+      "pval2": 5.064406357793271e-21,
+      "label_the_notebook_would_give": "18_mixed_Fermented"
+    },
+    {
+      "trace_group": "23_obese_post",
+      "r_squared": 0.4324169470744911,
+      "pval1": 0.5527684949894414,
+      "pval2": 0.0006499110890694679,
+      "label_the_notebook_would_give": "23_obese_post"
+    },
+    {
+      "trace_group": "23_obese_baseline",
+      "r_squared": 0.3516760845709378,
+      "pval1": 0.5175327644799272,
+      "pval2": 0.0028604446213322944,
+      "label_the_notebook_would_give": "23_obese_baseline"
+    },
+    {
+      "trace_group": "248_citizen_before",
+      "r_squared": 0.7429444676163339,
+      "pval1": 9.021005530889735e-21,
+      "pval2": 3.6387080965053465e-64,
+      "label_the_notebook_would_give": "248_citizen_before"
+    },
+    {
+      "trace_group": "248_citizen_after",
+      "r_squared": 0.72840850075012,
+      "pval1": 4.4718059704203205e-23,
+      "pval2": 6.008509350898146e-58,
+      "label_the_notebook_would_give": "248_citizen_after"
+    },
+    {
+      "trace_group": "29_children_EU_Africa_Africa",
+      "r_squared": 0.7355153884164187,
+      "pval1": 0.3692486415190639,
+      "pval2": 8.786596507123949e-05,
+      "label_the_notebook_would_give": "29_children_EU_Africa_Africa"
+    },
+    {
+      "trace_group": "29_children_EU_Africa_Europe",
+      "r_squared": 0.4978838853451871,
+      "pval1": 0.6777262514582976,
+      "pval2": 0.003292233523230361,
+      "label_the_notebook_would_give": "29_children_EU_Africa_Europe"
+    },
+    {
+      "trace_group": "29_children_EU_Africa_dada_Africa",
+      "r_squared": NaN,
+      "pval1": NaN,
+      "pval2": NaN,
+      "label_the_notebook_would_give": "29_children_EU_Africa_dada_Africa"
+    },
+    {
+      "trace_group": "29_children_EU_Africa_dada_Europe",
+      "r_squared": NaN,
+      "pval1": NaN,
+      "pval2": NaN,
+      "label_the_notebook_would_give": "29_children_EU_Africa_dada_Europe"
+    },
+    {
+      "trace_group": "346_asian_Thailand",
+      "r_squared": 0.7423916577468362,
+      "pval1": 0.009101041624002262,
+      "pval2": 2.432831627456686e-16,
+      "label_the_notebook_would_give": "346_asian_Thailand"
+    },
+    {
+      "trace_group": "346_asian_Japan",
+      "r_squared": 0.4640484504003499,
+      "pval1": 0.20229735985800307,
+      "pval2": 1.3702770211869904e-12,
+      "label_the_notebook_would_give": "346_asian_Japan"
+    },
+    {
+      "trace_group": "346_asian_China",
+      "r_squared": 0.6821950124367671,
+      "pval1": 0.11615866562239498,
+      "pval2": 8.191388187901548e-16,
+      "label_the_notebook_would_give": "346_asian_China"
+    },
+    {
+      "trace_group": "346_asian_Indonesia",
+      "r_squared": 0.6598161142281628,
+      "pval1": 0.07676256363527044,
+      "pval2": 2.994873176849962e-14,
+      "label_the_notebook_would_give": "346_asian_Indonesia"
+    },
+    {
+      "trace_group": "346_asian_Taiwan",
+      "r_squared": 0.4233254440848042,
+      "pval1": 0.8808155099850856,
+      "pval2": 1.3362210009265497e-07,
+      "label_the_notebook_would_give": "346_asian_Taiwan"
+    },
+    {
+      "trace_group": "346_asian_Philippines",
+      "r_squared": 0.46178591337747277,
+      "pval1": 0.06610968444784848,
+      "pval2": 5.422051672069793e-07,
+      "label_the_notebook_would_give": "346_asian_Philippines"
+    },
+    {
+      "trace_group": "34_L_H_Fibre_Prebiotic",
+      "r_squared": 0.1452927397707725,
+      "pval1": 0.9024496789445795,
+      "pval2": 0.02180865837860513,
+      "label_the_notebook_would_give": "34_L_H_Fibre_Prebiotic"
+    },
+    {
+      "trace_group": "34_L_H_Fibre_Placebo",
+      "r_squared": 0.16910258174677495,
+      "pval1": 0.8187254544984662,
+      "pval2": 0.019378238927526756,
+      "label_the_notebook_would_give": "34_L_H_Fibre_Placebo"
+    },
+    {
+      "trace_group": "34_L_H_Fibre_dada_Prebiotic",
+      "r_squared": 0.1452927397707725,
+      "pval1": 0.9024496789445795,
+      "pval2": 0.02180865837860513,
+      "label_the_notebook_would_give": "34_L_H_Fibre_dada_Prebiotic"
+    },
+    {
+      "trace_group": "34_L_H_Fibre_dada_Placebo",
+      "r_squared": 0.16910258174677495,
+      "pval1": 0.8187254544984662,
+      "pval2": 0.019378238927526756,
+      "label_the_notebook_would_give": "34_L_H_Fibre_dada_Placebo"
+    },
+    {
+      "trace_group": "471_swedish_5Y",
+      "r_squared": 0.334133325763434,
+      "pval1": 0.1223876635522926,
+      "pval2": 5.5194878430009774e-27,
+      "label_the_notebook_would_give": "471_swedish_5Y"
+    },
+    {
+      "trace_group": "471_swedish_NB",
+      "r_squared": 0.6288821832208416,
+      "pval1": 0.6817590406725905,
+      "pval2": 1.9405283656301646e-54,
+      "label_the_notebook_would_give": "471_swedish_NB"
+    },
+    {
+      "trace_group": "514_imp_project_HmongThai",
+      "r_squared": 0.3849586247998943,
+      "pval1": 0.2081421160915245,
+      "pval2": 1.559777193822767e-11,
+      "label_the_notebook_would_give": "514_imp_project_HmongThai"
+    },
+    {
+      "trace_group": "514_imp_project_KarenThai",
+      "r_squared": 0.5576892903257891,
+      "pval1": 0.012550135439797147,
+      "pval2": 1.005307907606228e-16,
+      "label_the_notebook_would_give": "514_imp_project_KarenThai"
+    },
+    {
+      "trace_group": "514_imp_project_Hmong2nd",
+      "r_squared": 0.7996219439406979,
+      "pval1": 0.01088273102064324,
+      "pval2": 8.640102424938961e-20,
+      "label_the_notebook_would_give": "514_imp_project_Hmong2nd"
+    },
+    {
+      "trace_group": "888_AGP_Normal",
+      "r_squared": 0.6816933752201191,
+      "pval1": 0.34037578032360083,
+      "pval2": 0.0,
+      "label_the_notebook_would_give": "888_AGP_Normal"
+    },
+    {
+      "trace_group": "888_AGP_Overweight",
+      "r_squared": 0.6748236011818598,
+      "pval1": 0.6067372896993923,
+      "pval2": 4.273515629761692e-176,
+      "label_the_notebook_would_give": "888_AGP_Overweight"
+    },
+    {
+      "trace_group": "95_obese_M0_inulin",
+      "r_squared": 0.5111213199269028,
+      "pval1": 0.11619179264242334,
+      "pval2": 1.1410055541982111e-08,
+      "label_the_notebook_would_give": "95_obese_M0_inulin"
+    },
+    {
+      "trace_group": "95_obese_M3_placebo",
+      "r_squared": 0.32115347322938104,
+      "pval1": 0.17931645061397727,
+      "pval2": 3.28585867365906e-05,
+      "label_the_notebook_would_give": "95_obese_M3_placebo"
+    },
+    {
+      "trace_group": "95_obese_M3_inulin",
+      "r_squared": 0.3517053749077135,
+      "pval1": 0.9335027791560828,
+      "pval2": 8.922964654210509e-06,
+      "label_the_notebook_would_give": "95_obese_M3_inulin"
+    },
+    {
+      "trace_group": "95_obese_M0_placebo",
+      "r_squared": 0.38206320137937744,
+      "pval1": 0.4397871442727401,
+      "pval2": 3.666196370512073e-06,
+      "label_the_notebook_would_give": "95_obese_M0_placebo"
+    }
+  ],
+  "comparison": [
+    {
+      "group": "147_volunteers_rural",
+      "printed_r2": 0.6401006709374262,
+      "printed_r2_text": "0.6401006709374262",
+      "our_r2_repr": "0.6401006709374262",
+      "our_r2": 0.6401006709374262,
+      "printed_pval1": 0.71282,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.712824976327326,
+      "our_pval2": 5.040066465262147e-42
+    },
+    {
+      "group": "147_volunteers_not_rural",
+      "printed_r2": 0.6874772155547828,
+      "printed_r2_text": "0.6874772155547828",
+      "our_r2_repr": "0.6874772155547828",
+      "our_r2": 0.6874772155547828,
+      "printed_pval1": 0.02936,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.029358969489155236,
+      "our_pval2": 4.782737120244334e-17
+    },
+    {
+      "group": "153_italian_O",
+      "printed_r2": 0.5705981124850528,
+      "printed_r2_text": "0.5705981124850528",
+      "our_r2_repr": "0.5705981124850528",
+      "our_r2": 0.5705981124850528,
+      "printed_pval1": 0.3459,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.3458995875305291,
+      "our_pval2": 8.462301853698967e-10
+    },
+    {
+      "group": "153_italian_VG",
+      "printed_r2": 0.3277242446554066,
+      "printed_r2_text": "0.3277242446554066",
+      "our_r2_repr": "0.3277242446554066",
+      "our_r2": 0.3277242446554066,
+      "printed_pval1": 0.34949,
+      "printed_pval2": 1e-05,
+      "our_pval1": 0.34949292715711655,
+      "our_pval2": 7.50337072217187e-06
+    },
+    {
+      "group": "153_italian_V",
+      "printed_r2": 0.17207198185610917,
+      "printed_r2_text": "0.17207198185610917",
+      "our_r2_repr": "0.17207198185610917",
+      "our_r2": 0.17207198185610917,
+      "printed_pval1": 0.00787,
+      "printed_pval2": 0.00274,
+      "our_pval1": 0.007865859735296814,
+      "our_pval2": 0.00274244101669229
+    },
+    {
+      "group": "161_LCarb_and_LFat_10 Week",
+      "printed_r2": 0.6710634838666661,
+      "printed_r2_text": "0.6710634838666661",
+      "our_r2_repr": "0.6710634838666661",
+      "our_r2": 0.6710634838666661,
+      "printed_pval1": 0.65966,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.6596613326332734,
+      "our_pval2": 3.7112749531581087e-14
+    },
+    {
+      "group": "161_LCarb_and_LFat_Baseline",
+      "printed_r2": 0.4470407799685516,
+      "printed_r2_text": "0.4470407799685516",
+      "our_r2_repr": "0.4470407799685516",
+      "our_r2": 0.4470407799685516,
+      "printed_pval1": 0.77381,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.7738103979947096,
+      "our_pval2": 3.895241426873636e-09
+    },
+    {
+      "group": "18_mixed_Fiber",
+      "printed_r2": 0.21127569975339366,
+      "printed_r2_text": "0.21127569975339366",
+      "our_r2_repr": "0.21127569975339366",
+      "our_r2": 0.21127569975339366,
+      "printed_pval1": 0.01769,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.01768535874943928,
+      "our_pval2": 1.579249442181189e-09
+    },
+    {
+      "group": "18_mixed_Fermented",
+      "printed_r2": 0.4467373028456537,
+      "printed_r2_text": "0.4467373028456537",
+      "our_r2_repr": "0.4467373028456537",
+      "our_r2": 0.4467373028456537,
+      "printed_pval1": 0.50412,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.5041216070604286,
+      "our_pval2": 5.064406357793271e-21
+    },
+    {
+      "group": "23_obese_post",
+      "printed_r2": 0.4324169470744911,
+      "printed_r2_text": "0.4324169470744911",
+      "our_r2_repr": "0.4324169470744911",
+      "our_r2": 0.4324169470744911,
+      "printed_pval1": 0.55277,
+      "printed_pval2": 0.00065,
+      "our_pval1": 0.5527684949894414,
+      "our_pval2": 0.0006499110890694679
+    },
+    {
+      "group": "23_obese_baseline",
+      "printed_r2": 0.3516760845709378,
+      "printed_r2_text": "0.3516760845709378",
+      "our_r2_repr": "0.3516760845709378",
+      "our_r2": 0.3516760845709378,
+      "printed_pval1": 0.51753,
+      "printed_pval2": 0.00286,
+      "our_pval1": 0.5175327644799272,
+      "our_pval2": 0.0028604446213322944
+    },
+    {
+      "group": "248_citizen_before",
+      "printed_r2": 0.7429444676163339,
+      "printed_r2_text": "0.7429444676163339",
+      "our_r2_repr": "0.7429444676163339",
+      "our_r2": 0.7429444676163339,
+      "printed_pval1": 0.0,
+      "printed_pval2": 0.0,
+      "our_pval1": 9.021005530889735e-21,
+      "our_pval2": 3.6387080965053465e-64
+    },
+    {
+      "group": "248_citizen_after",
+      "printed_r2": 0.72840850075012,
+      "printed_r2_text": "0.72840850075012",
+      "our_r2_repr": "0.72840850075012",
+      "our_r2": 0.72840850075012,
+      "printed_pval1": 0.0,
+      "printed_pval2": 0.0,
+      "our_pval1": 4.4718059704203205e-23,
+      "our_pval2": 6.008509350898146e-58
+    },
+    {
+      "group": "29_children_EU_Africa_Africa",
+      "printed_r2": 0.7355153884164187,
+      "printed_r2_text": "0.7355153884164187",
+      "our_r2_repr": "0.7355153884164187",
+      "our_r2": 0.7355153884164187,
+      "printed_pval1": 0.36925,
+      "printed_pval2": 9e-05,
+      "our_pval1": 0.3692486415190639,
+      "our_pval2": 8.786596507123949e-05
+    },
+    {
+      "group": "29_children_EU_Africa_Europe",
+      "printed_r2": 0.4978838853451871,
+      "printed_r2_text": "0.4978838853451871",
+      "our_r2_repr": "0.4978838853451871",
+      "our_r2": 0.4978838853451871,
+      "printed_pval1": 0.67773,
+      "printed_pval2": 0.00329,
+      "our_pval1": 0.6777262514582976,
+      "our_pval2": 0.003292233523230361
+    },
+    {
+      "group": "346_asian_Thailand",
+      "printed_r2": 0.7423916577468362,
+      "printed_r2_text": "0.7423916577468362",
+      "our_r2_repr": "0.7423916577468362",
+      "our_r2": 0.7423916577468362,
+      "printed_pval1": 0.0091,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.009101041624002262,
+      "our_pval2": 2.432831627456686e-16
+    },
+    {
+      "group": "346_asian_Japan",
+      "printed_r2": 0.4640484504003499,
+      "printed_r2_text": "0.4640484504003499",
+      "our_r2_repr": "0.4640484504003499",
+      "our_r2": 0.4640484504003499,
+      "printed_pval1": 0.2023,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.20229735985800307,
+      "our_pval2": 1.3702770211869904e-12
+    },
+    {
+      "group": "346_asian_China",
+      "printed_r2": 0.6821950124367671,
+      "printed_r2_text": "0.6821950124367671",
+      "our_r2_repr": "0.6821950124367671",
+      "our_r2": 0.6821950124367671,
+      "printed_pval1": 0.11616,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.11615866562239498,
+      "our_pval2": 8.191388187901548e-16
+    },
+    {
+      "group": "346_asian_Indonesia",
+      "printed_r2": 0.6598161142281628,
+      "printed_r2_text": "0.6598161142281628",
+      "our_r2_repr": "0.6598161142281628",
+      "our_r2": 0.6598161142281628,
+      "printed_pval1": 0.07676,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.07676256363527044,
+      "our_pval2": 2.994873176849962e-14
+    },
+    {
+      "group": "346_asian_Taiwan",
+      "printed_r2": 0.4233254440848042,
+      "printed_r2_text": "0.4233254440848042",
+      "our_r2_repr": "0.4233254440848042",
+      "our_r2": 0.4233254440848042,
+      "printed_pval1": 0.88082,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.8808155099850856,
+      "our_pval2": 1.3362210009265497e-07
+    },
+    {
+      "group": "346_asian_Philippines",
+      "printed_r2": 0.46178591337747277,
+      "printed_r2_text": "0.46178591337747277",
+      "our_r2_repr": "0.46178591337747277",
+      "our_r2": 0.46178591337747277,
+      "printed_pval1": 0.06611,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.06610968444784848,
+      "our_pval2": 5.422051672069793e-07
+    },
+    {
+      "group": "34_L_H_Fibre_Prebiotic",
+      "printed_r2": 0.1452927397707725,
+      "printed_r2_text": "0.1452927397707725",
+      "our_r2_repr": "0.1452927397707725",
+      "our_r2": 0.1452927397707725,
+      "printed_pval1": 0.90245,
+      "printed_pval2": 0.02181,
+      "our_pval1": 0.9024496789445795,
+      "our_pval2": 0.02180865837860513
+    },
+    {
+      "group": "34_L_H_Fibre_Placebo",
+      "printed_r2": 0.16910258174677495,
+      "printed_r2_text": "0.16910258174677495",
+      "our_r2_repr": "0.16910258174677495",
+      "our_r2": 0.16910258174677495,
+      "printed_pval1": 0.81873,
+      "printed_pval2": 0.01938,
+      "our_pval1": 0.8187254544984662,
+      "our_pval2": 0.019378238927526756
+    },
+    {
+      "group": "471_swedish_5Y",
+      "printed_r2": 0.334133325763434,
+      "printed_r2_text": "0.334133325763434",
+      "our_r2_repr": "0.334133325763434",
+      "our_r2": 0.334133325763434,
+      "printed_pval1": 0.12239,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.1223876635522926,
+      "our_pval2": 5.5194878430009774e-27
+    },
+    {
+      "group": "471_swedish_NB",
+      "printed_r2": 0.6288821832208416,
+      "printed_r2_text": "0.6288821832208416",
+      "our_r2_repr": "0.6288821832208416",
+      "our_r2": 0.6288821832208416,
+      "printed_pval1": 0.68176,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.6817590406725905,
+      "our_pval2": 1.9405283656301646e-54
+    },
+    {
+      "group": "514_imp_project_HmongThai",
+      "printed_r2": 0.3849586247998943,
+      "printed_r2_text": "0.3849586247998943",
+      "our_r2_repr": "0.3849586247998943",
+      "our_r2": 0.3849586247998943,
+      "printed_pval1": 0.20814,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.2081421160915245,
+      "our_pval2": 1.559777193822767e-11
+    },
+    {
+      "group": "514_imp_project_KarenThai",
+      "printed_r2": 0.5576892903257891,
+      "printed_r2_text": "0.5576892903257891",
+      "our_r2_repr": "0.5576892903257891",
+      "our_r2": 0.5576892903257891,
+      "printed_pval1": 0.01255,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.012550135439797147,
+      "our_pval2": 1.005307907606228e-16
+    },
+    {
+      "group": "514_imp_project_Hmong2nd",
+      "printed_r2": 0.7996219439406979,
+      "printed_r2_text": "0.7996219439406979",
+      "our_r2_repr": "0.7996219439406979",
+      "our_r2": 0.7996219439406979,
+      "printed_pval1": 0.01088,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.01088273102064324,
+      "our_pval2": 8.640102424938961e-20
+    },
+    {
+      "group": "888_AGP_Normal",
+      "printed_r2": 0.6816933752201191,
+      "printed_r2_text": "0.6816933752201191",
+      "our_r2_repr": "0.6816933752201191",
+      "our_r2": 0.6816933752201191,
+      "printed_pval1": 0.34038,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.34037578032360083,
+      "our_pval2": 0.0
+    },
+    {
+      "group": "888_AGP_Overweight",
+      "printed_r2": 0.6748236011818598,
+      "printed_r2_text": "0.6748236011818598",
+      "our_r2_repr": "0.6748236011818598",
+      "our_r2": 0.6748236011818598,
+      "printed_pval1": 0.60674,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.6067372896993923,
+      "our_pval2": 4.273515629761692e-176
+    },
+    {
+      "group": "95_obese_M0_inulin",
+      "printed_r2": 0.5111213199269028,
+      "printed_r2_text": "0.5111213199269028",
+      "our_r2_repr": "0.5111213199269028",
+      "our_r2": 0.5111213199269028,
+      "printed_pval1": 0.11619,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.11619179264242334,
+      "our_pval2": 1.1410055541982111e-08
+    },
+    {
+      "group": "95_obese_M3_placebo",
+      "printed_r2": 0.32115347322938104,
+      "printed_r2_text": "0.32115347322938104",
+      "our_r2_repr": "0.32115347322938104",
+      "our_r2": 0.32115347322938104,
+      "printed_pval1": 0.17932,
+      "printed_pval2": 3e-05,
+      "our_pval1": 0.17931645061397727,
+      "our_pval2": 3.28585867365906e-05
+    },
+    {
+      "group": "95_obese_M3_inulin",
+      "printed_r2": 0.3517053749077135,
+      "printed_r2_text": "0.3517053749077135",
+      "our_r2_repr": "0.3517053749077135",
+      "our_r2": 0.3517053749077135,
+      "printed_pval1": 0.9335,
+      "printed_pval2": 1e-05,
+      "our_pval1": 0.9335027791560828,
+      "our_pval2": 8.922964654210509e-06
+    },
+    {
+      "group": "95_obese_M0_placebo",
+      "printed_r2": 0.38206320137937744,
+      "printed_r2_text": "0.38206320137937744",
+      "our_r2_repr": "0.38206320137937744",
+      "our_r2": 0.38206320137937744,
+      "printed_pval1": 0.43979,
+      "printed_pval2": 0.0,
+      "our_pval1": 0.4397871442727401,
+      "our_pval2": 3.666196370512073e-06
+    }
+  ],
+  "our_r2_describe": {
+    "count": 34.0,
+    "mean": 0.5011393645113082,
+    "std": 0.18683210435882347,
+    "min": 0.1452927397707725,
+    "25%": 0.35929483152562947,
+    "50%": 0.4809661678727685,
+    "75%": 0.6738835718530614,
+    "max": 0.7996219439406979
+  }
+}

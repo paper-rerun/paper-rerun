@@ -1,0 +1,42 @@
+﻿wsl.exe : Using CPython 3.11.17
+At line:1 char:587
++ ... tch {} } }; wsl.exe -e bash /mnt/e/Ciencia/noturno/2025-cassol-alphad ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using CPython 3.11.17:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Creating virtual environment at: /root/venv-alphadiv-clean
+Activate with: source /root/venv-alphadiv-clean/bin/activate
+Using Python 3.11.17 environment at: /root/venv-alphadiv-clean
+Resolved 17 packages in 9.93s
+Downloading fonttools (6.5MiB)
+Downloading matplotlib (11.0MiB)
+ Downloaded fonttools
+ Downloaded matplotlib
+Prepared 3 packages in 1m 21s
+Installed 17 packages in 21.26s
+ + contourpy==1.3.3
+ + cycler==0.12.1
+ + fonttools==4.69.1
+ + kiwisolver==1.5.1
+ + matplotlib==3.7.2
+ + numpy==1.25.1
+ + packaging==26.4
+ + pandas==2.0.3
+ + pillow==13.0.0
+ + plotly==5.15.0
+ + pyparsing==3.0.9
+ + python-dateutil==4.0.0
+ + pytz==2026.6
+ + scipy==1.11.1
+ + seaborn==0.12.2
+ + tenacity==9.2.1
+ + tzdata==2026.6
+--- installed:
+plotly 5.15.0 pandas 2.0.3
+ModuleNotFoundError: No module named 'statsmodels'
+--- cell 18 in that environment:
+                                       ^^^^^^^^^^^^^^^^^^^
+  File "/root/venv-alphadiv-clean/lib/python3.11/site-packages/plotly/express/trendline_functions/__init__.py", line 43, in ols
+    import statsmodels.api as sm
+ModuleNotFoundError: No module named 'statsmodels'

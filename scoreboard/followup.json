@@ -43,6 +43,13 @@
  },
  {
   "kind": "Issue",
+  "paper": "Alpha diversity metrics",
+  "repository": "mauroibz/alpha-diversities",
+  "ask": "Ask which subset of the shipped tables the paper's 4,596 samples is, since the aggregated table has 5,217 rows and the rarefied one 4,831 and no filter we tried lands on 4,596. Ask for the cell that actually produced corr_lin.tsv, since the committed cells 18 and 19 group by folder and give 15 fits against the file's 34. Point out that the metrics list in cell 1 is missing dominance, and that requirements.txt omits statsmodels.",
+  "status": "ready"
+ },
+ {
+  "kind": "Issue",
   "paper": "DRFP",
   "repository": "reymond-group/drfp",
   "ask": "The Methods gives max_depth=15, min_child_weight=8, colsample_bytree=0.2125, subsample=1 while both trees build XGBRegressor with 12, 6, 0.6, 0.8; with the Methods values Test 2, Test 3 and Test 4 come out at 0.77, 0.69 and 0.52 against the printed 0.83, 0.71 and 0.49. Ask that the README say the committed values are the ones behind the table. Also ask for one sentence on how the Ahneman 4608 becomes the 3955 used, which the text leaves unexplained and issue #5 asked in 2022 and was closed without an answer. Smaller: at HEAD the Buchwald-Hartwig encoder iterates [\"FullCV_01\"] instead of NAMES, and at manuscript the cache branch unpacks four values from a two-value pickle.",

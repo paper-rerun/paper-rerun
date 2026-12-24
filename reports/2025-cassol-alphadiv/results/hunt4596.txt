@@ -1,0 +1,32 @@
+aggregated rows                       5217
+  minus the two _dada_ folders        5120
+  minus dada, faith_pd not null       5045
+  minus dada, dedup on folder+sample  5053
+  minus dada, dedup on dataset+sample 5054
+  minus dada, all 19 metrics present  5045
+
+rarefied rows                         4831
+  minus the _dada_ datasets           4831
+  rarefied, faith_pd not null         4759
+  rarefied, dedup on folder + sample-id 4768
+  rarefied, faith present, then dedup    4696
+  rarefied, all 19 metrics present       2318
+  minus dada, faith present, then dedup  4978
+  in both tables, faith present          4694
+
+rows per folder in the rarefied table:
+  147_volunteers                   232
+  153_italian                      143
+  161_LCarb_and_LFat               107
+  18_mixed                         282
+  23_obese                          44
+  248_citizen                      350
+  29_children_EU_Africa             28
+  346_asian                        305
+  34_L_H_Fibre                      64
+  471_swedish                      503
+  514_imp_project                  186
+  888_AGP                         2441
+  95_obese                         146
+
+samples in both tables (folder+sample-id): 4766

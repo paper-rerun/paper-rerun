@@ -32,10 +32,12 @@ AREAS = {
 	"molecular simulation": "Materials and chemistry",
 	"weather and climate": "Earth sciences", "gravitational waves": "Physics",
 	"neuroscience": "Neuroscience", "glaciers": "Earth sciences",
+	"microbiome": "Biology",
 }
 
 # The main thing each rerun found, in one category, read from the report
 MAIN_ISSUE = {
+	"2025-cassol-alphadiv": "No filter over the shipped tables gives the 4,596 samples the paper and its captions print",
 	"2022-probst-drfp": "Methods hyperparameters differ from the code, and the code's are what produce the table",
 	"2024-dieckhaus-thermompnn": "Table 2 baseline needs a conversion the repository does not ship",
 	"2023-rubin-haplocart": "One row of the published per-sample table repeats the row below it",

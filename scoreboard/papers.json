@@ -1,5 +1,18 @@
 [
  {
+  "paper": "Alpha diversity metrics",
+  "report": "2025-cassol-alphadiv",
+  "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2025-cassol-alphadiv/REPORT.md",
+  "venue": "Scientific Reports",
+  "year": 2025,
+  "field": "microbiome",
+  "area": "Biology",
+  "verdict": "Partially reproduced",
+  "main_issue": "No filter over the shipped tables gives the 4,596 samples the paper and its captions print",
+  "finding": "46 of 47 claims reproduce. The 34 R-squared and 68 p-values the authors saved to corr_lin.tsv, the OLS behind the per-dataset ASV-against-singleton regressions, come back bit-identical from the shipped table, as do the eight summary statistics. The Gini mean of 0.99 and standard deviation of 0.0083 reproduce on the 5,120 rows left after dropping the two DADA2 check folders, the same subset that gives the paper's 13 projects; the whole 5,217-row table gives 0.0084. What does not reproduce is the 4,596 samples printed in the Results and in the captions of Figures 1 and 2: we ran fifteen filters over the two shipped tables and the closest is 4,694. Two code problems: cells 18 and 19 of figuras.ipynb group by folder, giving 15 fits, so they cannot have produced the committed 34-row corr_lin.tsv, and the metrics list in cell 1 holds 18 of the 19 metrics, missing dominance. requirements.txt omits statsmodels, which plotly's ols trendline needs. A 47.86 MiB clone and 18 s of CPU.",
+  "rerun_date": "2026-12-24"
+ },
+ {
   "paper": "DRFP",
   "report": "2022-probst-drfp",
   "report_url": "https://github.com/paper-rerun/paper-rerun/blob/main/reports/2022-probst-drfp/REPORT.md",

@@ -1,0 +1,405 @@
+{
+  "paper": {
+    "title": "Key features and guidelines for the application of microbial alpha diversity metrics",
+    "authors": "Cassol I, Ibanez M, Bustamante JP",
+    "journal": "Scientific Reports",
+    "year": 2025,
+    "volume": 15,
+    "article": 622,
+    "doi": "10.1038/s41598-024-77864-y",
+    "pmcid": "PMC11698868"
+  },
+  "code": {
+    "repo": "https://github.com/mauroibz/alpha-diversities",
+    "head": "d49462c5bf8330ba266f2e1c308b05150d51bed1",
+    "head_date": "2023-10-09"
+  },
+  "rule": "A claim matches when our value rounds to the printed value at the printed number of digits. Counts must match exactly.",
+  "n_claims": 47,
+  "claims": [
+    {
+      "id": "C1",
+      "source": "paper, Results and Fig. 1/2 captions",
+      "what": "total stool samples analysed",
+      "printed": 4596
+    },
+    {
+      "id": "C2",
+      "source": "paper, Results",
+      "what": "publicly available human microbiome projects",
+      "printed": 13
+    },
+    {
+      "id": "C3",
+      "source": "paper, Results and Methods",
+      "what": "alpha diversity metrics selected",
+      "printed": 19
+    },
+    {
+      "id": "C4",
+      "source": "paper, Methods (empirical Gini)",
+      "what": "mean Gini value over all samples",
+      "printed": 0.99
+    },
+    {
+      "id": "C5",
+      "source": "paper, Methods (empirical Gini)",
+      "what": "standard deviation of Gini",
+      "printed": 0.0083
+    },
+    {
+      "id": "C6",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 147_volunteers_rural",
+      "group": "147_volunteers_rural",
+      "printed": 0.6401006709374262,
+      "printed_pval_intercept": 0.71282,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C7",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 147_volunteers_not_rural",
+      "group": "147_volunteers_not_rural",
+      "printed": 0.6874772155547828,
+      "printed_pval_intercept": 0.02936,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C8",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 153_italian_O",
+      "group": "153_italian_O",
+      "printed": 0.5705981124850528,
+      "printed_pval_intercept": 0.3459,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C9",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 153_italian_VG",
+      "group": "153_italian_VG",
+      "printed": 0.3277242446554066,
+      "printed_pval_intercept": 0.34949,
+      "printed_pval_slope": 1e-05
+    },
+    {
+      "id": "C10",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 153_italian_V",
+      "group": "153_italian_V",
+      "printed": 0.17207198185610917,
+      "printed_pval_intercept": 0.00787,
+      "printed_pval_slope": 0.00274
+    },
+    {
+      "id": "C11",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 161_LCarb_and_LFat_10 Week",
+      "group": "161_LCarb_and_LFat_10 Week",
+      "printed": 0.6710634838666661,
+      "printed_pval_intercept": 0.65966,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C12",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 161_LCarb_and_LFat_Baseline",
+      "group": "161_LCarb_and_LFat_Baseline",
+      "printed": 0.4470407799685516,
+      "printed_pval_intercept": 0.77381,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C13",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 18_mixed_Fiber",
+      "group": "18_mixed_Fiber",
+      "printed": 0.21127569975339366,
+      "printed_pval_intercept": 0.01769,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C14",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 18_mixed_Fermented",
+      "group": "18_mixed_Fermented",
+      "printed": 0.4467373028456537,
+      "printed_pval_intercept": 0.50412,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C15",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 23_obese_post",
+      "group": "23_obese_post",
+      "printed": 0.4324169470744911,
+      "printed_pval_intercept": 0.55277,
+      "printed_pval_slope": 0.00065
+    },
+    {
+      "id": "C16",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 23_obese_baseline",
+      "group": "23_obese_baseline",
+      "printed": 0.3516760845709378,
+      "printed_pval_intercept": 0.51753,
+      "printed_pval_slope": 0.00286
+    },
+    {
+      "id": "C17",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 248_citizen_before",
+      "group": "248_citizen_before",
+      "printed": 0.7429444676163339,
+      "printed_pval_intercept": 0.0,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C18",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 248_citizen_after",
+      "group": "248_citizen_after",
+      "printed": 0.72840850075012,
+      "printed_pval_intercept": 0.0,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C19",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 29_children_EU_Africa_Africa",
+      "group": "29_children_EU_Africa_Africa",
+      "printed": 0.7355153884164187,
+      "printed_pval_intercept": 0.36925,
+      "printed_pval_slope": 9e-05
+    },
+    {
+      "id": "C20",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 29_children_EU_Africa_Europe",
+      "group": "29_children_EU_Africa_Europe",
+      "printed": 0.4978838853451871,
+      "printed_pval_intercept": 0.67773,
+      "printed_pval_slope": 0.00329
+    },
+    {
+      "id": "C21",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 346_asian_Thailand",
+      "group": "346_asian_Thailand",
+      "printed": 0.7423916577468362,
+      "printed_pval_intercept": 0.0091,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C22",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 346_asian_Japan",
+      "group": "346_asian_Japan",
+      "printed": 0.4640484504003499,
+      "printed_pval_intercept": 0.2023,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C23",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 346_asian_China",
+      "group": "346_asian_China",
+      "printed": 0.6821950124367671,
+      "printed_pval_intercept": 0.11616,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C24",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 346_asian_Indonesia",
+      "group": "346_asian_Indonesia",
+      "printed": 0.6598161142281628,
+      "printed_pval_intercept": 0.07676,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C25",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 346_asian_Taiwan",
+      "group": "346_asian_Taiwan",
+      "printed": 0.4233254440848042,
+      "printed_pval_intercept": 0.88082,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C26",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 346_asian_Philippines",
+      "group": "346_asian_Philippines",
+      "printed": 0.46178591337747277,
+      "printed_pval_intercept": 0.06611,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C27",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 34_L_H_Fibre_Prebiotic",
+      "group": "34_L_H_Fibre_Prebiotic",
+      "printed": 0.1452927397707725,
+      "printed_pval_intercept": 0.90245,
+      "printed_pval_slope": 0.02181
+    },
+    {
+      "id": "C28",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 34_L_H_Fibre_Placebo",
+      "group": "34_L_H_Fibre_Placebo",
+      "printed": 0.16910258174677495,
+      "printed_pval_intercept": 0.81873,
+      "printed_pval_slope": 0.01938
+    },
+    {
+      "id": "C29",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 471_swedish_5Y",
+      "group": "471_swedish_5Y",
+      "printed": 0.334133325763434,
+      "printed_pval_intercept": 0.12239,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C30",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 471_swedish_NB",
+      "group": "471_swedish_NB",
+      "printed": 0.6288821832208416,
+      "printed_pval_intercept": 0.68176,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C31",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 514_imp_project_HmongThai",
+      "group": "514_imp_project_HmongThai",
+      "printed": 0.3849586247998943,
+      "printed_pval_intercept": 0.20814,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C32",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 514_imp_project_KarenThai",
+      "group": "514_imp_project_KarenThai",
+      "printed": 0.5576892903257891,
+      "printed_pval_intercept": 0.01255,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C33",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 514_imp_project_Hmong2nd",
+      "group": "514_imp_project_Hmong2nd",
+      "printed": 0.7996219439406979,
+      "printed_pval_intercept": 0.01088,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C34",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 888_AGP_Normal",
+      "group": "888_AGP_Normal",
+      "printed": 0.6816933752201191,
+      "printed_pval_intercept": 0.34038,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C35",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 888_AGP_Overweight",
+      "group": "888_AGP_Overweight",
+      "printed": 0.6748236011818598,
+      "printed_pval_intercept": 0.60674,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C36",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 95_obese_M0_inulin",
+      "group": "95_obese_M0_inulin",
+      "printed": 0.5111213199269028,
+      "printed_pval_intercept": 0.11619,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C37",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 95_obese_M3_placebo",
+      "group": "95_obese_M3_placebo",
+      "printed": 0.32115347322938104,
+      "printed_pval_intercept": 0.17932,
+      "printed_pval_slope": 3e-05
+    },
+    {
+      "id": "C38",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 95_obese_M3_inulin",
+      "group": "95_obese_M3_inulin",
+      "printed": 0.3517053749077135,
+      "printed_pval_intercept": 0.9335,
+      "printed_pval_slope": 1e-05
+    },
+    {
+      "id": "C39",
+      "source": "authors' corr_lin.tsv (the OLS behind the ASV-vs-singleton regressions)",
+      "what": "R2 of the linear model singles ~ observed_features, group 95_obese_M0_placebo",
+      "group": "95_obese_M0_placebo",
+      "printed": 0.38206320137937744,
+      "printed_pval_intercept": 0.43979,
+      "printed_pval_slope": 0.0
+    },
+    {
+      "id": "C40",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "count of the 34 R2 values",
+      "printed": 34.0
+    },
+    {
+      "id": "C41",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "mean of the 34 R2 values",
+      "printed": 0.5011393645113082
+    },
+    {
+      "id": "C42",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "std of the 34 R2 values",
+      "printed": 0.18683210435882347
+    },
+    {
+      "id": "C43",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "min of the 34 R2 values",
+      "printed": 0.1452927397707725
+    },
+    {
+      "id": "C44",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "25% of the 34 R2 values",
+      "printed": 0.35929483152562947
+    },
+    {
+      "id": "C45",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "50% of the 34 R2 values",
+      "printed": 0.4809661678727685
+    },
+    {
+      "id": "C46",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "75% of the 34 R2 values",
+      "printed": 0.6738835718530614
+    },
+    {
+      "id": "C47",
+      "source": "authors' corr_lin_stats.tsv",
+      "what": "max of the 34 R2 values",
+      "printed": 0.7996219439406979
+    }
+  ]
+}

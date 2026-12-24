@@ -1,0 +1,13 @@
+notebook cell 1 metrics list: 18 names
+   ['ace', 'berger_parker_d', 'brillouin_d', 'chao1', 'enspie', 'faith_pd', 'fisher_alpha', 'gini_index', 'heip_e', 'margalef', 'mcintosh_d', 'menhinick', 'observed_features', 'pielou_evenness', 'robbins', 'shannon_entropy', 'simpson', 'strong']
+
+paper's category listing, verbatim:
+  Richness: Chao1, ACE, Fisher, Margalef, Menhinick, Observed, and Robbins. Dominance (also known as evenness): Berger-Parker, Dominance, Simpson, ENSPIE, Gini, McIntosh, and Strong. Phylogenetics: Faith. Information: Shannon, Brillouin, Heip and Pielou.
+
+paper's 19 mapped to columns: 19 - all present: True
+missing from the notebook's list: ['dominance']
+in the notebook's list but not the paper's 19: []
+
+notebook cells that name 'dominance': [10, 25]
+
+38 OLS fits, wall clock: 18.14 s

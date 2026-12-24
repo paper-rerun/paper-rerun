@@ -1,0 +1,40 @@
+pandas 2.0.3
+  153_italian_V                default 0.1720719818561091  round_trip 0.17207198185610917  ULP 2
+  18_mixed_Fiber               default 0.2112756997533936  round_trip 0.21127569975339366  ULP 2
+  346_asian_Philippines        default 0.4617859133774727  round_trip 0.46178591337747277  ULP 1
+  34_L_H_Fibre_Placebo         default 0.1691025817467749  round_trip 0.16910258174677495  ULP 2
+  95_obese_M3_placebo          default 0.321153473229381  round_trip 0.32115347322938104  ULP 1
+  95_obese_M0_placebo          default 0.3820632013793774  round_trip 0.38206320137937744  ULP 1
+rows where the default converter differs: 6 of 34
+
+--- what the working venv actually holds
+numpy-1.25.1
+packaging-26.4
+pandas-2.0.3
+patsy-1.0.3
+plotly-5.15.0
+python_dateutil-4.0.0
+pytz-2026.6
+scipy-1.11.1
+statsmodels-0.14.0
+tenacity-9.2.1
+tzdata-2026.6
+
+--- clone
+size-pack: 47.86 MiB
+
+--- what the working venv actually holds
+numpy-1.25.1
+packaging-26.4
+pandas-2.0.3
+patsy-1.0.3
+plotly-5.15.0
+python_dateutil-4.0.0
+pytz-2026.6
+scipy-1.11.1
+statsmodels-0.14.0
+tenacity-9.2.1
+tzdata-2026.6
+
+--- clone
+size-pack: 47.86 MiB

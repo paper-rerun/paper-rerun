@@ -1,0 +1,9 @@
+paper prints: mean 0.99, sd 0.0083
+
+  whole aggregated table                       n=5217   mean=0.991119 (-> 0.99)  sd=0.008368857 (-> 0.0084)
+  aggregated without the _dada_ folders        n=5120   mean=0.991259 (-> 0.99)  sd=0.008323513 (-> 0.0083)
+  aggregated, faith present                    n=5045   mean=0.991409 (-> 0.99)  sd=0.008221291 (-> 0.0082)
+  rarefied table                               n=4831   mean=0.991393 (-> 0.99)  sd=0.008213199 (-> 0.0082)
+  rarefied, faith present                      n=4759   mean=0.991545 (-> 0.99)  sd=0.008108681 (-> 0.0081)
+
+population sd (ddof=0) of the whole table: 0.008368055 (-> 0.0084)

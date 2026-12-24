@@ -1,0 +1,25 @@
+rows 5217
+
+rows per folder:
+  147_volunteers                   246  datasets: ['147_volunteers_not_rural', '147_volunteers_rural']
+  153_italian                      150  datasets: ['153_italian_O', '153_italian_V', '153_italian_VG']
+  161_LCarb_and_LFat               115  datasets: ['161_LCarb_and_LFat_10 Week', '161_LCarb_and_LFat_Baseline']
+  18_mixed                         308  datasets: ['18_mixed_Fermented', '18_mixed_Fiber']
+  23_obese                          46  datasets: ['23_obese_baseline', '23_obese_post']
+  248_citizen                      413  datasets: ['248_citizen_after', '248_citizen_before']
+  29_children_EU_Africa             29  datasets: ['29_children_EU_Africa_Africa', '29_children_EU_Africa_Europe']
+  29_children_EU_Africa_dada        29  datasets: ['29_children_EU_Africa_dada_Africa', '29_children_EU_Africa_dada_Europe']
+  346_asian                        346  datasets: ['346_asian_China', '346_asian_Indonesia', '346_asian_Japan', '346_asian_Philippines', '346_asian_Taiwan', '346_asian_Thailand']
+  34_L_H_Fibre                      68  datasets: ['34_L_H_Fibre_Placebo', '34_L_H_Fibre_Prebiotic']
+  34_L_H_Fibre_dada                 68  datasets: ['34_L_H_Fibre_dada_Placebo', '34_L_H_Fibre_dada_Prebiotic']
+  471_swedish                      533  datasets: ['471_swedish_5Y', '471_swedish_NB']
+  514_imp_project                  237  datasets: ['514_imp_project_Hmong2nd', '514_imp_project_HmongThai', '514_imp_project_KarenThai']
+  888_AGP                         2439  datasets: ['888_AGP_Normal', '888_AGP_Overweight']
+  95_obese                         190  datasets: ['95_obese_M0_inulin', '95_obese_M0_placebo', '95_obese_M3_inulin', '95_obese_M3_placebo']
+
+rows in the four _dada_ datasets: 97
+5217 minus those: 5120
+folders without the dada ones: 13 datasets: 34
+
+faith_pd null rows: 75 -> non-null 5142
+non-dada and faith non-null: 5045
