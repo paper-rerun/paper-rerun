@@ -4,7 +4,8 @@
 - Data: 311 consensus FASTA fetched from NCBI by accession (`scripts/09_baixa_fastas.sh`, accessions in `inputs/`), the 25 accessions of Table A of the S1 File, and the 629 MB of `hcfiles` vgan distributes from the DTU FTP. Nothing of the paper's, the authors' or NCBI's is redistributed here: URLs, accessions and sha256 only, in `checksums.txt`.
 - Code: the authors' own. HaploCart from [vgan](https://github.com/grenaud/vgan) v2.0.2 (static binary, released 2023-04-28, the release closest to the 2023-05-18 publication), MIT. HaploGrep2 2.4.0 as the comparison, the version Table A of the S1 File names. `vg` v1.44.0 for the graph counts.
 - Target: the ten whole-number counts frozen in `claims.json`, sha256 `3e62dd3351cf6c2250cb6913d7f2456fd41af499bfaa9c6136923a6b9cfa1ca8`, frozen 2026-12-22T18:08:38-03:00, before any run. Three further claims were put out of scope in the same file.
-- Verdict: **Partially reproduced** — 6 of 10. The graph description reproduces exactly, 11,821 nodes and 16,245 edges and 5,179 embedded paths, and the Table A agreement is 23 of 23. The four agreement buckets miss, and they miss on a boundary the paper never defines: applied to the authors' own per-sample table, our frozen rule gives 269 perfect agreements against the printed 268, and the whole gap is a single row, AF346991, whose two cells repeat the row below it.
+- Verdict: **Partially reproduced** — 6 of 10. The graph description reproduces exactly, 11,821 nodes and 16,245 edges and 5,179 embedded paths, and the Table A agreement is 23 of 23. The four agreement buckets miss, and they miss on a boundary the paper never defines: applied to the authors' own per-sample table, our frozen rule gives 269 perfect agreements against the printed 268. Seven rows of that table carry the wrong calls, confirmed in the author's reply of 2026-12-23, and fixing them leaves the 269 where it is.
+- Corrected: 2026-12-26. The first version blamed the 268 against 269 on AF346991. That was wrong, see [the author's answer](#the-authors-answer-and-a-correction-of-ours).
 - Date: 2026-12-22
 - Hardware: Ryzen 9 3900X, 64 GB, CPU only, `nice -n 19`. The GPU was not touched.
 - Wall clock: 32 min 9 s for HaploCart over the 311 sequences at 16 threads, 1.9 GB peak RSS; 25 s for HaploGrep2. The downloads (629 MB of `hcfiles`, 264 MB graph) took longer than the runs.
@@ -61,7 +62,7 @@ On the 25 Table A sequences the only disagreement between the two programs is MN
 the rCRS haplogroup, and MN894780, for unstable mutations. On the 23 that remain, which are the 23 the
 paper counts, agreement is 23 of 23.
 
-## C1 to C4: the count comes down to one row, not to our results
+## C1 to C4: the count comes down to the boundary, not to our results
 
 Our run gives 289 / 4 / 13 / 5 against the paper's 268 / 36 / 5 / 2. That is not the programs
 disagreeing with the paper. Two separate things are mixed in it, and they are worth pulling apart.
@@ -76,11 +77,13 @@ AF347007, among them `HV0d` vs `HV0+195` and `G1b4` vs `G1b+16129`. Our rule rea
 substantial; the paper reads them as label. Reallocate them and it is 269 + 36 + 6 = 311 against the
 paper's 268 + 36 + 7 = 311.
 
-So against their own table **the entire disagreement is one row**, and it has a name: AF346991. The
-published table prints "Khirgiz AF346991 B4a1b1a B4a1b1a", the same pair of values as the row below it,
+So against their own table the disagreement is one sample, counted as perfect in the table and as
+something else in the text. We can't name it from the table alone.
+
+There is also a wrong row, AF346991, and it is not that sample. The published table prints "Khirgiz AF346991 B4a1b1a B4a1b1a", the same pair of values as AF346993 two rows below,
 "Korea AF346993 B4a1b1a B4a1b1a", while both our programs call AF346991 `C4b1`, a plausible lineage for
-a Kyrgyz sample. It looks like a cell copied up from the row beneath, which turns a real discrepancy
-into an apparent agreement. That is a reading consistent with the printed 268, not a proof of it.
+a Kyrgyz sample. The two programs agree before and after the fix, so the row is wrong and the
+count does not move. The first version of this report said this row explained the 268, and it doesn't.
 
 **Second, our calls against theirs, sample by sample.** HaploCart differs from the table on 31 of 311
 and HaploGrep2 on 40; strip the asterisk annotation the table carries and our output does not, and 14
@@ -100,7 +103,8 @@ joined. The reading is that the published table is locally transposed.
 
 The honest caveat: the molecular test proves internal coherence — our calls match our sequences — and
 not accession identity. Closing that would mean re-fetching those six accessions from NCBI and
-comparing checksums.
+comparing checksums. The author's reply has since re-run these rows on the GenBank sequences and got the
+same calls, see below.
 
 ## C6a, C6b and C6c reproduce exactly
 
@@ -189,6 +193,33 @@ Posted as [grenaud/vgan#13](https://github.com/grenaud/vgan/issues/13):
 > assignment divergence" be stated? We had to freeze a rule of our own to count the four buckets, and
 > the 36 only come out if a parent-plus-mutation call against a subclade call (`HV0d` vs `HV0+195`) is
 > read as label.
+
+## The author's answer, and a correction of ours
+
+Gabriel Renaud answered on 2026-12-23, with a reply written by Claude, as the comment says. It re-ran the seven rows with HaploCart
+v4.1.0 and HaploGrep2 2.4.0 on the GenBank sequences, and both programs agree with our calls: the three
+exchanged pairs and AF346991. It is an error in the table and not in HaploCart, and how the rows got
+exchanged is not known. Apart from the asterisk in `P1d1*`, which our HaploGrep2 output
+does not print, the one difference from ours is that v4.1.0 now gives `P1d` for AF347005, where 2.0.2
+gives `P1d1`.
+
+The reply also caught a mistake of ours, repeated in the note quoted above. We said AF346991 was the whole
+difference between 269 and 268. The printed table has `B4a1b1a` in both columns and the corrected one has `C4b1` in both, so
+it is a perfect agreement either way. We recounted the table with the seven rows replaced by the corrected
+values in the reply and it stays at 269 perfect, 36 label under the paper's reading, and 6 others, against
+268, 36 and 7 in the text. With our raw output in those rows it is 270, 35 and 6, only because of that
+asterisk in AF347005.
+
+A smaller one, also in the note: AF346993 is two rows below AF346991, not the next one. AF346992 sits
+between them.
+
+The reply's guess for the missing sample is AF346977. The text gives `L2a1a` vs `L2a1a2` as its example of a minor
+difference, and no row of the table has that pair. AF346977 reads `L2a1a2` in both columns, which is also
+what both programs give in our run. If the text was not updated after that row changed, the count closes.
+It fits, but nothing here proves it.
+
+The reply also confirms that the 36 come out by counting as label the rows that differ only by an annotation, with
+the parent-plus-mutation calls included, the reading we had inferred. The verdict stays the same, 6 of 10.
 
 ## How this report was made
 

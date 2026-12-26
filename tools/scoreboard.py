@@ -40,7 +40,7 @@ MAIN_ISSUE = {
 	"2025-cassol-alphadiv": "No filter over the shipped tables gives the 4,596 samples the paper and its captions print",
 	"2022-probst-drfp": "Methods hyperparameters differ from the code, and the code's are what produce the table",
 	"2024-dieckhaus-thermompnn": "Table 2 baseline needs a conversion the repository does not ship",
-	"2023-rubin-haplocart": "One row of the published per-sample table repeats the row below it",
+	"2023-rubin-haplocart": "Seven rows of the published per-sample table carry the wrong calls, confirmed by the author",
 	"2025-louis-act-dr6-lcdm": "The P-ACT-LB chain on LAMBDA needs burn-in 0.5 to give the abstract's H0, and the release does not say so",
 	"2023-xia-multiprime": "Abstract swaps sensitivity and specificity, and the main input set has no accessions",
 	"2023-rezaie-pywgcna": "Deposited gene list has older symbols, which hides the cilium enrichment",
