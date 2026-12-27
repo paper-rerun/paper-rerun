@@ -99,7 +99,7 @@ Other fields:
 
 - [Historical public health results, 1960 to 1989](https://github.com/paper-rerun/public-health-historical-br): 7,467 aggregated results from 28 Brazilian studies.
 - [Fish landings and aquaculture trials](https://github.com/paper-rerun/fisheries-aquaculture-br): 6,567 results from 28 publications that exist only as PDF.
-- [Fauna and flora inventories](https://github.com/paper-rerun/biodiversity-inventories-br): 2,850 species occurrences from 28 Brazilian inventories (Embrapa and university dissertations) not yet in GBIF.
+- [Fauna and flora inventories](https://github.com/paper-rerun/biodiversity-inventories-br): 8,983 species occurrences from 48 Brazilian publications (Embrapa, and university dissertations and theses) whose surveys were not in GBIF.
 
 ## After the report
 
